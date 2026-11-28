@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28T08:07-05:00",
+  "generated_at": "2026-11-28T15:58-05:00",
   "window": {
     "start": "2026-11-21",
     "end": "2026-11-28"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2412,
+  "total_plays_logged": 2417,
   "this_week": {
-    "plays": 390,
-    "minutes": 1310,
-    "unique_tracks": 338,
-    "unique_artists": 211
+    "plays": 384,
+    "minutes": 1300,
+    "unique_tracks": 331,
+    "unique_artists": 210
   },
   "last_week": {
-    "plays": 424,
-    "minutes": 1407
+    "plays": 400,
+    "minutes": 1306
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -27,30 +27,30 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 33,
-      "last_week_plays": 28,
+      "plays": 32,
+      "last_week_plays": 27,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Gunna",
       "plays": 22,
-      "last_week_plays": 15,
-      "change": "+5"
+      "last_week_plays": 13,
+      "change": "+8"
     },
     {
       "rank": 3,
       "name": "Kanye West",
       "plays": 20,
       "last_week_plays": 11,
-      "change": "+14"
+      "change": "+10"
     },
     {
       "rank": 4,
       "name": "Big Scarr",
       "plays": 19,
       "last_week_plays": 13,
-      "change": "+7"
+      "change": "+5"
     },
     {
       "rank": 5,
@@ -63,36 +63,36 @@
       "rank": 6,
       "name": "Future",
       "plays": 17,
-      "last_week_plays": 21,
+      "last_week_plays": 20,
       "change": "-3"
     },
     {
       "rank": 7,
       "name": "J. Cole",
       "plays": 16,
-      "last_week_plays": 21,
+      "last_week_plays": 20,
       "change": "-3"
     },
     {
       "rank": 8,
       "name": "21 Savage",
-      "plays": 14,
+      "plays": 13,
       "last_week_plays": 21,
       "change": "-6"
     },
     {
       "rank": 9,
       "name": "Tems",
-      "plays": 14,
-      "last_week_plays": 2,
-      "change": "+64"
+      "plays": 13,
+      "last_week_plays": 3,
+      "change": "+39"
     },
     {
       "rank": 10,
-      "name": "Pooh Shiesty",
+      "name": "Westside Gunn",
       "plays": 12,
-      "last_week_plays": 11,
-      "change": "+8"
+      "last_week_plays": 10,
+      "change": "+7"
     }
   ],
   "top_tracks": [
@@ -112,17 +112,17 @@
     },
     {
       "rank": 3,
-      "name": "Gangsta - Tems",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 4,
       "name": "COUNT UP - Gunna",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+357"
+      "change": "+329"
+    },
+    {
+      "rank": 4,
+      "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 5,
@@ -133,38 +133,38 @@
     },
     {
       "rank": 6,
-      "name": "Wanna Know Remix (feat. Drake) - Dave",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 7,
-      "name": "Wasting Time ( feat. Drake & The Neptunes ) - Brent Faiyaz",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 8,
       "name": "Jose Canseco (feat. Stove God Cooks) - Westside Gunn",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "Master P (feat. Tay Keith) - Pooh Shiesty",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+306"
+      "change": "+279"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "name": "Scholarships - Drake",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "Overdue (with Travis Scott) - Metro Boomin",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Heavy On My Heart - LUCKI",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+189"
     }
   ],
   "dropped_off": [],
@@ -187,31 +187,31 @@
         "plays": 2
       },
       {
-        "name": "Ozer",
-        "plays": 1
+        "name": "iyrus",
+        "plays": 2
       },
       {
-        "name": "YGTUT",
-        "plays": 1
+        "name": "Tezzus",
+        "plays": 2
       },
       {
-        "name": "Jazmine Sullivan",
-        "plays": 1
+        "name": "Biggs money",
+        "plays": 2
       },
       {
-        "name": "Method Man",
-        "plays": 1
+        "name": "Lito The Plug",
+        "plays": 2
       },
       {
-        "name": "Li 9",
-        "plays": 1
+        "name": "Yung Kayo",
+        "plays": 2
       },
       {
-        "name": "Fugees",
-        "plays": 1
+        "name": "Lil Unky",
+        "plays": 2
       }
     ],
-    "plays_of_new_tracks_pct": 43,
+    "plays_of_new_tracks_pct": 42,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -224,11 +224,11 @@
       "plays": 4
     },
     {
-      "track": "Gangsta - Tems",
+      "track": "COUNT UP - Gunna",
       "plays": 3
     },
     {
-      "track": "COUNT UP - Gunna",
+      "track": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
       "plays": 3
     },
     {
@@ -238,8 +238,8 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 5,
-    "Morning (5am-12pm)": 63,
-    "Afternoon (12pm-5pm)": 200,
+    "Morning (5am-12pm)": 59,
+    "Afternoon (12pm-5pm)": 198,
     "Evening (5pm-9pm)": 84,
     "Night (9pm-12am)": 38
   },
@@ -249,14 +249,14 @@
     "Wed": 48,
     "Thu": 99,
     "Fri": 7,
-    "Sat": 54,
+    "Sat": 48,
     "Sun": 38
   },
   "busiest_day": "Mon",
   "streaks": [
     {
       "artist": "Drake",
-      "days": 33
+      "days": 34
     },
     {
       "artist": "Lil Baby",
@@ -275,14 +275,14 @@
     "1970s": 1,
     "1980s": 2,
     "1990s": 23,
-    "2000s": 43,
-    "2010s": 82,
-    "2020s": 239
+    "2000s": 42,
+    "2010s": 80,
+    "2020s": 236
   },
   "listening_style": {
     "played_from": {
-      "other": 293,
-      "playlist": 76,
+      "other": 283,
+      "playlist": 80,
       "album": 21
     },
     "full_album_sessions": 1
