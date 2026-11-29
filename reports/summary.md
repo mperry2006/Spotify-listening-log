@@ -1,37 +1,37 @@
 # Listening Report
-**2026-11-21 to 2026-11-28** · updated 2026-11-28 21:10 ET
+**2026-11-22 to 2026-11-29** · updated 2026-11-29 05:31 ET
 
-**382 plays** (-37 vs last week) · **1299 minutes** · 204 artists · 329 songs
+**359 plays** (-71 vs last week) · **1215 minutes** · 202 artists · 312 songs
 
 _Counting real listens only. 0 skips left out (0% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 30 | = |
-| 2 | Gunna | 23 | +9 |
-| 3 | Kanye West | 20 | +12 |
-| 4 | Big Scarr | 19 | +4 |
-| 5 | J. Cole | 16 | -1 |
-| 6 | Lil Baby | 16 | -1 |
-| 7 | Future | 16 | -5 |
-| 8 | Westside Gunn | 13 | +5 |
-| 9 | Migos | 13 | +7 |
-| 10 | Tems | 13 | +40 |
+| 1 | Drake | 27 | = |
+| 2 | Gunna | 22 | +6 |
+| 3 | Kanye West | 20 | +15 |
+| 4 | Big Scarr | 19 | +9 |
+| 5 | Future | 16 | = |
+| 6 | Lil Baby | 15 | -2 |
+| 7 | J. Cole | 14 | -4 |
+| 8 | Migos | 13 | +6 |
+| 9 | Tems | 13 | +40 |
+| 10 | Westside Gunn | 13 | -1 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | Having Our Way (feat. Drake) - Migos | 5 | NEW |
 | 2 | Cookin (from GTAVI: The Album) - 21 Savage | 4 | NEW |
-| 3 | COUNT UP - Gunna | 3 | +325 |
-| 4 | Lemon Pepper Freestyle (feat. Rick Ross) - Drake | 3 | NEW |
-| 5 | E.I.F. - Conway the Machine | 3 | NEW |
-| 6 | Echo Long (feat. WestsideGunn & Meyhem Lauren) - Benny The Butcher | 3 | NEW |
-| 7 | Wine & Dine - YoungBoy Never Broke Again | 3 | +51 |
-| 8 | Overdue (with Travis Scott) - Metro Boomin | 2 | NEW |
-| 9 | Heavy On My Heart - LUCKI | 2 | +186 |
-| 10 | Do Not Disturb - Drake | 2 | NEW |
+| 3 | Lemon Pepper Freestyle (feat. Rick Ross) - Drake | 3 | NEW |
+| 4 | E.I.F. - Conway the Machine | 3 | NEW |
+| 5 | Echo Long (feat. WestsideGunn & Meyhem Lauren) - Benny The Butcher | 3 | NEW |
+| 6 | Wine & Dine - YoungBoy Never Broke Again | 3 | +42 |
+| 7 | Weak - SWV | 2 | NEW |
+| 8 | 25k jacket (feat. Lil Baby) - Gunna | 2 | +213 |
+| 9 | FEM - Davido | 2 | +75 |
+| 10 | Sip (Alcohol) - Joeboy | 2 | NEW |
 
 ## Discovery
 40% of plays were songs not in your log before this week.
@@ -40,7 +40,6 @@ New artists: Grand Theft Auto VI (4), SWV (2), Sada Baby (2), Foogiano (2), iyru
 ## On repeat (3+ plays)
 - Having Our Way (feat. Drake) - Migos - 5x
 - Cookin (from GTAVI: The Album) - 21 Savage - 4x
-- COUNT UP - Gunna - 3x
 - Lemon Pepper Freestyle (feat. Rick Ross) - Drake - 3x
 - E.I.F. - Conway the Machine - 3x
 - Echo Long (feat. WestsideGunn & Meyhem Lauren) - Benny The Butcher - 3x
@@ -48,19 +47,19 @@ New artists: Grand Theft Auto VI (4), SWV (2), Sada Baby (2), Foogiano (2), iyru
 
 ## When you listen
 ```
-Late night (12am-5am)  █ 5
+Late night (12am-5am)   1
 Morning (5am-12pm)     ██████ 59
 Afternoon (12pm-5pm)   ████████████████████ 195
 Evening (5pm-9pm)      █████████ 85
-Night (9pm-12am)       ████ 38
+Night (9pm-12am)       ██ 19
 
 Mon                    ████████████████████ 101
 Tue                    █████████ 43
 Wed                    ██████████ 48
 Thu                    ████████████████████ 99
 Fri                    █ 7
-Sat                    █████████ 46
-Sun                    ████████ 38
+Sat                    █████ 27
+Sun                    ███████ 34
 ```
 
 ## Streaks
@@ -70,10 +69,10 @@ Sun                    ████████ 38
 - The Alchemist: 4 days in a row
 
 ## Eras
-1970s: 1, 1980s: 2, 1990s: 24, 2000s: 42, 2010s: 81, 2020s: 232
+1970s: 1, 1980s: 2, 1990s: 21, 2000s: 37, 2010s: 76, 2020s: 222
 
 ## How you listen
-Played from: other 264, playlist 97, album 21
+Played from: other 259, playlist 79, album 21
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 2439 plays recorded total._
+_Log started 2026-10-26 · 2440 plays recorded total._
