@@ -1,41 +1,51 @@
 {
-  "generated_at": "2026-11-29T05:31-05:00",
+  "generated_at": "2026-11-29T14:20-05:00",
   "window": {
     "start": "2026-11-22",
     "end": "2026-11-29"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2440,
+  "total_plays_logged": 2459,
   "this_week": {
-    "plays": 359,
-    "minutes": 1215,
-    "unique_tracks": 312,
-    "unique_artists": 202
+    "plays": 364,
+    "minutes": 1224,
+    "unique_tracks": 318,
+    "unique_artists": 201
   },
   "last_week": {
-    "plays": 430,
-    "minutes": 1405
+    "plays": 417,
+    "minutes": 1373
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 0,
-    "skipped_plays": 0,
-    "most_skipped_tracks": [],
-    "most_skipped_artists": []
+    "skipped_plays": 1,
+    "most_skipped_tracks": [
+      {
+        "track": "The Recipe - SiR",
+        "skips": 1
+      }
+    ],
+    "most_skipped_artists": [
+      {
+        "artist": "SiR",
+        "skips": 1
+      }
+    ]
   },
   "top_artists": [
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 27,
-      "last_week_plays": 30,
+      "plays": 26,
+      "last_week_plays": 31,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 22,
-      "last_week_plays": 14,
+      "plays": 21,
+      "last_week_plays": 15,
       "change": "+6"
     },
     {
@@ -43,65 +53,65 @@
       "name": "Kanye West",
       "plays": 20,
       "last_week_plays": 10,
-      "change": "+15"
+      "change": "+13"
     },
     {
       "rank": 4,
       "name": "Big Scarr",
       "plays": 19,
-      "last_week_plays": 12,
-      "change": "+9"
+      "last_week_plays": 11,
+      "change": "+8"
     },
     {
       "rank": 5,
-      "name": "Future",
-      "plays": 16,
-      "last_week_plays": 20,
-      "change": "="
-    },
-    {
-      "rank": 6,
-      "name": "Lil Baby",
-      "plays": 15,
-      "last_week_plays": 20,
-      "change": "-2"
-    },
-    {
-      "rank": 7,
       "name": "J. Cole",
       "plays": 14,
       "last_week_plays": 22,
-      "change": "-4"
+      "change": "-2"
     },
     {
-      "rank": 8,
-      "name": "Migos",
-      "plays": 13,
-      "last_week_plays": 11,
-      "change": "+6"
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "name": "Tems",
       "plays": 13,
       "last_week_plays": 3,
-      "change": "+40"
+      "change": "+43"
+    },
+    {
+      "rank": 7,
+      "name": "Future",
+      "plays": 13,
+      "last_week_plays": 23,
+      "change": "-5"
+    },
+    {
+      "rank": 8,
+      "name": "Lil Baby",
+      "plays": 13,
+      "last_week_plays": 21,
+      "change": "-3"
+    },
+    {
+      "rank": 9,
+      "name": "Westside Gunn",
+      "plays": 13,
+      "last_week_plays": 11,
+      "change": "+2"
     },
     {
       "rank": 10,
-      "name": "Westside Gunn",
-      "plays": 13,
-      "last_week_plays": 13,
-      "change": "-1"
+      "name": "Young Thug",
+      "plays": 12,
+      "last_week_plays": 5,
+      "change": "+27"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "Having Our Way (feat. Drake) - Migos",
-      "plays": 5,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "plays": 4,
+      "last_week_plays": 1,
+      "change": "+369"
     },
     {
       "rank": 2,
@@ -135,36 +145,36 @@
       "rank": 6,
       "name": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+42"
-    },
-    {
-      "rank": 7,
-      "name": "Weak - SWV",
-      "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
-      "name": "25k jacket (feat. Lil Baby) - Gunna",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+213"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "name": "FEM - Davido",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+75"
+      "change": "+55"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "name": "Sip (Alcohol) - Joeboy",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "Commas - Ayra Starr",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Wickedest - Tems",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+178"
     }
   ],
   "dropped_off": [],
@@ -175,15 +185,15 @@
         "plays": 4
       },
       {
-        "name": "SWV",
-        "plays": 2
-      },
-      {
         "name": "Sada Baby",
         "plays": 2
       },
       {
         "name": "Foogiano",
+        "plays": 2
+      },
+      {
+        "name": "Miguel",
         "plays": 2
       },
       {
@@ -211,13 +221,13 @@
         "plays": 2
       }
     ],
-    "plays_of_new_tracks_pct": 40,
+    "plays_of_new_tracks_pct": 43,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "Having Our Way (feat. Drake) - Migos",
-      "plays": 5
+      "plays": 4
     },
     {
       "track": "Cookin (from GTAVI: The Album) - 21 Savage",
@@ -242,8 +252,8 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 1,
-    "Morning (5am-12pm)": 59,
-    "Afternoon (12pm-5pm)": 195,
+    "Morning (5am-12pm)": 50,
+    "Afternoon (12pm-5pm)": 209,
     "Evening (5pm-9pm)": 85,
     "Night (9pm-12am)": 19
   },
@@ -254,7 +264,7 @@
     "Thu": 99,
     "Fri": 7,
     "Sat": 27,
-    "Sun": 34
+    "Sun": 39
   },
   "busiest_day": "Mon",
   "streaks": [
@@ -278,18 +288,18 @@
   "release_eras": {
     "1970s": 1,
     "1980s": 2,
-    "1990s": 21,
-    "2000s": 37,
-    "2010s": 76,
-    "2020s": 222
+    "1990s": 19,
+    "2000s": 38,
+    "2010s": 77,
+    "2020s": 227
   },
   "listening_style": {
     "played_from": {
-      "other": 259,
-      "playlist": 79,
-      "album": 21
+      "other": 255,
+      "playlist": 72,
+      "album": 37
     },
-    "full_album_sessions": 1
+    "full_album_sessions": 2
   },
   "spotify_top_snapshot": {
     "short_term": {
