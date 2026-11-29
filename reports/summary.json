@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28T15:58-05:00",
+  "generated_at": "2026-11-28T21:10-05:00",
   "window": {
     "start": "2026-11-21",
     "end": "2026-11-28"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2417,
+  "total_plays_logged": 2439,
   "this_week": {
-    "plays": 384,
-    "minutes": 1300,
-    "unique_tracks": 331,
-    "unique_artists": 210
+    "plays": 382,
+    "minutes": 1299,
+    "unique_tracks": 329,
+    "unique_artists": 204
   },
   "last_week": {
-    "plays": 400,
-    "minutes": 1306
+    "plays": 419,
+    "minutes": 1357
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -27,72 +27,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 32,
+      "plays": 30,
       "last_week_plays": 27,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 22,
+      "plays": 23,
       "last_week_plays": 13,
-      "change": "+8"
+      "change": "+9"
     },
     {
       "rank": 3,
       "name": "Kanye West",
       "plays": 20,
       "last_week_plays": 11,
-      "change": "+10"
+      "change": "+12"
     },
     {
       "rank": 4,
       "name": "Big Scarr",
       "plays": 19,
       "last_week_plays": 13,
-      "change": "+5"
+      "change": "+4"
     },
     {
       "rank": 5,
-      "name": "Lil Baby",
-      "plays": 17,
-      "last_week_plays": 17,
-      "change": "="
-    },
-    {
-      "rank": 6,
-      "name": "Future",
-      "plays": 17,
-      "last_week_plays": 20,
-      "change": "-3"
-    },
-    {
-      "rank": 7,
       "name": "J. Cole",
       "plays": 16,
       "last_week_plays": 20,
-      "change": "-3"
+      "change": "-1"
+    },
+    {
+      "rank": 6,
+      "name": "Lil Baby",
+      "plays": 16,
+      "last_week_plays": 19,
+      "change": "-1"
+    },
+    {
+      "rank": 7,
+      "name": "Future",
+      "plays": 16,
+      "last_week_plays": 21,
+      "change": "-5"
     },
     {
       "rank": 8,
-      "name": "21 Savage",
+      "name": "Westside Gunn",
       "plays": 13,
-      "last_week_plays": 21,
-      "change": "-6"
+      "last_week_plays": 12,
+      "change": "+5"
     },
     {
       "rank": 9,
-      "name": "Tems",
+      "name": "Migos",
       "plays": 13,
-      "last_week_plays": 3,
-      "change": "+39"
+      "last_week_plays": 11,
+      "change": "+7"
     },
     {
       "rank": 10,
-      "name": "Westside Gunn",
-      "plays": 12,
-      "last_week_plays": 10,
-      "change": "+7"
+      "name": "Tems",
+      "plays": 13,
+      "last_week_plays": 3,
+      "change": "+40"
     }
   ],
   "top_tracks": [
@@ -115,7 +115,7 @@
       "name": "COUNT UP - Gunna",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+329"
+      "change": "+325"
     },
     {
       "rank": 4,
@@ -126,45 +126,45 @@
     },
     {
       "rank": 5,
-      "name": "Echo Long (feat. WestsideGunn & Meyhem Lauren) - Benny The Butcher",
+      "name": "E.I.F. - Conway the Machine",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 6,
-      "name": "Jose Canseco (feat. Stove God Cooks) - Westside Gunn",
-      "plays": 2,
+      "name": "Echo Long (feat. WestsideGunn & Meyhem Lauren) - Benny The Butcher",
+      "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 7,
-      "name": "Master P (feat. Tay Keith) - Pooh Shiesty",
-      "plays": 2,
+      "name": "Wine & Dine - YoungBoy Never Broke Again",
+      "plays": 3,
       "last_week_plays": 1,
-      "change": "+279"
+      "change": "+51"
     },
     {
       "rank": 8,
-      "name": "Scholarships - Drake",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 9,
       "name": "Overdue (with Travis Scott) - Metro Boomin",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Heavy On My Heart - LUCKI",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+189"
+      "change": "+186"
+    },
+    {
+      "rank": 10,
+      "name": "Do Not Disturb - Drake",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
@@ -211,7 +211,7 @@
         "plays": 2
       }
     ],
-    "plays_of_new_tracks_pct": 42,
+    "plays_of_new_tracks_pct": 40,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -232,15 +232,23 @@
       "plays": 3
     },
     {
+      "track": "E.I.F. - Conway the Machine",
+      "plays": 3
+    },
+    {
       "track": "Echo Long (feat. WestsideGunn & Meyhem Lauren) - Benny The Butcher",
+      "plays": 3
+    },
+    {
+      "track": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 5,
     "Morning (5am-12pm)": 59,
-    "Afternoon (12pm-5pm)": 198,
-    "Evening (5pm-9pm)": 84,
+    "Afternoon (12pm-5pm)": 195,
+    "Evening (5pm-9pm)": 85,
     "Night (9pm-12am)": 38
   },
   "day_of_week": {
@@ -249,7 +257,7 @@
     "Wed": 48,
     "Thu": 99,
     "Fri": 7,
-    "Sat": 48,
+    "Sat": 46,
     "Sun": 38
   },
   "busiest_day": "Mon",
@@ -260,29 +268,29 @@
     },
     {
       "artist": "Lil Baby",
-      "days": 13
+      "days": 14
     },
     {
       "artist": "Gunna",
-      "days": 6
+      "days": 7
     },
     {
       "artist": "The Alchemist",
-      "days": 3
+      "days": 4
     }
   ],
   "release_eras": {
     "1970s": 1,
     "1980s": 2,
-    "1990s": 23,
+    "1990s": 24,
     "2000s": 42,
-    "2010s": 80,
-    "2020s": 236
+    "2010s": 81,
+    "2020s": 232
   },
   "listening_style": {
     "played_from": {
-      "other": 283,
-      "playlist": 80,
+      "other": 264,
+      "playlist": 97,
       "album": 21
     },
     "full_album_sessions": 1
