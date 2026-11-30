@@ -1,20 +1,20 @@
 # Listening Report
-**2026-11-22 to 2026-11-29** · updated 2026-11-29 20:57 ET
+**2026-11-23 to 2026-11-30** · updated 2026-11-30 06:44 ET
 
-**394 plays** (-1 vs last week) · **1313 minutes** · 219 artists · 343 songs
+**411 plays** (+16 vs last week) · **1377 minutes** · 225 artists · 355 songs
 
 _Counting real listens only. 1 skips left out (0% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 27 | = |
+| 1 | Drake | 32 | = |
 | 2 | Gunna | 22 | +6 |
 | 3 | Big Scarr | 21 | +7 |
-| 4 | Kanye West | 19 | +13 |
-| 5 | J. Cole | 15 | -2 |
-| 6 | Young Thug | 14 | +28 |
-| 7 | Future | 14 | -5 |
+| 4 | Kanye West | 20 | +13 |
+| 5 | J. Cole | 17 | -2 |
+| 6 | Future | 15 | -4 |
+| 7 | Young Thug | 14 | +27 |
 | 8 | Westside Gunn | 14 | +6 |
 | 9 | GIVĒON | 14 | +143 |
 | 10 | Lil Baby | 13 | -6 |
@@ -51,32 +51,31 @@ New artists: Grand Theft Auto VI (4), Sada Baby (2), Foogiano (2), Real Bad Man 
 
 ## When you listen
 ```
-Late night (12am-5am)   1
+Late night (12am-5am)  █ 10
 Morning (5am-12pm)     █████ 50
 Afternoon (12pm-5pm)   ████████████████████ 206
 Evening (5pm-9pm)      ███████████ 118
-Night (9pm-12am)       ██ 19
+Night (9pm-12am)       ███ 27
 
-Mon                    ████████████████████ 101
-Tue                    █████████ 43
-Wed                    ██████████ 48
-Thu                    ████████████████████ 99
+Mon                    ████████████████████ 110
+Tue                    ████████ 43
+Wed                    █████████ 48
+Thu                    ██████████████████ 99
 Fri                    █ 7
 Sat                    █████ 27
-Sun                    ██████████████ 69
+Sun                    ██████████████ 77
 ```
 
 ## Streaks
-- Drake: 35 days in a row
-- Lil Baby: 14 days in a row
+- Drake: 36 days in a row
 - Gunna: 8 days in a row
 - The Alchemist: 5 days in a row
 
 ## Eras
-1970s: 1, 1980s: 2, 1990s: 20, 2000s: 37, 2010s: 83, 2020s: 251
+1970s: 1, 1980s: 2, 1990s: 21, 2000s: 37, 2010s: 87, 2020s: 263
 
 ## How you listen
-Played from: other 303, playlist 54, album 37
+Played from: other 320, playlist 54, album 37
 Full-album sessions (4+ tracks in a row): 2
 
-_Log started 2026-10-26 · 2509 plays recorded total._
+_Log started 2026-10-26 · 2526 plays recorded total._
