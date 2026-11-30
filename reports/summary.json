@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-29T14:20-05:00",
+  "generated_at": "2026-11-29T20:57-05:00",
   "window": {
     "start": "2026-11-22",
     "end": "2026-11-29"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2459,
+  "total_plays_logged": 2509,
   "this_week": {
-    "plays": 364,
-    "minutes": 1224,
-    "unique_tracks": 318,
-    "unique_artists": 201
+    "plays": 394,
+    "minutes": 1313,
+    "unique_tracks": 343,
+    "unique_artists": 219
   },
   "last_week": {
-    "plays": 417,
-    "minutes": 1373
+    "plays": 395,
+    "minutes": 1284
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -37,88 +37,88 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 26,
+      "plays": 27,
       "last_week_plays": 31,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 21,
-      "last_week_plays": 15,
+      "plays": 22,
+      "last_week_plays": 14,
       "change": "+6"
     },
     {
       "rank": 3,
-      "name": "Kanye West",
-      "plays": 20,
-      "last_week_plays": 10,
-      "change": "+13"
+      "name": "Big Scarr",
+      "plays": 21,
+      "last_week_plays": 11,
+      "change": "+7"
     },
     {
       "rank": 4,
-      "name": "Big Scarr",
+      "name": "Kanye West",
       "plays": 19,
-      "last_week_plays": 11,
-      "change": "+8"
+      "last_week_plays": 9,
+      "change": "+13"
     },
     {
       "rank": 5,
       "name": "J. Cole",
-      "plays": 14,
+      "plays": 15,
       "last_week_plays": 22,
       "change": "-2"
     },
     {
       "rank": 6,
-      "name": "Tems",
-      "plays": 13,
-      "last_week_plays": 3,
-      "change": "+43"
+      "name": "Young Thug",
+      "plays": 14,
+      "last_week_plays": 5,
+      "change": "+28"
     },
     {
       "rank": 7,
       "name": "Future",
-      "plays": 13,
-      "last_week_plays": 23,
+      "plays": 14,
+      "last_week_plays": 22,
       "change": "-5"
     },
     {
       "rank": 8,
-      "name": "Lil Baby",
-      "plays": 13,
-      "last_week_plays": 21,
-      "change": "-3"
+      "name": "Westside Gunn",
+      "plays": 14,
+      "last_week_plays": 10,
+      "change": "+6"
     },
     {
       "rank": 9,
-      "name": "Westside Gunn",
-      "plays": 13,
-      "last_week_plays": 11,
-      "change": "+2"
+      "name": "GIVĒON",
+      "plays": 14,
+      "last_week_plays": 1,
+      "change": "+143"
     },
     {
       "rank": 10,
-      "name": "Young Thug",
-      "plays": 12,
-      "last_week_plays": 5,
-      "change": "+27"
+      "name": "Lil Baby",
+      "plays": 13,
+      "last_week_plays": 21,
+      "change": "-6"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Having Our Way (feat. Drake) - Migos",
-      "plays": 4,
-      "last_week_plays": 1,
-      "change": "+369"
-    },
-    {
-      "rank": 2,
       "name": "Cookin (from GTAVI: The Album) - 21 Savage",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
+    },
+    {
+      "rank": 2,
+      "name": "Having Our Way (feat. Drake) - Migos",
+      "plays": 3,
+      "last_week_plays": 2,
+      "change": "+31"
     },
     {
       "rank": 3,
@@ -150,31 +150,31 @@
     },
     {
       "rank": 7,
-      "name": "FEM - Davido",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+55"
-    },
-    {
-      "rank": 8,
-      "name": "Sip (Alcohol) - Joeboy",
-      "plays": 2,
+      "name": "HALL OF FAME - EST Gee",
+      "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 8,
+      "name": "COUNT UP - Gunna",
+      "plays": 2,
+      "last_week_plays": 2,
+      "change": "+24"
+    },
+    {
       "rank": 9,
-      "name": "Commas - Ayra Starr",
+      "name": "Too Much Jewelry - Migos",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Wickedest - Tems",
+      "name": "Pressin (feat. King Von) - Sada Baby",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+178"
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
@@ -193,6 +193,18 @@
         "plays": 2
       },
       {
+        "name": "Real Bad Man",
+        "plays": 2
+      },
+      {
+        "name": "EARTHGANG",
+        "plays": 2
+      },
+      {
+        "name": "Saba",
+        "plays": 2
+      },
+      {
         "name": "Miguel",
         "plays": 2
       },
@@ -207,31 +219,19 @@
       {
         "name": "Biggs money",
         "plays": 2
-      },
-      {
-        "name": "Lito The Plug",
-        "plays": 2
-      },
-      {
-        "name": "Yung Kayo",
-        "plays": 2
-      },
-      {
-        "name": "Lil Unky",
-        "plays": 2
       }
     ],
-    "plays_of_new_tracks_pct": 43,
+    "plays_of_new_tracks_pct": 47,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
-      "track": "Having Our Way (feat. Drake) - Migos",
+      "track": "Cookin (from GTAVI: The Album) - 21 Savage",
       "plays": 4
     },
     {
-      "track": "Cookin (from GTAVI: The Album) - 21 Savage",
-      "plays": 4
+      "track": "Having Our Way (feat. Drake) - Migos",
+      "plays": 3
     },
     {
       "track": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
@@ -248,13 +248,17 @@
     {
       "track": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 3
+    },
+    {
+      "track": "HALL OF FAME - EST Gee",
+      "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 1,
     "Morning (5am-12pm)": 50,
-    "Afternoon (12pm-5pm)": 209,
-    "Evening (5pm-9pm)": 85,
+    "Afternoon (12pm-5pm)": 206,
+    "Evening (5pm-9pm)": 118,
     "Night (9pm-12am)": 19
   },
   "day_of_week": {
@@ -264,13 +268,13 @@
     "Thu": 99,
     "Fri": 7,
     "Sat": 27,
-    "Sun": 39
+    "Sun": 69
   },
   "busiest_day": "Mon",
   "streaks": [
     {
       "artist": "Drake",
-      "days": 34
+      "days": 35
     },
     {
       "artist": "Lil Baby",
@@ -278,25 +282,25 @@
     },
     {
       "artist": "Gunna",
-      "days": 7
+      "days": 8
     },
     {
       "artist": "The Alchemist",
-      "days": 4
+      "days": 5
     }
   ],
   "release_eras": {
     "1970s": 1,
     "1980s": 2,
-    "1990s": 19,
-    "2000s": 38,
-    "2010s": 77,
-    "2020s": 227
+    "1990s": 20,
+    "2000s": 37,
+    "2010s": 83,
+    "2020s": 251
   },
   "listening_style": {
     "played_from": {
-      "other": 255,
-      "playlist": 72,
+      "other": 303,
+      "playlist": 54,
       "album": 37
     },
     "full_album_sessions": 2
