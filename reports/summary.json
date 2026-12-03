@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-02T12:29-05:00",
+  "generated_at": "2026-12-03T14:33-05:00",
   "window": {
-    "start": "2026-11-25",
-    "end": "2026-12-02"
+    "start": "2026-11-26",
+    "end": "2026-12-03"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2626,
+  "total_plays_logged": 2676,
   "this_week": {
-    "plays": 351,
-    "minutes": 1195,
-    "unique_tracks": 315,
+    "plays": 321,
+    "minutes": 1055,
+    "unique_tracks": 292,
     "unique_artists": 205
   },
   "last_week": {
-    "plays": 387,
-    "minutes": 1226
+    "plays": 393,
+    "minutes": 1277
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,88 +69,88 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 23,
-      "last_week_plays": 30,
+      "plays": 17,
+      "last_week_plays": 34,
       "change": "="
     },
     {
       "rank": 2,
-      "name": "Kanye West",
-      "plays": 22,
+      "name": "LUCKI",
+      "plays": 15,
       "last_week_plays": 7,
-      "change": "+18"
+      "change": "+23"
     },
     {
       "rank": 3,
       "name": "Gunna",
-      "plays": 16,
+      "plays": 14,
       "last_week_plays": 18,
-      "change": "+3"
+      "change": "+2"
     },
     {
       "rank": 4,
-      "name": "The Alchemist",
-      "plays": 15,
-      "last_week_plays": 8,
-      "change": "+14"
+      "name": "Kanye West",
+      "plays": 14,
+      "last_week_plays": 14,
+      "change": "+6"
     },
     {
       "rank": 5,
       "name": "Freddie Gibbs",
-      "plays": 14,
-      "last_week_plays": 6,
-      "change": "+21"
+      "plays": 13,
+      "last_week_plays": 7,
+      "change": "+18"
     },
     {
       "rank": 6,
-      "name": "Tems",
-      "plays": 12,
-      "last_week_plays": 7,
-      "change": "+17"
-    },
-    {
-      "rank": 7,
       "name": "GIVĒON",
       "plays": 12,
       "last_week_plays": 3,
-      "change": "+44"
+      "change": "+37"
+    },
+    {
+      "rank": 7,
+      "name": "The Alchemist",
+      "plays": 11,
+      "last_week_plays": 11,
+      "change": "+8"
     },
     {
       "rank": 8,
-      "name": "Young Thug",
+      "name": "Leon Thomas",
       "plays": 11,
-      "last_week_plays": 7,
-      "change": "+14"
+      "last_week_plays": 4,
+      "change": "+30"
     },
     {
       "rank": 9,
-      "name": "Curren$y",
+      "name": "Young Thug",
       "plays": 10,
-      "last_week_plays": 7,
-      "change": "+12"
+      "last_week_plays": 8,
+      "change": "+11"
     },
     {
       "rank": 10,
-      "name": "J. Cole",
-      "plays": 9,
-      "last_week_plays": 22,
+      "name": "Future",
+      "plays": 10,
+      "last_week_plays": 20,
       "change": "-6"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "HALL OF FAME - EST Gee",
-      "plays": 4,
+      "name": "Bvlgari - Young Stoner Life",
+      "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 2,
-      "name": "Bvlgari - Young Stoner Life",
+      "name": "HALL OF FAME - EST Gee",
       "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+280"
     },
     {
       "rank": 3,
@@ -164,46 +164,46 @@
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+38"
+      "change": "+30"
     },
     {
       "rank": 5,
-      "name": "Pallbearers - Rylo Rodriguez",
+      "name": "Be Happy - Mary J. Blige",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 6,
-      "name": "Drive Slow (feat. Kanye West & GLC) - Paul Wall",
+      "name": "Freak Like Me - Adina Howard",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 7,
-      "name": "Chocolate (feat. Young Thug and Gunna) - Quavo",
+      "name": "Happy - Ashanti",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+57"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
+      "name": "Who You Foolin - Gunna",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+271"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "PIECES ON MY NECK. FT. 21 SAVAGE. - YFN Lucci",
+      "name": "Rain On Me - Ashanti",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Sacrifices (with EARTHGANG & J. Cole feat. Smino & Saba) - Dreamville",
+      "name": "96 Nauti Windbreaker Shit - Rome Streetz",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -212,6 +212,10 @@
   "dropped_off": [],
   "discovery": {
     "new_artists": [
+      {
+        "name": "YTB Fatt",
+        "plays": 4
+      },
       {
         "name": "iyrus",
         "plays": 3
@@ -241,28 +245,24 @@
         "plays": 3
       },
       {
-        "name": "YFN Lucci",
+        "name": "Kali Uchis",
         "plays": 2
       },
       {
-        "name": "EARTHGANG",
-        "plays": 2
-      },
-      {
-        "name": "Saba",
+        "name": "Unknown Mortal Orchestra",
         "plays": 2
       }
     ],
-    "plays_of_new_tracks_pct": 49,
+    "plays_of_new_tracks_pct": 50,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
-      "track": "HALL OF FAME - EST Gee",
-      "plays": 4
+      "track": "Bvlgari - Young Stoner Life",
+      "plays": 3
     },
     {
-      "track": "Bvlgari - Young Stoner Life",
+      "track": "HALL OF FAME - EST Gee",
       "plays": 3
     },
     {
@@ -276,58 +276,58 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 20,
-    "Morning (5am-12pm)": 47,
-    "Afternoon (12pm-5pm)": 148,
-    "Evening (5pm-9pm)": 98,
-    "Night (9pm-12am)": 38
+    "Morning (5am-12pm)": 35,
+    "Afternoon (12pm-5pm)": 102,
+    "Evening (5pm-9pm)": 101,
+    "Night (9pm-12am)": 63
   },
   "day_of_week": {
     "Mon": 17,
     "Tue": 74,
-    "Wed": 50,
-    "Thu": 99,
+    "Wed": 51,
+    "Thu": 68,
     "Fri": 7,
     "Sat": 27,
     "Sun": 77
   },
-  "busiest_day": "Thu",
+  "busiest_day": "Sun",
   "streaks": [
     {
       "artist": "Drake",
-      "days": 38
-    },
-    {
-      "artist": "J. Cole",
-      "days": 3
-    },
-    {
-      "artist": "Tems",
-      "days": 3
+      "days": 39
     },
     {
       "artist": "Kanye West",
+      "days": 4
+    },
+    {
+      "artist": "Curren$y",
       "days": 3
     },
     {
       "artist": "Brent Faiyaz",
       "days": 3
+    },
+    {
+      "artist": "Playboi Carti",
+      "days": 3
     }
   ],
   "release_eras": {
     "1970s": 2,
-    "1980s": 2,
-    "1990s": 22,
-    "2000s": 36,
-    "2010s": 84,
-    "2020s": 205
+    "1980s": 1,
+    "1990s": 19,
+    "2000s": 24,
+    "2010s": 76,
+    "2020s": 199
   },
   "listening_style": {
     "played_from": {
-      "other": 267,
-      "playlist": 67,
-      "album": 17
+      "other": 241,
+      "playlist": 62,
+      "album": 18
     },
-    "full_album_sessions": 1
+    "full_album_sessions": 2
   },
   "spotify_top_snapshot": {
     "short_term": {
@@ -335,13 +335,13 @@
         "Drake",
         "J. Cole",
         "Future",
+        "Gunna",
         "Westside Gunn",
         "21 Savage",
-        "Gunna",
         "Migos",
-        "Lil Wayne",
         "Travis Scott",
-        "Lil Baby"
+        "Lil Baby",
+        "Big Scarr"
       ]
     },
     "medium_term": {
