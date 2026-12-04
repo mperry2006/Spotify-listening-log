@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04T05:17-05:00",
+  "generated_at": "2026-12-04T14:14-05:00",
   "window": {
     "start": "2026-11-27",
     "end": "2026-12-04"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2726,
+  "total_plays_logged": 2728,
   "this_week": {
-    "plays": 313,
-    "minutes": 976,
-    "unique_tracks": 284,
+    "plays": 309,
+    "minutes": 963,
+    "unique_tracks": 280,
     "unique_artists": 193
   },
   "last_week": {
-    "plays": 413,
-    "minutes": 1385
+    "plays": 406,
+    "minutes": 1363
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 2,
+    "skip_rate_pct": 3,
     "skipped_plays": 8,
     "most_skipped_tracks": [
       {
@@ -68,38 +68,38 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Drake",
-      "plays": 17,
-      "last_week_plays": 35,
-      "change": "="
-    },
-    {
-      "rank": 2,
       "name": "LUCKI",
       "plays": 17,
       "last_week_plays": 8,
       "change": "+20"
     },
     {
+      "rank": 2,
+      "name": "Drake",
+      "plays": 16,
+      "last_week_plays": 34,
+      "change": "-1"
+    },
+    {
       "rank": 3,
       "name": "Freddie Gibbs",
       "plays": 16,
       "last_week_plays": 6,
-      "change": "+23"
+      "change": "+22"
     },
     {
       "rank": 4,
       "name": "The Alchemist",
       "plays": 13,
-      "last_week_plays": 11,
-      "change": "+8"
+      "last_week_plays": 12,
+      "change": "+6"
     },
     {
       "rank": 5,
       "name": "GIVĒON",
       "plays": 13,
       "last_week_plays": 2,
-      "change": "+83"
+      "change": "+82"
     },
     {
       "rank": 6,
@@ -113,97 +113,97 @@
       "name": "Leon Thomas",
       "plays": 12,
       "last_week_plays": 4,
-      "change": "+31"
+      "change": "+27"
     },
     {
       "rank": 8,
-      "name": "Gunna",
+      "name": "Veeze",
       "plays": 11,
-      "last_week_plays": 23,
-      "change": "-6"
+      "last_week_plays": 4,
+      "change": "+27"
     },
     {
       "rank": 9,
-      "name": "Veeze",
-      "plays": 11,
-      "last_week_plays": 5,
-      "change": "+19"
+      "name": "Gunna",
+      "plays": 10,
+      "last_week_plays": 22,
+      "change": "-7"
     },
     {
       "rank": 10,
-      "name": "EST Gee",
+      "name": "Pooh Shiesty",
       "plays": 10,
-      "last_week_plays": 5,
-      "change": "+23"
+      "last_week_plays": 12,
+      "change": "+1"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "HALL OF FAME - EST Gee",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+258"
-    },
-    {
-      "rank": 2,
       "name": "Like I Want You - GIVĒON",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Eternal Light - Free Nationals",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+19"
+      "change": "+16"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Bvlgari - Young Stoner Life",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+347"
+      "change": "+340"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
       "plays": 2,
       "last_week_plays": 2,
-      "change": "+29"
+      "change": "+26"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+236"
+      "change": "+229"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Frosted Flakes - Quality Control",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra) - Free Nationals",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "No Clues (feat. Big Scarr) - Pooh Shiesty",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -223,10 +223,6 @@
       {
         "name": "Fat Wizza",
         "plays": 3
-      },
-      {
-        "name": "Kali Uchis",
-        "plays": 2
       },
       {
         "name": "Unknown Mortal Orchestra",
@@ -251,16 +247,16 @@
       {
         "name": "River Tiber",
         "plays": 1
+      },
+      {
+        "name": "IDK",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 47,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
-    {
-      "track": "HALL OF FAME - EST Gee",
-      "plays": 3
-    },
     {
       "track": "Like I Want You - GIVĒON",
       "plays": 3
@@ -280,8 +276,8 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 25,
-    "Morning (5am-12pm)": 35,
-    "Afternoon (12pm-5pm)": 84,
+    "Morning (5am-12pm)": 32,
+    "Afternoon (12pm-5pm)": 83,
     "Evening (5pm-9pm)": 98,
     "Night (9pm-12am)": 71
   },
@@ -290,7 +286,7 @@
     "Tue": 74,
     "Wed": 51,
     "Thu": 55,
-    "Fri": 12,
+    "Fri": 8,
     "Sat": 27,
     "Sun": 77
   },
@@ -321,12 +317,12 @@
     "1970s": 1,
     "1990s": 6,
     "2000s": 8,
-    "2010s": 73,
-    "2020s": 225
+    "2010s": 72,
+    "2020s": 222
   },
   "listening_style": {
     "played_from": {
-      "other": 197,
+      "other": 193,
       "playlist": 99,
       "album": 17
     },
