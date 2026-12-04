@@ -1,7 +1,7 @@
 # Listening Report
-**2026-11-26 to 2026-12-03** · updated 2026-12-03 14:33 ET
+**2026-11-27 to 2026-12-04** · updated 2026-12-04 05:17 ET
 
-**321 plays** (-72 vs last week) · **1055 minutes** · 205 artists · 292 songs
+**313 plays** (-100 vs last week) · **976 minutes** · 193 artists · 284 songs
 
 _Counting real listens only. 8 skips left out (2% skip rate)._
 
@@ -9,37 +9,38 @@ _Counting real listens only. 8 skips left out (2% skip rate)._
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
 | 1 | Drake | 17 | = |
-| 2 | LUCKI | 15 | +23 |
-| 3 | Gunna | 14 | +2 |
-| 4 | Kanye West | 14 | +6 |
-| 5 | Freddie Gibbs | 13 | +18 |
-| 6 | GIVĒON | 12 | +37 |
-| 7 | The Alchemist | 11 | +8 |
-| 8 | Leon Thomas | 11 | +30 |
-| 9 | Young Thug | 10 | +11 |
-| 10 | Future | 10 | -6 |
+| 2 | LUCKI | 17 | +20 |
+| 3 | Freddie Gibbs | 16 | +23 |
+| 4 | The Alchemist | 13 | +8 |
+| 5 | GIVĒON | 13 | +83 |
+| 6 | Future | 13 | = |
+| 7 | Leon Thomas | 12 | +31 |
+| 8 | Gunna | 11 | -6 |
+| 9 | Veeze | 11 | +19 |
+| 10 | EST Gee | 10 | +23 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
-| 1 | Bvlgari - Young Stoner Life | 3 | NEW |
-| 2 | HALL OF FAME - EST Gee | 3 | +280 |
-| 3 | Eternal Light - Free Nationals | 3 | NEW |
-| 4 | FEM - Davido | 3 | +30 |
-| 5 | Be Happy - Mary J. Blige | 2 | NEW |
-| 6 | Freak Like Me - Adina Howard | 2 | NEW |
-| 7 | Happy - Ashanti | 2 | NEW |
-| 8 | Who You Foolin - Gunna | 2 | NEW |
-| 9 | Rain On Me - Ashanti | 2 | NEW |
-| 10 | 96 Nauti Windbreaker Shit - Rome Streetz | 2 | NEW |
+| 1 | HALL OF FAME - EST Gee | 3 | +258 |
+| 2 | Like I Want You - GIVĒON | 3 | NEW |
+| 3 | On Da Floor (feat. EST Gee) - Rylo Rodriguez | 3 | NEW |
+| 4 | Eternal Light - Free Nationals | 3 | NEW |
+| 5 | FEM - Davido | 3 | +19 |
+| 6 | Bvlgari - Young Stoner Life | 2 | +347 |
+| 7 | Lemon Pepper Freestyle (feat. Rick Ross) - Drake | 2 | +29 |
+| 8 | Wine & Dine - YoungBoy Never Broke Again | 2 | +236 |
+| 9 | Frosted Flakes - Quality Control | 2 | NEW |
+| 10 | Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra) - Free Nationals | 2 | NEW |
 
 ## Discovery
-50% of plays were songs not in your log before this week.
-New artists: YTB Fatt (4), iyrus (3), Tezzus (3), Biggs money (3), Lito The Plug (3), Yung Kayo (3), Lil Unky (3), Chronixx (3), Kali Uchis (2), Unknown Mortal Orchestra (2)
+47% of plays were songs not in your log before this week.
+New artists: YTB Fatt (5), Chronixx (3), Fat Wizza (3), Kali Uchis (2), Unknown Mortal Orchestra (2), JayO (2), ShotOff (2), Nuke Bizzle (2), The Purist (1), River Tiber (1)
 
 ## On repeat (3+ plays)
-- Bvlgari - Young Stoner Life - 3x
 - HALL OF FAME - EST Gee - 3x
+- Like I Want You - GIVĒON - 3x
+- On Da Floor (feat. EST Gee) - Rylo Rodriguez - 3x
 - Eternal Light - Free Nationals - 3x
 - FEM - Davido - 3x
 
@@ -52,33 +53,33 @@ New artists: YTB Fatt (4), iyrus (3), Tezzus (3), Biggs money (3), Lito The Plug
 
 ## When you listen
 ```
-Late night (12am-5am)  ████ 20
+Late night (12am-5am)  █████ 25
 Morning (5am-12pm)     ███████ 35
-Afternoon (12pm-5pm)   ████████████████████ 102
-Evening (5pm-9pm)      ████████████████████ 101
-Night (9pm-12am)       ████████████ 63
+Afternoon (12pm-5pm)   █████████████████ 84
+Evening (5pm-9pm)      ████████████████████ 98
+Night (9pm-12am)       ██████████████ 71
 
 Mon                    ████ 17
 Tue                    ███████████████████ 74
 Wed                    █████████████ 51
-Thu                    ██████████████████ 68
-Fri                    ██ 7
+Thu                    ██████████████ 55
+Fri                    ███ 12
 Sat                    ███████ 27
 Sun                    ████████████████████ 77
 ```
 
 ## Streaks
 - Drake: 39 days in a row
-- Kanye West: 4 days in a row
-- Curren$y: 3 days in a row
-- Brent Faiyaz: 3 days in a row
-- Playboi Carti: 3 days in a row
+- Kanye West: 6 days in a row
+- The Alchemist: 4 days in a row
+- Freddie Gibbs: 4 days in a row
+- Gunna: 3 days in a row
 
 ## Eras
-1970s: 2, 1980s: 1, 1990s: 19, 2000s: 24, 2010s: 76, 2020s: 199
+1970s: 1, 1990s: 6, 2000s: 8, 2010s: 73, 2020s: 225
 
 ## How you listen
-Played from: other 241, playlist 62, album 18
+Played from: other 197, playlist 99, album 17
 Full-album sessions (4+ tracks in a row): 2
 
-_Log started 2026-10-26 · 2676 plays recorded total._
+_Log started 2026-10-26 · 2726 plays recorded total._
