@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04T14:14-05:00",
+  "generated_at": "2026-12-04T20:54-05:00",
   "window": {
     "start": "2026-11-27",
     "end": "2026-12-04"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2728,
+  "total_plays_logged": 2755,
   "this_week": {
-    "plays": 309,
-    "minutes": 963,
-    "unique_tracks": 280,
-    "unique_artists": 193
+    "plays": 335,
+    "minutes": 1049,
+    "unique_tracks": 301,
+    "unique_artists": 201
   },
   "last_week": {
-    "plays": 406,
-    "minutes": 1363
+    "plays": 398,
+    "minutes": 1335
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 3,
+    "skip_rate_pct": 2,
     "skipped_plays": 8,
     "most_skipped_tracks": [
       {
@@ -68,93 +68,93 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "LUCKI",
-      "plays": 17,
-      "last_week_plays": 8,
-      "change": "+20"
+      "name": "Freddie Gibbs",
+      "plays": 18,
+      "last_week_plays": 4,
+      "change": "+42"
     },
     {
       "rank": 2,
-      "name": "Drake",
-      "plays": 16,
-      "last_week_plays": 34,
-      "change": "-1"
+      "name": "LUCKI",
+      "plays": 17,
+      "last_week_plays": 8,
+      "change": "+18"
     },
     {
       "rank": 3,
-      "name": "Freddie Gibbs",
+      "name": "Drake",
       "plays": 16,
-      "last_week_plays": 6,
-      "change": "+22"
+      "last_week_plays": 33,
+      "change": "-2"
     },
     {
       "rank": 4,
-      "name": "The Alchemist",
-      "plays": 13,
-      "last_week_plays": 12,
-      "change": "+6"
+      "name": "Future",
+      "plays": 15,
+      "last_week_plays": 18,
+      "change": "+1"
     },
     {
       "rank": 5,
-      "name": "GIVĒON",
-      "plays": 13,
-      "last_week_plays": 2,
-      "change": "+82"
+      "name": "The Alchemist",
+      "plays": 14,
+      "last_week_plays": 10,
+      "change": "+9"
     },
     {
       "rank": 6,
-      "name": "Future",
+      "name": "GIVĒON",
       "plays": 13,
-      "last_week_plays": 18,
-      "change": "="
+      "last_week_plays": 2,
+      "change": "+80"
     },
     {
       "rank": 7,
       "name": "Leon Thomas",
       "plays": 12,
-      "last_week_plays": 4,
-      "change": "+27"
+      "last_week_plays": 3,
+      "change": "+40"
     },
     {
       "rank": 8,
-      "name": "Veeze",
+      "name": "Gunna",
       "plays": 11,
-      "last_week_plays": 4,
-      "change": "+27"
+      "last_week_plays": 22,
+      "change": "-6"
     },
     {
       "rank": 9,
-      "name": "Gunna",
-      "plays": 10,
-      "last_week_plays": 22,
-      "change": "-7"
+      "name": "Veeze",
+      "plays": 11,
+      "last_week_plays": 3,
+      "change": "+41"
     },
     {
       "rank": 10,
       "name": "Pooh Shiesty",
-      "plays": 10,
+      "plays": 11,
       "last_week_plays": 12,
-      "change": "+1"
+      "change": "="
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
+      "name": "Eternal Light - Free Nationals",
+      "plays": 4,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 2,
       "name": "Like I Want You - GIVĒON",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 2,
-      "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
       "rank": 3,
-      "name": "Eternal Light - Free Nationals",
+      "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
@@ -164,46 +164,46 @@
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+16"
+      "change": "+15"
     },
     {
       "rank": 5,
-      "name": "Bvlgari - Young Stoner Life",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+340"
+      "name": "Shit Popperz - ShotOff",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 6,
-      "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
+      "name": "Bvlgari - Young Stoner Life",
       "plays": 2,
-      "last_week_plays": 2,
-      "change": "+26"
+      "last_week_plays": 1,
+      "change": "+331"
     },
     {
       "rank": 7,
-      "name": "Wine & Dine - YoungBoy Never Broke Again",
+      "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+229"
+      "last_week_plays": 2,
+      "change": "+24"
     },
     {
       "rank": 8,
+      "name": "Wine & Dine - YoungBoy Never Broke Again",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+220"
+    },
+    {
+      "rank": 9,
       "name": "Frosted Flakes - Quality Control",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
-      "name": "Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra) - Free Nationals",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
       "rank": 10,
-      "name": "No Clues (feat. Big Scarr) - Pooh Shiesty",
+      "name": "Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra) - Free Nationals",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -214,14 +214,22 @@
     "new_artists": [
       {
         "name": "YTB Fatt",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "Chronixx",
-        "plays": 3
+        "plays": 4
       },
       {
         "name": "Fat Wizza",
+        "plays": 4
+      },
+      {
+        "name": "ShotOff",
+        "plays": 3
+      },
+      {
+        "name": "Nuke Bizzle",
         "plays": 3
       },
       {
@@ -233,11 +241,7 @@
         "plays": 2
       },
       {
-        "name": "ShotOff",
-        "plays": 2
-      },
-      {
-        "name": "Nuke Bizzle",
+        "name": "Quezz Ruthless",
         "plays": 2
       },
       {
@@ -247,16 +251,16 @@
       {
         "name": "River Tiber",
         "plays": 1
-      },
-      {
-        "name": "IDK",
-        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 47,
+    "plays_of_new_tracks_pct": 48,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
+    {
+      "track": "Eternal Light - Free Nationals",
+      "plays": 4
+    },
     {
       "track": "Like I Want You - GIVĒON",
       "plays": 3
@@ -266,11 +270,11 @@
       "plays": 3
     },
     {
-      "track": "Eternal Light - Free Nationals",
+      "track": "FEM - Davido",
       "plays": 3
     },
     {
-      "track": "FEM - Davido",
+      "track": "Shit Popperz - ShotOff",
       "plays": 3
     }
   ],
@@ -278,7 +282,7 @@
     "Late night (12am-5am)": 25,
     "Morning (5am-12pm)": 32,
     "Afternoon (12pm-5pm)": 83,
-    "Evening (5pm-9pm)": 98,
+    "Evening (5pm-9pm)": 124,
     "Night (9pm-12am)": 71
   },
   "day_of_week": {
@@ -286,7 +290,7 @@
     "Tue": 74,
     "Wed": 51,
     "Thu": 55,
-    "Fri": 8,
+    "Fri": 34,
     "Sat": 27,
     "Sun": 77
   },
@@ -305,24 +309,25 @@
       "days": 4
     },
     {
-      "artist": "Freddie Gibbs",
+      "artist": "Gunna",
       "days": 4
     },
     {
-      "artist": "Gunna",
-      "days": 3
+      "artist": "Metro Boomin",
+      "days": 4
     }
   ],
   "release_eras": {
     "1970s": 1,
+    "1980s": 1,
     "1990s": 6,
-    "2000s": 8,
-    "2010s": 72,
-    "2020s": 222
+    "2000s": 12,
+    "2010s": 76,
+    "2020s": 239
   },
   "listening_style": {
     "played_from": {
-      "other": 193,
+      "other": 219,
       "playlist": 99,
       "album": 17
     },
@@ -338,15 +343,15 @@
         "Westside Gunn",
         "21 Savage",
         "Migos",
+        "Freddie Gibbs",
         "Big Scarr",
-        "Travis Scott",
-        "Lil Baby"
+        "Travis Scott"
       ]
     },
     "medium_term": {
       "artists": [
-        "Future",
         "J. Cole",
+        "Future",
         "Drake",
         "Westside Gunn",
         "Lil Baby",
