@@ -1,26 +1,30 @@
 {
-  "generated_at": "2026-12-04T20:54-05:00",
+  "generated_at": "2026-12-05T05:50-05:00",
   "window": {
-    "start": "2026-11-27",
-    "end": "2026-12-04"
+    "start": "2026-11-28",
+    "end": "2026-12-05"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2755,
+  "total_plays_logged": 2796,
   "this_week": {
-    "plays": 335,
-    "minutes": 1049,
-    "unique_tracks": 301,
-    "unique_artists": 201
+    "plays": 345,
+    "minutes": 1082,
+    "unique_tracks": 307,
+    "unique_artists": 202
   },
   "last_week": {
-    "plays": 398,
-    "minutes": 1335
+    "plays": 390,
+    "minutes": 1310
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 2,
-    "skipped_plays": 8,
+    "skip_rate_pct": 10,
+    "skipped_plays": 39,
     "most_skipped_tracks": [
+      {
+        "track": "Location (feat. Burna Boy) - Dave",
+        "skips": 31
+      },
       {
         "track": "Commas - Ayra Starr",
         "skips": 4
@@ -36,13 +40,13 @@
       {
         "track": "FEM - Davido",
         "skips": 1
-      },
-      {
-        "track": "Treacherous - Lil Durk",
-        "skips": 1
       }
     ],
     "most_skipped_artists": [
+      {
+        "artist": "Dave",
+        "skips": 31
+      },
       {
         "artist": "Ayra Starr",
         "skips": 4
@@ -58,10 +62,6 @@
       {
         "artist": "Davido",
         "skips": 1
-      },
-      {
-        "artist": "Lil Durk",
-        "skips": 1
       }
     ]
   },
@@ -71,28 +71,28 @@
       "name": "Freddie Gibbs",
       "plays": 18,
       "last_week_plays": 4,
-      "change": "+42"
+      "change": "+40"
     },
     {
       "rank": 2,
-      "name": "LUCKI",
+      "name": "Drake",
       "plays": 17,
-      "last_week_plays": 8,
-      "change": "+18"
+      "last_week_plays": 33,
+      "change": "-1"
     },
     {
       "rank": 3,
-      "name": "Drake",
-      "plays": 16,
-      "last_week_plays": 33,
-      "change": "-2"
+      "name": "LUCKI",
+      "plays": 17,
+      "last_week_plays": 8,
+      "change": "+17"
     },
     {
       "rank": 4,
       "name": "Future",
       "plays": 15,
-      "last_week_plays": 18,
-      "change": "+1"
+      "last_week_plays": 17,
+      "change": "+2"
     },
     {
       "rank": 5,
@@ -106,28 +106,28 @@
       "name": "GIVĒON",
       "plays": 13,
       "last_week_plays": 2,
-      "change": "+80"
+      "change": "+78"
     },
     {
       "rank": 7,
-      "name": "Leon Thomas",
+      "name": "Gunna",
       "plays": 12,
-      "last_week_plays": 3,
-      "change": "+40"
+      "last_week_plays": 22,
+      "change": "-5"
     },
     {
       "rank": 8,
-      "name": "Gunna",
-      "plays": 11,
-      "last_week_plays": 22,
-      "change": "-6"
+      "name": "Leon Thomas",
+      "plays": 12,
+      "last_week_plays": 3,
+      "change": "+36"
     },
     {
       "rank": 9,
       "name": "Veeze",
       "plays": 11,
       "last_week_plays": 3,
-      "change": "+41"
+      "change": "+38"
     },
     {
       "rank": 10,
@@ -147,66 +147,66 @@
     },
     {
       "rank": 2,
+      "name": "Location (feat. Burna Boy) - Dave",
+      "plays": 4,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 3,
       "name": "Like I Want You - GIVĒON",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+15"
+      "change": "+13"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Shit Popperz - ShotOff",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Bvlgari - Young Stoner Life",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+331"
-    },
-    {
-      "rank": 7,
-      "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
-      "plays": 2,
-      "last_week_plays": 2,
-      "change": "+24"
+      "change": "+323"
     },
     {
       "rank": 8,
-      "name": "Wine & Dine - YoungBoy Never Broke Again",
+      "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+220"
+      "last_week_plays": 2,
+      "change": "+22"
     },
     {
       "rank": 9,
-      "name": "Frosted Flakes - Quality Control",
+      "name": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+212"
     },
     {
       "rank": 10,
-      "name": "Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra) - Free Nationals",
+      "name": "Pallbearers - Rylo Rodriguez",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+217"
     }
   ],
   "dropped_off": [],
@@ -253,12 +253,16 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 48,
+    "plays_of_new_tracks_pct": 47,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "Eternal Light - Free Nationals",
+      "plays": 4
+    },
+    {
+      "track": "Location (feat. Burna Boy) - Dave",
       "plays": 4
     },
     {
@@ -279,26 +283,26 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 25,
-    "Morning (5am-12pm)": 32,
+    "Late night (12am-5am)": 31,
+    "Morning (5am-12pm)": 33,
     "Afternoon (12pm-5pm)": 83,
     "Evening (5pm-9pm)": 124,
-    "Night (9pm-12am)": 71
+    "Night (9pm-12am)": 74
   },
   "day_of_week": {
     "Mon": 17,
     "Tue": 74,
     "Wed": 51,
     "Thu": 55,
-    "Fri": 34,
-    "Sat": 27,
+    "Fri": 37,
+    "Sat": 34,
     "Sun": 77
   },
   "busiest_day": "Sun",
   "streaks": [
     {
       "artist": "Drake",
-      "days": 39
+      "days": 40
     },
     {
       "artist": "Kanye West",
@@ -322,13 +326,13 @@
     "1980s": 1,
     "1990s": 6,
     "2000s": 12,
-    "2010s": 76,
-    "2020s": 239
+    "2010s": 83,
+    "2020s": 242
   },
   "listening_style": {
     "played_from": {
-      "other": 219,
-      "playlist": 99,
+      "other": 225,
+      "playlist": 103,
       "album": 17
     },
     "full_album_sessions": 2
