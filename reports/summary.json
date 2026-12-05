@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T05:50-05:00",
+  "generated_at": "2026-12-05T14:20-05:00",
   "window": {
     "start": "2026-11-28",
     "end": "2026-12-05"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2796,
+  "total_plays_logged": 2811,
   "this_week": {
-    "plays": 345,
-    "minutes": 1082,
-    "unique_tracks": 307,
+    "plays": 355,
+    "minutes": 1100,
+    "unique_tracks": 313,
     "unique_artists": 202
   },
   "last_week": {
-    "plays": 390,
-    "minutes": 1310
+    "plays": 384,
+    "minutes": 1300
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -68,29 +68,29 @@
   "top_artists": [
     {
       "rank": 1,
+      "name": "Drake",
+      "plays": 19,
+      "last_week_plays": 32,
+      "change": "="
+    },
+    {
+      "rank": 2,
       "name": "Freddie Gibbs",
       "plays": 18,
       "last_week_plays": 4,
       "change": "+40"
     },
     {
-      "rank": 2,
-      "name": "Drake",
-      "plays": 17,
-      "last_week_plays": 33,
-      "change": "-1"
-    },
-    {
       "rank": 3,
       "name": "LUCKI",
-      "plays": 17,
+      "plays": 18,
       "last_week_plays": 8,
-      "change": "+17"
+      "change": "+15"
     },
     {
       "rank": 4,
       "name": "Future",
-      "plays": 15,
+      "plays": 16,
       "last_week_plays": 17,
       "change": "+2"
     },
@@ -98,56 +98,56 @@
       "rank": 5,
       "name": "The Alchemist",
       "plays": 14,
-      "last_week_plays": 10,
-      "change": "+9"
+      "last_week_plays": 9,
+      "change": "+11"
     },
     {
       "rank": 6,
-      "name": "GIVĒON",
-      "plays": 13,
-      "last_week_plays": 2,
-      "change": "+78"
+      "name": "Pooh Shiesty",
+      "plays": 14,
+      "last_week_plays": 12,
+      "change": "+5"
     },
     {
       "rank": 7,
       "name": "Gunna",
-      "plays": 12,
+      "plays": 13,
       "last_week_plays": 22,
       "change": "-5"
     },
     {
       "rank": 8,
-      "name": "Leon Thomas",
-      "plays": 12,
-      "last_week_plays": 3,
-      "change": "+36"
+      "name": "GIVĒON",
+      "plays": 13,
+      "last_week_plays": 2,
+      "change": "+71"
     },
     {
       "rank": 9,
       "name": "Veeze",
-      "plays": 11,
+      "plays": 12,
       "last_week_plays": 3,
       "change": "+38"
     },
     {
       "rank": 10,
-      "name": "Pooh Shiesty",
-      "plays": 11,
-      "last_week_plays": 12,
-      "change": "="
+      "name": "Leon Thomas",
+      "plays": 12,
+      "last_week_plays": 2,
+      "change": "+70"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Eternal Light - Free Nationals",
-      "plays": 4,
+      "name": "Location (feat. Burna Boy) - Dave",
+      "plays": 5,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 2,
-      "name": "Location (feat. Burna Boy) - Dave",
+      "name": "Eternal Light - Free Nationals",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
@@ -168,45 +168,45 @@
     },
     {
       "rank": 5,
-      "name": "FEM - Davido",
+      "name": "Fountains (with Tems) - Drake",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+13"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 6,
-      "name": "Shit Popperz - ShotOff",
+      "name": "Who Told You (feat. Drake) - J Hus",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 7,
-      "name": "Bvlgari - Young Stoner Life",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+323"
+      "name": "FEM - Davido",
+      "plays": 3,
+      "last_week_plays": 2,
+      "change": "+9"
     },
     {
       "rank": 8,
-      "name": "Lemon Pepper Freestyle (feat. Rick Ross) - Drake",
-      "plays": 2,
-      "last_week_plays": 2,
-      "change": "+22"
+      "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+192"
     },
     {
       "rank": 9,
-      "name": "Wine & Dine - YoungBoy Never Broke Again",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+212"
+      "name": "Shit Popperz - ShotOff",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Pallbearers - Rylo Rodriguez",
+      "name": "again - Gunna",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+217"
+      "change": "+178"
     }
   ],
   "dropped_off": [],
@@ -214,7 +214,7 @@
     "new_artists": [
       {
         "name": "YTB Fatt",
-        "plays": 6
+        "plays": 7
       },
       {
         "name": "Chronixx",
@@ -258,11 +258,11 @@
   },
   "on_repeat": [
     {
-      "track": "Eternal Light - Free Nationals",
-      "plays": 4
+      "track": "Location (feat. Burna Boy) - Dave",
+      "plays": 5
     },
     {
-      "track": "Location (feat. Burna Boy) - Dave",
+      "track": "Eternal Light - Free Nationals",
       "plays": 4
     },
     {
@@ -274,7 +274,19 @@
       "plays": 3
     },
     {
+      "track": "Fountains (with Tems) - Drake",
+      "plays": 3
+    },
+    {
+      "track": "Who Told You (feat. Drake) - J Hus",
+      "plays": 3
+    },
+    {
       "track": "FEM - Davido",
+      "plays": 3
+    },
+    {
+      "track": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
       "plays": 3
     },
     {
@@ -284,8 +296,8 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 31,
-    "Morning (5am-12pm)": 33,
-    "Afternoon (12pm-5pm)": 83,
+    "Morning (5am-12pm)": 29,
+    "Afternoon (12pm-5pm)": 97,
     "Evening (5pm-9pm)": 124,
     "Night (9pm-12am)": 74
   },
@@ -295,30 +307,30 @@
     "Wed": 51,
     "Thu": 55,
     "Fri": 37,
-    "Sat": 34,
+    "Sat": 44,
     "Sun": 77
   },
   "busiest_day": "Sun",
   "streaks": [
     {
       "artist": "Drake",
-      "days": 40
+      "days": 41
     },
     {
       "artist": "Kanye West",
       "days": 6
     },
     {
-      "artist": "The Alchemist",
-      "days": 4
-    },
-    {
       "artist": "Gunna",
-      "days": 4
+      "days": 5
     },
     {
-      "artist": "Metro Boomin",
-      "days": 4
+      "artist": "Future",
+      "days": 5
+    },
+    {
+      "artist": "Big Scarr",
+      "days": 5
     }
   ],
   "release_eras": {
@@ -326,13 +338,13 @@
     "1980s": 1,
     "1990s": 6,
     "2000s": 12,
-    "2010s": 83,
-    "2020s": 242
+    "2010s": 86,
+    "2020s": 249
   },
   "listening_style": {
     "played_from": {
-      "other": 225,
-      "playlist": 103,
+      "other": 230,
+      "playlist": 108,
       "album": 17
     },
     "full_album_sessions": 2
