@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T14:20-05:00",
+  "generated_at": "2026-12-05T20:44-05:00",
   "window": {
     "start": "2026-11-28",
     "end": "2026-12-05"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2811,
+  "total_plays_logged": 2824,
   "this_week": {
-    "plays": 355,
-    "minutes": 1100,
-    "unique_tracks": 313,
-    "unique_artists": 202
+    "plays": 346,
+    "minutes": 1070,
+    "unique_tracks": 300,
+    "unique_artists": 201
   },
   "last_week": {
-    "plays": 384,
-    "minutes": 1300
+    "plays": 382,
+    "minutes": 1299
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -70,92 +70,92 @@
       "rank": 1,
       "name": "Drake",
       "plays": 19,
-      "last_week_plays": 32,
+      "last_week_plays": 30,
       "change": "="
     },
     {
       "rank": 2,
-      "name": "Freddie Gibbs",
+      "name": "LUCKI",
       "plays": 18,
-      "last_week_plays": 4,
-      "change": "+40"
+      "last_week_plays": 7,
+      "change": "+22"
     },
     {
       "rank": 3,
-      "name": "LUCKI",
-      "plays": 18,
-      "last_week_plays": 8,
-      "change": "+15"
+      "name": "Future",
+      "plays": 16,
+      "last_week_plays": 16,
+      "change": "+4"
     },
     {
       "rank": 4,
-      "name": "Future",
-      "plays": 16,
-      "last_week_plays": 17,
-      "change": "+2"
+      "name": "GIVĒON",
+      "plays": 14,
+      "last_week_plays": 2,
+      "change": "+75"
     },
     {
       "rank": 5,
-      "name": "The Alchemist",
+      "name": "Pooh Shiesty",
       "plays": 14,
-      "last_week_plays": 9,
-      "change": "+11"
+      "last_week_plays": 11,
+      "change": "+9"
     },
     {
       "rank": 6,
-      "name": "Pooh Shiesty",
-      "plays": 14,
-      "last_week_plays": 12,
-      "change": "+5"
+      "name": "Veeze",
+      "plays": 13,
+      "last_week_plays": 2,
+      "change": "+61"
     },
     {
       "rank": 7,
       "name": "Gunna",
       "plays": 13,
-      "last_week_plays": 22,
+      "last_week_plays": 23,
       "change": "-5"
     },
     {
       "rank": 8,
-      "name": "GIVĒON",
+      "name": "Leon Thomas",
       "plays": 13,
       "last_week_plays": 2,
-      "change": "+71"
+      "change": "+72"
     },
     {
       "rank": 9,
-      "name": "Veeze",
+      "name": "Freddie Gibbs",
       "plays": 12,
-      "last_week_plays": 3,
-      "change": "+38"
+      "last_week_plays": 10,
+      "change": "+7"
     },
     {
       "rank": 10,
-      "name": "Leon Thomas",
-      "plays": 12,
-      "last_week_plays": 2,
-      "change": "+70"
+      "name": "Kanye West",
+      "plays": 11,
+      "last_week_plays": 20,
+      "change": "-7"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "Location (feat. Burna Boy) - Dave",
-      "plays": 5,
+      "plays": 6,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 2,
-      "name": "Eternal Light - Free Nationals",
+      "name": "Like I Want You - GIVĒON",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 3,
-      "name": "Like I Want You - GIVĒON",
-      "plays": 3,
+      "name": "Eternal Light - Free Nationals",
+      "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
@@ -185,14 +185,14 @@
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+9"
+      "change": "+8"
     },
     {
       "rank": 8,
       "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+192"
+      "change": "+171"
     },
     {
       "rank": 9,
@@ -203,10 +203,10 @@
     },
     {
       "rank": 10,
-      "name": "again - Gunna",
+      "name": "Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra) - Free Nationals",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+178"
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
@@ -253,21 +253,21 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 47,
+    "plays_of_new_tracks_pct": 48,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "Location (feat. Burna Boy) - Dave",
-      "plays": 5
+      "plays": 6
+    },
+    {
+      "track": "Like I Want You - GIVĒON",
+      "plays": 4
     },
     {
       "track": "Eternal Light - Free Nationals",
       "plays": 4
-    },
-    {
-      "track": "Like I Want You - GIVĒON",
-      "plays": 3
     },
     {
       "track": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
@@ -297,8 +297,8 @@
   "time_of_day": {
     "Late night (12am-5am)": 31,
     "Morning (5am-12pm)": 29,
-    "Afternoon (12pm-5pm)": 97,
-    "Evening (5pm-9pm)": 124,
+    "Afternoon (12pm-5pm)": 101,
+    "Evening (5pm-9pm)": 111,
     "Night (9pm-12am)": 74
   },
   "day_of_week": {
@@ -307,7 +307,7 @@
     "Wed": 51,
     "Thu": 55,
     "Fri": 37,
-    "Sat": 44,
+    "Sat": 35,
     "Sun": 77
   },
   "busiest_day": "Sun",
@@ -318,7 +318,11 @@
     },
     {
       "artist": "Kanye West",
-      "days": 6
+      "days": 7
+    },
+    {
+      "artist": "The Alchemist",
+      "days": 5
     },
     {
       "artist": "Gunna",
@@ -327,24 +331,20 @@
     {
       "artist": "Future",
       "days": 5
-    },
-    {
-      "artist": "Big Scarr",
-      "days": 5
     }
   ],
   "release_eras": {
     "1970s": 1,
     "1980s": 1,
-    "1990s": 6,
-    "2000s": 12,
-    "2010s": 86,
-    "2020s": 249
+    "1990s": 5,
+    "2000s": 14,
+    "2010s": 81,
+    "2020s": 244
   },
   "listening_style": {
     "played_from": {
-      "other": 230,
-      "playlist": 108,
+      "other": 237,
+      "playlist": 92,
       "album": 17
     },
     "full_album_sessions": 2
@@ -354,20 +354,20 @@
       "artists": [
         "Drake",
         "J. Cole",
-        "Gunna",
         "Future",
+        "Gunna",
         "Westside Gunn",
         "21 Savage",
         "Migos",
-        "Freddie Gibbs",
         "Big Scarr",
+        "Freddie Gibbs",
         "Travis Scott"
       ]
     },
     "medium_term": {
       "artists": [
-        "J. Cole",
         "Future",
+        "J. Cole",
         "Drake",
         "Westside Gunn",
         "Lil Baby",
