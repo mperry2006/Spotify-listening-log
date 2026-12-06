@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-06T05:29-05:00",
+  "generated_at": "2026-12-06T14:20-05:00",
   "window": {
     "start": "2026-11-29",
     "end": "2026-12-06"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2826,
+  "total_plays_logged": 2853,
   "this_week": {
-    "plays": 347,
-    "minutes": 1073,
-    "unique_tracks": 300,
-    "unique_artists": 200
+    "plays": 356,
+    "minutes": 1104,
+    "unique_tracks": 307,
+    "unique_artists": 202
   },
   "last_week": {
-    "plays": 359,
-    "minutes": 1215
+    "plays": 364,
+    "minutes": 1224
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 10,
-    "skipped_plays": 39,
+    "skipped_plays": 38,
     "most_skipped_tracks": [
       {
         "track": "Location (feat. Burna Boy) - Dave",
@@ -30,15 +30,15 @@
         "skips": 4
       },
       {
-        "track": "The Recipe - SiR",
-        "skips": 1
-      },
-      {
         "track": "All Things Considered - Clipse",
         "skips": 1
       },
       {
         "track": "FEM - Davido",
+        "skips": 1
+      },
+      {
+        "track": "Treacherous - Lil Durk",
         "skips": 1
       }
     ],
@@ -52,15 +52,15 @@
         "skips": 4
       },
       {
-        "artist": "SiR",
-        "skips": 1
-      },
-      {
         "artist": "Clipse",
         "skips": 1
       },
       {
         "artist": "Davido",
+        "skips": 1
+      },
+      {
+        "artist": "Lil Durk",
         "skips": 1
       }
     ]
@@ -69,8 +69,8 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 20,
-      "last_week_plays": 27,
+      "plays": 22,
+      "last_week_plays": 26,
       "change": "="
     },
     {
@@ -78,21 +78,21 @@
       "name": "LUCKI",
       "plays": 18,
       "last_week_plays": 5,
-      "change": "+27"
+      "change": "+28"
     },
     {
       "rank": 3,
       "name": "Future",
-      "plays": 16,
-      "last_week_plays": 16,
-      "change": "+2"
+      "plays": 17,
+      "last_week_plays": 13,
+      "change": "+4"
     },
     {
       "rank": 4,
-      "name": "GIVĒON",
+      "name": "Gunna",
       "plays": 14,
-      "last_week_plays": 2,
-      "change": "+71"
+      "last_week_plays": 21,
+      "change": "-2"
     },
     {
       "rank": 5,
@@ -106,35 +106,35 @@
       "name": "Veeze",
       "plays": 13,
       "last_week_plays": 2,
-      "change": "+56"
+      "change": "+57"
     },
     {
       "rank": 7,
-      "name": "Gunna",
-      "plays": 13,
-      "last_week_plays": 22,
-      "change": "-5"
-    },
-    {
-      "rank": 8,
       "name": "Leon Thomas",
       "plays": 13,
       "last_week_plays": 2,
-      "change": "+68"
+      "change": "+69"
+    },
+    {
+      "rank": 8,
+      "name": "Tems",
+      "plays": 12,
+      "last_week_plays": 13,
+      "change": "-2"
     },
     {
       "rank": 9,
-      "name": "Freddie Gibbs",
+      "name": "Lil Baby",
       "plays": 12,
-      "last_week_plays": 10,
-      "change": "+6"
+      "last_week_plays": 13,
+      "change": "-1"
     },
     {
       "rank": 10,
-      "name": "Kanye West",
+      "name": "Freddie Gibbs",
       "plays": 11,
-      "last_week_plays": 20,
-      "change": "-7"
+      "last_week_plays": 11,
+      "change": "+4"
     }
   ],
   "top_tracks": [
@@ -147,31 +147,31 @@
     },
     {
       "rank": 2,
-      "name": "Like I Want You - GIVĒON",
-      "plays": 4,
+      "name": "Fountains (with Tems) - Drake",
+      "plays": 5,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 3,
-      "name": "Fountains (with Tems) - Drake",
-      "plays": 4,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 4,
       "name": "Eternal Light - Free Nationals",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
+    },
+    {
+      "rank": 5,
+      "name": "Like I Want You - GIVĒON",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+306"
     },
     {
       "rank": 6,
@@ -185,26 +185,26 @@
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+2"
+      "change": "="
     },
     {
       "rank": 8,
-      "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+151"
-    },
-    {
-      "rank": 9,
-      "name": "Shit Popperz - ShotOff",
+      "name": "Born in the Wild - Tems",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 9,
+      "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+141"
+    },
+    {
       "rank": 10,
-      "name": "Beauty & Essex (feat. Daniel Caesar & Unknown Mortal Orchestra) - Free Nationals",
-      "plays": 2,
+      "name": "Shit Popperz - ShotOff",
+      "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     }
@@ -214,7 +214,7 @@
     "new_artists": [
       {
         "name": "YTB Fatt",
-        "plays": 7
+        "plays": 8
       },
       {
         "name": "Chronixx",
@@ -233,10 +233,6 @@
         "plays": 3
       },
       {
-        "name": "Unknown Mortal Orchestra",
-        "plays": 2
-      },
-      {
         "name": "JayO",
         "plays": 2
       },
@@ -245,15 +241,19 @@
         "plays": 2
       },
       {
-        "name": "The Purist",
+        "name": "IDK",
         "plays": 1
       },
       {
-        "name": "River Tiber",
+        "name": "OSA",
+        "plays": 1
+      },
+      {
+        "name": "Brady Watt",
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 48,
+    "plays_of_new_tracks_pct": 45,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -262,12 +262,8 @@
       "plays": 6
     },
     {
-      "track": "Like I Want You - GIVĒON",
-      "plays": 4
-    },
-    {
       "track": "Fountains (with Tems) - Drake",
-      "plays": 4
+      "plays": 5
     },
     {
       "track": "Eternal Light - Free Nationals",
@@ -278,11 +274,19 @@
       "plays": 3
     },
     {
+      "track": "Like I Want You - GIVĒON",
+      "plays": 3
+    },
+    {
       "track": "Who Told You (feat. Drake) - J Hus",
       "plays": 3
     },
     {
       "track": "FEM - Davido",
+      "plays": 3
+    },
+    {
+      "track": "Born in the Wild - Tems",
       "plays": 3
     },
     {
@@ -296,8 +300,8 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 30,
-    "Morning (5am-12pm)": 29,
-    "Afternoon (12pm-5pm)": 101,
+    "Morning (5am-12pm)": 33,
+    "Afternoon (12pm-5pm)": 106,
     "Evening (5pm-9pm)": 111,
     "Night (9pm-12am)": 76
   },
@@ -308,46 +312,46 @@
     "Thu": 55,
     "Fri": 37,
     "Sat": 37,
-    "Sun": 76
+    "Sun": 85
   },
   "busiest_day": "Sun",
   "streaks": [
     {
       "artist": "Drake",
-      "days": 41
+      "days": 42
     },
     {
       "artist": "Kanye West",
       "days": 7
     },
     {
-      "artist": "The Alchemist",
-      "days": 5
-    },
-    {
       "artist": "Gunna",
-      "days": 5
+      "days": 6
     },
     {
       "artist": "Future",
+      "days": 6
+    },
+    {
+      "artist": "The Alchemist",
       "days": 5
     }
   ],
   "release_eras": {
-    "1970s": 1,
+    "1970s": 2,
     "1980s": 1,
-    "1990s": 5,
+    "1990s": 6,
     "2000s": 14,
     "2010s": 80,
-    "2020s": 246
+    "2020s": 253
   },
   "listening_style": {
     "played_from": {
-      "other": 239,
+      "other": 264,
       "playlist": 91,
-      "album": 17
+      "album": 1
     },
-    "full_album_sessions": 2
+    "full_album_sessions": 1
   },
   "spotify_top_snapshot": {
     "short_term": {
