@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T20:44-05:00",
+  "generated_at": "2026-12-06T05:29-05:00",
   "window": {
-    "start": "2026-11-28",
-    "end": "2026-12-05"
+    "start": "2026-11-29",
+    "end": "2026-12-06"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2824,
+  "total_plays_logged": 2826,
   "this_week": {
-    "plays": 346,
-    "minutes": 1070,
+    "plays": 347,
+    "minutes": 1073,
     "unique_tracks": 300,
-    "unique_artists": 201
+    "unique_artists": 200
   },
   "last_week": {
-    "plays": 382,
-    "minutes": 1299
+    "plays": 359,
+    "minutes": 1215
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,50 +69,50 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 19,
-      "last_week_plays": 30,
+      "plays": 20,
+      "last_week_plays": 27,
       "change": "="
     },
     {
       "rank": 2,
       "name": "LUCKI",
       "plays": 18,
-      "last_week_plays": 7,
-      "change": "+22"
+      "last_week_plays": 5,
+      "change": "+27"
     },
     {
       "rank": 3,
       "name": "Future",
       "plays": 16,
       "last_week_plays": 16,
-      "change": "+4"
+      "change": "+2"
     },
     {
       "rank": 4,
       "name": "GIVĒON",
       "plays": 14,
       "last_week_plays": 2,
-      "change": "+75"
+      "change": "+71"
     },
     {
       "rank": 5,
       "name": "Pooh Shiesty",
       "plays": 14,
       "last_week_plays": 11,
-      "change": "+9"
+      "change": "+7"
     },
     {
       "rank": 6,
       "name": "Veeze",
       "plays": 13,
       "last_week_plays": 2,
-      "change": "+61"
+      "change": "+56"
     },
     {
       "rank": 7,
       "name": "Gunna",
       "plays": 13,
-      "last_week_plays": 23,
+      "last_week_plays": 22,
       "change": "-5"
     },
     {
@@ -120,14 +120,14 @@
       "name": "Leon Thomas",
       "plays": 13,
       "last_week_plays": 2,
-      "change": "+72"
+      "change": "+68"
     },
     {
       "rank": 9,
       "name": "Freddie Gibbs",
       "plays": 12,
       "last_week_plays": 10,
-      "change": "+7"
+      "change": "+6"
     },
     {
       "rank": 10,
@@ -154,21 +154,21 @@
     },
     {
       "rank": 3,
-      "name": "Eternal Light - Free Nationals",
+      "name": "Fountains (with Tems) - Drake",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 4,
-      "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
-      "plays": 3,
+      "name": "Eternal Light - Free Nationals",
+      "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 5,
-      "name": "Fountains (with Tems) - Drake",
+      "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
@@ -185,14 +185,14 @@
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+8"
+      "change": "+2"
     },
     {
       "rank": 8,
       "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+171"
+      "change": "+151"
     },
     {
       "rank": 9,
@@ -266,15 +266,15 @@
       "plays": 4
     },
     {
+      "track": "Fountains (with Tems) - Drake",
+      "plays": 4
+    },
+    {
       "track": "Eternal Light - Free Nationals",
       "plays": 4
     },
     {
       "track": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
-      "plays": 3
-    },
-    {
-      "track": "Fountains (with Tems) - Drake",
       "plays": 3
     },
     {
@@ -295,11 +295,11 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 31,
+    "Late night (12am-5am)": 30,
     "Morning (5am-12pm)": 29,
     "Afternoon (12pm-5pm)": 101,
     "Evening (5pm-9pm)": 111,
-    "Night (9pm-12am)": 74
+    "Night (9pm-12am)": 76
   },
   "day_of_week": {
     "Mon": 17,
@@ -307,8 +307,8 @@
     "Wed": 51,
     "Thu": 55,
     "Fri": 37,
-    "Sat": 35,
-    "Sun": 77
+    "Sat": 37,
+    "Sun": 76
   },
   "busiest_day": "Sun",
   "streaks": [
@@ -338,13 +338,13 @@
     "1980s": 1,
     "1990s": 5,
     "2000s": 14,
-    "2010s": 81,
-    "2020s": 244
+    "2010s": 80,
+    "2020s": 246
   },
   "listening_style": {
     "played_from": {
-      "other": 237,
-      "playlist": 92,
+      "other": 239,
+      "playlist": 91,
       "album": 17
     },
     "full_album_sessions": 2
