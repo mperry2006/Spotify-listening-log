@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-06T14:20-05:00",
+  "generated_at": "2026-12-06T20:55-05:00",
   "window": {
     "start": "2026-11-29",
     "end": "2026-12-06"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2853,
+  "total_plays_logged": 2888,
   "this_week": {
-    "plays": 356,
-    "minutes": 1104,
-    "unique_tracks": 307,
-    "unique_artists": 202
+    "plays": 341,
+    "minutes": 1080,
+    "unique_tracks": 293,
+    "unique_artists": 191
   },
   "last_week": {
-    "plays": 364,
-    "minutes": 1224
+    "plays": 394,
+    "minutes": 1313
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 22,
-      "last_week_plays": 26,
+      "plays": 21,
+      "last_week_plays": 27,
       "change": "="
     },
     {
       "rank": 2,
-      "name": "LUCKI",
-      "plays": 18,
-      "last_week_plays": 5,
-      "change": "+28"
+      "name": "Future",
+      "plays": 17,
+      "last_week_plays": 14,
+      "change": "+5"
     },
     {
       "rank": 3,
-      "name": "Future",
-      "plays": 17,
-      "last_week_plays": 13,
-      "change": "+4"
+      "name": "LUCKI",
+      "plays": 16,
+      "last_week_plays": 7,
+      "change": "+20"
     },
     {
       "rank": 4,
       "name": "Gunna",
-      "plays": 14,
-      "last_week_plays": 21,
+      "plays": 15,
+      "last_week_plays": 22,
       "change": "-2"
     },
     {
       "rank": 5,
-      "name": "Pooh Shiesty",
+      "name": "Kanye West",
       "plays": 14,
-      "last_week_plays": 11,
-      "change": "+7"
+      "last_week_plays": 19,
+      "change": "-1"
     },
     {
       "rank": 6,
-      "name": "Veeze",
+      "name": "Pooh Shiesty",
       "plays": 13,
-      "last_week_plays": 2,
-      "change": "+57"
+      "last_week_plays": 12,
+      "change": "+5"
     },
     {
       "rank": 7,
-      "name": "Leon Thomas",
+      "name": "Lil Baby",
       "plays": 13,
-      "last_week_plays": 2,
-      "change": "+69"
+      "last_week_plays": 13,
+      "change": "+3"
     },
     {
       "rank": 8,
       "name": "Tems",
       "plays": 12,
-      "last_week_plays": 13,
-      "change": "-2"
+      "last_week_plays": 11,
+      "change": "+7"
     },
     {
       "rank": 9,
-      "name": "Lil Baby",
+      "name": "Veeze",
       "plays": 12,
-      "last_week_plays": 13,
-      "change": "-1"
+      "last_week_plays": 3,
+      "change": "+38"
     },
     {
       "rank": 10,
-      "name": "Freddie Gibbs",
+      "name": "BIG30",
       "plays": 11,
-      "last_week_plays": 11,
-      "change": "+4"
+      "last_week_plays": 5,
+      "change": "+20"
     }
   ],
   "top_tracks": [
@@ -148,62 +148,62 @@
     {
       "rank": 2,
       "name": "Fountains (with Tems) - Drake",
-      "plays": 5,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "plays": 4,
+      "last_week_plays": 1,
+      "change": "+319"
     },
     {
       "rank": 3,
       "name": "Eternal Light - Free Nationals",
-      "plays": 4,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+323"
     },
     {
       "rank": 4,
-      "name": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
+      "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 5,
-      "name": "Like I Want You - GIVĒON",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+306"
-    },
-    {
-      "rank": 6,
-      "name": "Who Told You (feat. Drake) - J Hus",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 7,
-      "name": "FEM - Davido",
-      "plays": 3,
-      "last_week_plays": 2,
-      "change": "="
-    },
-    {
-      "rank": 8,
       "name": "Born in the Wild - Tems",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+141"
+      "change": "+134"
+    },
+    {
+      "rank": 7,
+      "name": "Shit Popperz - ShotOff",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 8,
+      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Shit Popperz - ShotOff",
+      "name": "Wickedest - Tems",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
@@ -215,10 +215,6 @@
       {
         "name": "YTB Fatt",
         "plays": 8
-      },
-      {
-        "name": "Chronixx",
-        "plays": 4
       },
       {
         "name": "Fat Wizza",
@@ -233,27 +229,31 @@
         "plays": 3
       },
       {
-        "name": "JayO",
-        "plays": 2
-      },
-      {
         "name": "Quezz Ruthless",
-        "plays": 2
+        "plays": 3
       },
       {
-        "name": "IDK",
+        "name": "SAULT",
         "plays": 1
       },
       {
-        "name": "OSA",
+        "name": "NoCapital",
         "plays": 1
       },
       {
-        "name": "Brady Watt",
+        "name": "Ombre2Choc Nation",
+        "plays": 1
+      },
+      {
+        "name": "AR",
+        "plays": 1
+      },
+      {
+        "name": "Working On Dying",
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 45,
+    "plays_of_new_tracks_pct": 39,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -263,22 +263,10 @@
     },
     {
       "track": "Fountains (with Tems) - Drake",
-      "plays": 5
-    },
-    {
-      "track": "Eternal Light - Free Nationals",
       "plays": 4
     },
     {
-      "track": "On Da Floor (feat. EST Gee) - Rylo Rodriguez",
-      "plays": 3
-    },
-    {
-      "track": "Like I Want You - GIVĒON",
-      "plays": 3
-    },
-    {
-      "track": "Who Told You (feat. Drake) - J Hus",
+      "track": "Eternal Light - Free Nationals",
       "plays": 3
     },
     {
@@ -296,13 +284,25 @@
     {
       "track": "Shit Popperz - ShotOff",
       "plays": 3
+    },
+    {
+      "track": "MJ (feat. Quezz Ruthless) - Big Scarr",
+      "plays": 3
+    },
+    {
+      "track": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
+      "plays": 3
+    },
+    {
+      "track": "Wickedest - Tems",
+      "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 30,
     "Morning (5am-12pm)": 33,
-    "Afternoon (12pm-5pm)": 106,
-    "Evening (5pm-9pm)": 111,
+    "Afternoon (12pm-5pm)": 112,
+    "Evening (5pm-9pm)": 90,
     "Night (9pm-12am)": 76
   },
   "day_of_week": {
@@ -312,9 +312,9 @@
     "Thu": 55,
     "Fri": 37,
     "Sat": 37,
-    "Sun": 85
+    "Sun": 70
   },
-  "busiest_day": "Sun",
+  "busiest_day": "Tue",
   "streaks": [
     {
       "artist": "Drake",
@@ -322,7 +322,7 @@
     },
     {
       "artist": "Kanye West",
-      "days": 7
+      "days": 8
     },
     {
       "artist": "Gunna",
@@ -333,22 +333,22 @@
       "days": 6
     },
     {
-      "artist": "The Alchemist",
-      "days": 5
+      "artist": "Big Scarr",
+      "days": 6
     }
   ],
   "release_eras": {
     "1970s": 2,
     "1980s": 1,
-    "1990s": 6,
-    "2000s": 14,
-    "2010s": 80,
-    "2020s": 253
+    "1990s": 5,
+    "2000s": 17,
+    "2010s": 83,
+    "2020s": 233
   },
   "listening_style": {
     "played_from": {
-      "other": 264,
-      "playlist": 91,
+      "other": 230,
+      "playlist": 110,
       "album": 1
     },
     "full_album_sessions": 1
@@ -358,14 +358,14 @@
       "artists": [
         "Drake",
         "J. Cole",
-        "Future",
         "Gunna",
-        "Westside Gunn",
-        "21 Savage",
-        "Migos",
+        "Future",
         "Big Scarr",
-        "Freddie Gibbs",
-        "Travis Scott"
+        "21 Savage",
+        "Westside Gunn",
+        "Travis Scott",
+        "LUCKI",
+        "Kanye West"
       ]
     },
     "medium_term": {
@@ -374,8 +374,8 @@
         "J. Cole",
         "Drake",
         "Westside Gunn",
-        "Lil Baby",
         "LUCKI",
+        "Lil Baby",
         "Curren$y",
         "Freddie Gibbs",
         "Gunna",
