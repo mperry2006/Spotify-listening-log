@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-06T20:55-05:00",
+  "generated_at": "2026-12-07T06:40-05:00",
   "window": {
-    "start": "2026-11-29",
-    "end": "2026-12-06"
+    "start": "2026-11-30",
+    "end": "2026-12-07"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2888,
+  "total_plays_logged": 2907,
   "this_week": {
-    "plays": 341,
-    "minutes": 1080,
+    "plays": 343,
+    "minutes": 1084,
     "unique_tracks": 293,
-    "unique_artists": 191
+    "unique_artists": 190
   },
   "last_week": {
-    "plays": 394,
-    "minutes": 1313
+    "plays": 411,
+    "minutes": 1377
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 21,
-      "last_week_plays": 27,
+      "plays": 17,
+      "last_week_plays": 32,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Future",
-      "plays": 17,
-      "last_week_plays": 14,
-      "change": "+5"
+      "plays": 16,
+      "last_week_plays": 15,
+      "change": "+4"
     },
     {
       "rank": 3,
       "name": "LUCKI",
       "plays": 16,
       "last_week_plays": 7,
-      "change": "+20"
+      "change": "+23"
     },
     {
       "rank": 4,
       "name": "Gunna",
-      "plays": 15,
+      "plays": 16,
       "last_week_plays": 22,
       "change": "-2"
     },
     {
       "rank": 5,
-      "name": "Kanye West",
-      "plays": 14,
-      "last_week_plays": 19,
-      "change": "-1"
-    },
-    {
-      "rank": 6,
       "name": "Pooh Shiesty",
-      "plays": 13,
+      "plays": 14,
       "last_week_plays": 12,
-      "change": "+5"
-    },
-    {
-      "rank": 7,
-      "name": "Lil Baby",
-      "plays": 13,
-      "last_week_plays": 13,
-      "change": "+3"
-    },
-    {
-      "rank": 8,
-      "name": "Tems",
-      "plays": 12,
-      "last_week_plays": 11,
       "change": "+7"
     },
     {
-      "rank": 9,
+      "rank": 6,
+      "name": "Lil Baby",
+      "plays": 14,
+      "last_week_plays": 13,
+      "change": "+4"
+    },
+    {
+      "rank": 7,
+      "name": "Kanye West",
+      "plays": 13,
+      "last_week_plays": 20,
+      "change": "-3"
+    },
+    {
+      "rank": 8,
       "name": "Veeze",
-      "plays": 12,
+      "plays": 13,
       "last_week_plays": 3,
-      "change": "+38"
+      "change": "+42"
+    },
+    {
+      "rank": 9,
+      "name": "BIG30",
+      "plays": 12,
+      "last_week_plays": 5,
+      "change": "+22"
     },
     {
       "rank": 10,
-      "name": "BIG30",
-      "plays": 11,
-      "last_week_plays": 5,
-      "change": "+20"
+      "name": "Tems",
+      "plays": 10,
+      "last_week_plays": 13,
+      "change": "+1"
     }
   ],
   "top_tracks": [
@@ -147,63 +147,63 @@
     },
     {
       "rank": 2,
-      "name": "Fountains (with Tems) - Drake",
-      "plays": 4,
-      "last_week_plays": 1,
-      "change": "+319"
-    },
-    {
-      "rank": 3,
       "name": "Eternal Light - Free Nationals",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+323"
+      "change": "+324"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "FEM - Davido",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Born in the Wild - Tems",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+134"
+      "change": "+138"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "Shit Popperz - ShotOff",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 7,
+      "name": "Livin' - Lil Double 0",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
       "rank": 8,
-      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
+      "name": "Okay - YoungBoy Never Broke Again",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
+      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Wickedest - Tems",
+      "name": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
@@ -253,17 +253,13 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 39,
+    "plays_of_new_tracks_pct": 38,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "Location (feat. Burna Boy) - Dave",
       "plays": 6
-    },
-    {
-      "track": "Fountains (with Tems) - Drake",
-      "plays": 4
     },
     {
       "track": "Eternal Light - Free Nationals",
@@ -286,35 +282,39 @@
       "plays": 3
     },
     {
+      "track": "Livin' - Lil Double 0",
+      "plays": 3
+    },
+    {
+      "track": "Okay - YoungBoy Never Broke Again",
+      "plays": 3
+    },
+    {
       "track": "MJ (feat. Quezz Ruthless) - Big Scarr",
       "plays": 3
     },
     {
       "track": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
       "plays": 3
-    },
-    {
-      "track": "Wickedest - Tems",
-      "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 30,
+    "Late night (12am-5am)": 21,
     "Morning (5am-12pm)": 33,
     "Afternoon (12pm-5pm)": 112,
     "Evening (5pm-9pm)": 90,
-    "Night (9pm-12am)": 76
+    "Night (9pm-12am)": 87
   },
   "day_of_week": {
-    "Mon": 17,
+    "Mon": 8,
     "Tue": 74,
     "Wed": 51,
     "Thu": 55,
     "Fri": 37,
     "Sat": 37,
-    "Sun": 70
+    "Sun": 81
   },
-  "busiest_day": "Tue",
+  "busiest_day": "Sun",
   "streaks": [
     {
       "artist": "Drake",
@@ -338,17 +338,18 @@
     }
   ],
   "release_eras": {
+    "1960s": 1,
     "1970s": 2,
     "1980s": 1,
-    "1990s": 5,
-    "2000s": 17,
-    "2010s": 83,
+    "1990s": 6,
+    "2000s": 18,
+    "2010s": 82,
     "2020s": 233
   },
   "listening_style": {
     "played_from": {
-      "other": 230,
-      "playlist": 110,
+      "other": 223,
+      "playlist": 119,
       "album": 1
     },
     "full_album_sessions": 1
