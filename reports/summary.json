@@ -1,33 +1,29 @@
 {
-  "generated_at": "2026-12-07T06:40-05:00",
+  "generated_at": "2026-12-08T08:20-05:00",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-07"
+    "start": "2026-12-01",
+    "end": "2026-12-08"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 2907,
+  "total_plays_logged": 2944,
   "this_week": {
-    "plays": 343,
-    "minutes": 1084,
-    "unique_tracks": 293,
-    "unique_artists": 190
+    "plays": 366,
+    "minutes": 1143,
+    "unique_tracks": 308,
+    "unique_artists": 187
   },
   "last_week": {
-    "plays": 411,
-    "minutes": 1377
+    "plays": 324,
+    "minutes": 1113
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 10,
-    "skipped_plays": 38,
+    "skip_rate_pct": 8,
+    "skipped_plays": 34,
     "most_skipped_tracks": [
       {
         "track": "Location (feat. Burna Boy) - Dave",
         "skips": 31
-      },
-      {
-        "track": "Commas - Ayra Starr",
-        "skips": 4
       },
       {
         "track": "All Things Considered - Clipse",
@@ -48,10 +44,6 @@
         "skips": 31
       },
       {
-        "artist": "Ayra Starr",
-        "skips": 4
-      },
-      {
         "artist": "Clipse",
         "skips": 1
       },
@@ -68,73 +60,73 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Drake",
-      "plays": 17,
-      "last_week_plays": 32,
-      "change": "="
+      "name": "Future",
+      "plays": 18,
+      "last_week_plays": 9,
+      "change": "+9"
     },
     {
       "rank": 2,
-      "name": "Future",
-      "plays": 16,
-      "last_week_plays": 15,
-      "change": "+4"
+      "name": "Drake",
+      "plays": 17,
+      "last_week_plays": 25,
+      "change": "-1"
     },
     {
       "rank": 3,
-      "name": "LUCKI",
-      "plays": 16,
-      "last_week_plays": 7,
-      "change": "+23"
+      "name": "Gunna",
+      "plays": 17,
+      "last_week_plays": 16,
+      "change": "="
     },
     {
       "rank": 4,
-      "name": "Gunna",
+      "name": "LUCKI",
       "plays": 16,
-      "last_week_plays": 22,
-      "change": "-2"
+      "last_week_plays": 4,
+      "change": "+24"
     },
     {
       "rank": 5,
-      "name": "Pooh Shiesty",
-      "plays": 14,
-      "last_week_plays": 12,
-      "change": "+7"
+      "name": "Lil Baby",
+      "plays": 15,
+      "last_week_plays": 9,
+      "change": "+6"
     },
     {
       "rank": 6,
-      "name": "Lil Baby",
-      "plays": 14,
-      "last_week_plays": 13,
-      "change": "+4"
+      "name": "Kanye West",
+      "plays": 15,
+      "last_week_plays": 18,
+      "change": "-4"
     },
     {
       "rank": 7,
-      "name": "Kanye West",
-      "plays": 13,
-      "last_week_plays": 20,
-      "change": "-3"
+      "name": "Veeze",
+      "plays": 15,
+      "last_week_plays": 2,
+      "change": "+54"
     },
     {
       "rank": 8,
-      "name": "Veeze",
-      "plays": 13,
-      "last_week_plays": 3,
-      "change": "+42"
+      "name": "Pooh Shiesty",
+      "plays": 14,
+      "last_week_plays": 8,
+      "change": "+6"
     },
     {
       "rank": 9,
       "name": "BIG30",
       "plays": 12,
-      "last_week_plays": 5,
-      "change": "+22"
+      "last_week_plays": 2,
+      "change": "+49"
     },
     {
       "rank": 10,
-      "name": "Tems",
-      "plays": 10,
-      "last_week_plays": 13,
-      "change": "+1"
+      "name": "Young Thug",
+      "plays": 12,
+      "last_week_plays": 8,
+      "change": "+6"
     }
   ],
   "top_tracks": [
@@ -147,15 +139,15 @@
     },
     {
       "rank": 2,
-      "name": "Eternal Light - Free Nationals",
-      "plays": 3,
+      "name": "Tiramisu - Don Toliver",
+      "plays": 4,
       "last_week_plays": 1,
-      "change": "+324"
+      "change": "+115"
     },
     {
       "rank": 3,
-      "name": "FEM - Davido",
-      "plays": 3,
+      "name": "Okay - YoungBoy Never Broke Again",
+      "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
@@ -171,25 +163,25 @@
       "name": "Neighborhood Heroes (feat. DeeMula & Pooh Shiesty) - BIG30",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+138"
+      "change": "+51"
     },
     {
       "rank": 6,
-      "name": "Shit Popperz - ShotOff",
+      "name": "Poppin - Big Scarr",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 7,
-      "name": "Livin' - Lil Double 0",
+      "name": "Shit Popperz - ShotOff",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Okay - YoungBoy Never Broke Again",
+      "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
@@ -214,7 +206,7 @@
     "new_artists": [
       {
         "name": "YTB Fatt",
-        "plays": 8
+        "plays": 9
       },
       {
         "name": "Fat Wizza",
@@ -233,10 +225,6 @@
         "plays": 3
       },
       {
-        "name": "SAULT",
-        "plays": 1
-      },
-      {
         "name": "NoCapital",
         "plays": 1
       },
@@ -251,6 +239,10 @@
       {
         "name": "Working On Dying",
         "plays": 1
+      },
+      {
+        "name": "Clxrvens",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 38,
@@ -262,12 +254,12 @@
       "plays": 6
     },
     {
-      "track": "Eternal Light - Free Nationals",
-      "plays": 3
+      "track": "Tiramisu - Don Toliver",
+      "plays": 4
     },
     {
-      "track": "FEM - Davido",
-      "plays": 3
+      "track": "Okay - YoungBoy Never Broke Again",
+      "plays": 4
     },
     {
       "track": "Born in the Wild - Tems",
@@ -278,15 +270,15 @@
       "plays": 3
     },
     {
+      "track": "Poppin - Big Scarr",
+      "plays": 3
+    },
+    {
       "track": "Shit Popperz - ShotOff",
       "plays": 3
     },
     {
       "track": "Livin' - Lil Double 0",
-      "plays": 3
-    },
-    {
-      "track": "Okay - YoungBoy Never Broke Again",
       "plays": 3
     },
     {
@@ -299,14 +291,14 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 21,
-    "Morning (5am-12pm)": 33,
-    "Afternoon (12pm-5pm)": 112,
-    "Evening (5pm-9pm)": 90,
-    "Night (9pm-12am)": 87
+    "Late night (12am-5am)": 16,
+    "Morning (5am-12pm)": 38,
+    "Afternoon (12pm-5pm)": 124,
+    "Evening (5pm-9pm)": 103,
+    "Night (9pm-12am)": 85
   },
   "day_of_week": {
-    "Mon": 8,
+    "Mon": 31,
     "Tue": 74,
     "Wed": 51,
     "Thu": 55,
@@ -318,37 +310,37 @@
   "streaks": [
     {
       "artist": "Drake",
-      "days": 42
+      "days": 43
     },
     {
       "artist": "Kanye West",
+      "days": 9
+    },
+    {
+      "artist": "Future",
       "days": 8
     },
     {
       "artist": "Gunna",
-      "days": 6
-    },
-    {
-      "artist": "Future",
-      "days": 6
+      "days": 7
     },
     {
       "artist": "Big Scarr",
-      "days": 6
+      "days": 7
     }
   ],
   "release_eras": {
     "1960s": 1,
     "1970s": 2,
     "1980s": 1,
-    "1990s": 6,
-    "2000s": 18,
-    "2010s": 82,
-    "2020s": 233
+    "1990s": 5,
+    "2000s": 21,
+    "2010s": 81,
+    "2020s": 255
   },
   "listening_style": {
     "played_from": {
-      "other": 223,
+      "other": 246,
       "playlist": 119,
       "album": 1
     },
@@ -364,9 +356,9 @@
         "Big Scarr",
         "21 Savage",
         "Westside Gunn",
-        "Travis Scott",
+        "Kanye West",
         "LUCKI",
-        "Kanye West"
+        "Travis Scott"
       ]
     },
     "medium_term": {
@@ -375,11 +367,11 @@
         "J. Cole",
         "Drake",
         "Westside Gunn",
-        "LUCKI",
         "Lil Baby",
         "Curren$y",
-        "Freddie Gibbs",
+        "LUCKI",
         "Gunna",
+        "Freddie Gibbs",
         "Benny The Butcher"
       ]
     },
