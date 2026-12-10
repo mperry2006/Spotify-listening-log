@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-09T23:14-05:00",
+  "generated_at": "2026-12-10T14:52-05:00",
   "window": {
-    "start": "2026-12-02",
-    "end": "2026-12-09"
+    "start": "2026-12-03",
+    "end": "2026-12-10"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3044,
+  "total_plays_logged": 3065,
   "this_week": {
-    "plays": 353,
-    "minutes": 1116,
-    "unique_tracks": 295,
+    "plays": 358,
+    "minutes": 1132,
+    "unique_tracks": 299,
     "unique_artists": 180
   },
   "last_week": {
-    "plays": 346,
-    "minutes": 1162
+    "plays": 316,
+    "minutes": 1035
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -36,82 +36,82 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Drake",
-      "plays": 19,
-      "last_week_plays": 21,
-      "change": "="
+      "name": "Gunna",
+      "plays": 20,
+      "last_week_plays": 14,
+      "change": "+2"
     },
     {
       "rank": 2,
-      "name": "Future",
-      "plays": 17,
-      "last_week_plays": 10,
-      "change": "+8"
+      "name": "Drake",
+      "plays": 19,
+      "last_week_plays": 16,
+      "change": "-1"
     },
     {
       "rank": 3,
-      "name": "Gunna",
+      "name": "Future",
       "plays": 17,
-      "last_week_plays": 15,
-      "change": "="
+      "last_week_plays": 10,
+      "change": "+7"
     },
     {
       "rank": 4,
       "name": "Veeze",
       "plays": 16,
-      "last_week_plays": 6,
-      "change": "+22"
+      "last_week_plays": 7,
+      "change": "+14"
     },
     {
       "rank": 5,
       "name": "Lil Baby",
       "plays": 15,
       "last_week_plays": 6,
-      "change": "+18"
+      "change": "+17"
     },
     {
       "rank": 6,
       "name": "Metro Boomin",
       "plays": 15,
       "last_week_plays": 2,
-      "change": "+89"
+      "change": "+77"
     },
     {
       "rank": 7,
-      "name": "Kanye West",
-      "plays": 14,
-      "last_week_plays": 21,
-      "change": "-5"
+      "name": "J. Cole",
+      "plays": 15,
+      "last_week_plays": 5,
+      "change": "+26"
     },
     {
       "rank": 8,
-      "name": "J. Cole",
-      "plays": 13,
-      "last_week_plays": 7,
-      "change": "+9"
+      "name": "Kanye West",
+      "plays": 14,
+      "last_week_plays": 14,
+      "change": "-4"
     },
     {
       "rank": 9,
-      "name": "Big Scarr",
+      "name": "Young Thug",
       "plays": 12,
-      "last_week_plays": 4,
-      "change": "+30"
+      "last_week_plays": 10,
+      "change": "="
     },
     {
       "rank": 10,
-      "name": "Pooh Shiesty",
-      "plays": 11,
+      "name": "Big Scarr",
+      "plays": 12,
       "last_week_plays": 6,
-      "change": "+17"
+      "change": "+15"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "Tiramisu - Don Toliver",
-      "plays": 6,
-      "last_week_plays": 1,
-      "change": "+41"
+      "plays": 7,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 2,
@@ -153,7 +153,7 @@
       "name": "Fountains (with Tems) - Drake",
       "plays": 4,
       "last_week_plays": 2,
-      "change": "+15"
+      "change": "+9"
     },
     {
       "rank": 8,
@@ -227,7 +227,7 @@
   "on_repeat": [
     {
       "track": "Tiramisu - Don Toliver",
-      "plays": 6
+      "plays": 7
     },
     {
       "track": "Location (feat. Burna Boy) - Dave",
@@ -268,16 +268,16 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 12,
-    "Morning (5am-12pm)": 19,
-    "Afternoon (12pm-5pm)": 159,
+    "Morning (5am-12pm)": 35,
+    "Afternoon (12pm-5pm)": 154,
     "Evening (5pm-9pm)": 114,
-    "Night (9pm-12am)": 49
+    "Night (9pm-12am)": 43
   },
   "day_of_week": {
     "Mon": 31,
     "Tue": 56,
-    "Wed": 56,
-    "Thu": 55,
+    "Wed": 50,
+    "Thu": 66,
     "Fri": 37,
     "Sat": 37,
     "Sun": 81
@@ -286,7 +286,7 @@
   "streaks": [
     {
       "artist": "Drake",
-      "days": 45
+      "days": 46
     },
     {
       "artist": "Kanye West",
@@ -294,14 +294,14 @@
     },
     {
       "artist": "Gunna",
-      "days": 9
-    },
-    {
-      "artist": "Future",
-      "days": 9
+      "days": 10
     },
     {
       "artist": "Big Scarr",
+      "days": 10
+    },
+    {
+      "artist": "Future",
       "days": 9
     }
   ],
@@ -310,17 +310,17 @@
     "1970s": 1,
     "1980s": 1,
     "1990s": 5,
-    "2000s": 20,
+    "2000s": 19,
     "2010s": 77,
-    "2020s": 248
+    "2020s": 254
   },
   "listening_style": {
     "played_from": {
-      "other": 232,
-      "playlist": 109,
+      "other": 239,
+      "playlist": 107,
       "album": 12
     },
-    "full_album_sessions": 2
+    "full_album_sessions": 1
   },
   "spotify_top_snapshot": {
     "short_term": {
