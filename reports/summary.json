@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-10T14:52-05:00",
+  "generated_at": "2026-12-11T05:20-05:00",
   "window": {
-    "start": "2026-12-03",
-    "end": "2026-12-10"
+    "start": "2026-12-04",
+    "end": "2026-12-11"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3065,
+  "total_plays_logged": 3066,
   "this_week": {
-    "plays": 358,
-    "minutes": 1132,
-    "unique_tracks": 299,
-    "unique_artists": 180
+    "plays": 309,
+    "minutes": 988,
+    "unique_tracks": 262,
+    "unique_artists": 171
   },
   "last_week": {
-    "plays": 316,
-    "minutes": 1035
+    "plays": 313,
+    "minutes": 976
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 8,
+    "skip_rate_pct": 9,
     "skipped_plays": 31,
     "most_skipped_tracks": [
       {
@@ -37,88 +37,88 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 20,
-      "last_week_plays": 14,
-      "change": "+2"
+      "plays": 18,
+      "last_week_plays": 11,
+      "change": "+7"
     },
     {
       "rank": 2,
       "name": "Drake",
-      "plays": 19,
-      "last_week_plays": 16,
+      "plays": 16,
+      "last_week_plays": 17,
       "change": "-1"
     },
     {
       "rank": 3,
-      "name": "Future",
-      "plays": 17,
-      "last_week_plays": 10,
-      "change": "+7"
-    },
-    {
-      "rank": 4,
-      "name": "Veeze",
-      "plays": 16,
-      "last_week_plays": 7,
-      "change": "+14"
-    },
-    {
-      "rank": 5,
-      "name": "Lil Baby",
-      "plays": 15,
-      "last_week_plays": 6,
-      "change": "+17"
-    },
-    {
-      "rank": 6,
-      "name": "Metro Boomin",
-      "plays": 15,
-      "last_week_plays": 2,
-      "change": "+77"
-    },
-    {
-      "rank": 7,
       "name": "J. Cole",
       "plays": 15,
       "last_week_plays": 5,
-      "change": "+26"
+      "change": "+28"
+    },
+    {
+      "rank": 4,
+      "name": "Metro Boomin",
+      "plays": 14,
+      "last_week_plays": 3,
+      "change": "+46"
+    },
+    {
+      "rank": 5,
+      "name": "Future",
+      "plays": 13,
+      "last_week_plays": 13,
+      "change": "+1"
+    },
+    {
+      "rank": 6,
+      "name": "Benny The Butcher",
+      "plays": 12,
+      "last_week_plays": 5,
+      "change": "+22"
+    },
+    {
+      "rank": 7,
+      "name": "Kanye West",
+      "plays": 12,
+      "last_week_plays": 9,
+      "change": "+7"
     },
     {
       "rank": 8,
-      "name": "Kanye West",
-      "plays": 14,
-      "last_week_plays": 14,
-      "change": "-4"
+      "name": "Veeze",
+      "plays": 12,
+      "last_week_plays": 11,
+      "change": "+1"
     },
     {
       "rank": 9,
-      "name": "Young Thug",
-      "plays": 12,
-      "last_week_plays": 10,
-      "change": "="
+      "name": "Lil Baby",
+      "plays": 11,
+      "last_week_plays": 8,
+      "change": "+7"
     },
     {
       "rank": 10,
-      "name": "Big Scarr",
-      "plays": 12,
-      "last_week_plays": 6,
-      "change": "+15"
+      "name": "Tems",
+      "plays": 11,
+      "last_week_plays": 5,
+      "change": "+22"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Tiramisu - Don Toliver",
-      "plays": 7,
+      "name": "Location (feat. Burna Boy) - Dave",
+      "plays": 6,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 2,
-      "name": "Location (feat. Burna Boy) - Dave",
+      "name": "Tiramisu - Don Toliver",
       "plays": 6,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+261"
     },
     {
       "rank": 3,
@@ -129,61 +129,57 @@
     },
     {
       "rank": 4,
-      "name": "Okay - YoungBoy Never Broke Again",
-      "plays": 4,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 5,
-      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
-      "plays": 4,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 6,
       "name": "COUNT UP - Gunna",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "name": "Fountains (with Tems) - Drake",
       "plays": 4,
       "last_week_plays": 2,
-      "change": "+9"
+      "change": "+8"
+    },
+    {
+      "rank": 6,
+      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+273"
+    },
+    {
+      "rank": 7,
+      "name": "GTA - Future",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Livin' - Lil Double 0",
+      "name": "Wickedest - Tems",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
+      "name": "Malice in the Palace - Veeze",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "GTA - Future",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "name": "Livin' - Lil Double 0",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+254"
     }
   ],
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "Quezz Ruthless",
-        "plays": 4
-      },
       {
         "name": "Ama",
         "plays": 2
@@ -219,31 +215,27 @@
       {
         "name": "Kish",
         "plays": 1
+      },
+      {
+        "name": "JMANI",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 35,
+    "plays_of_new_tracks_pct": 34,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
-    {
-      "track": "Tiramisu - Don Toliver",
-      "plays": 7
-    },
     {
       "track": "Location (feat. Burna Boy) - Dave",
       "plays": 6
     },
     {
+      "track": "Tiramisu - Don Toliver",
+      "plays": 6
+    },
+    {
       "track": "Bet I Whip It - YTB Fatt",
       "plays": 5
-    },
-    {
-      "track": "Okay - YoungBoy Never Broke Again",
-      "plays": 4
-    },
-    {
-      "track": "MJ (feat. Quezz Ruthless) - Big Scarr",
-      "plays": 4
     },
     {
       "track": "COUNT UP - Gunna",
@@ -254,31 +246,35 @@
       "plays": 4
     },
     {
-      "track": "Livin' - Lil Double 0",
-      "plays": 3
-    },
-    {
-      "track": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
+      "track": "MJ (feat. Quezz Ruthless) - Big Scarr",
       "plays": 3
     },
     {
       "track": "GTA - Future",
       "plays": 3
+    },
+    {
+      "track": "Wickedest - Tems",
+      "plays": 3
+    },
+    {
+      "track": "Malice in the Palace - Veeze",
+      "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 12,
+    "Late night (12am-5am)": 7,
     "Morning (5am-12pm)": 35,
-    "Afternoon (12pm-5pm)": 154,
-    "Evening (5pm-9pm)": 114,
-    "Night (9pm-12am)": 43
+    "Afternoon (12pm-5pm)": 140,
+    "Evening (5pm-9pm)": 99,
+    "Night (9pm-12am)": 28
   },
   "day_of_week": {
     "Mon": 31,
     "Tue": 56,
     "Wed": 50,
-    "Thu": 66,
-    "Fri": 37,
+    "Thu": 22,
+    "Fri": 32,
     "Sat": 37,
     "Sun": 81
   },
@@ -289,10 +285,6 @@
       "days": 46
     },
     {
-      "artist": "Kanye West",
-      "days": 11
-    },
-    {
       "artist": "Gunna",
       "days": 10
     },
@@ -301,8 +293,12 @@
       "days": 10
     },
     {
-      "artist": "Future",
-      "days": 9
+      "artist": "J. Cole",
+      "days": 7
+    },
+    {
+      "artist": "Benny The Butcher",
+      "days": 7
     }
   ],
   "release_eras": {
@@ -310,14 +306,14 @@
     "1970s": 1,
     "1980s": 1,
     "1990s": 5,
-    "2000s": 19,
-    "2010s": 77,
-    "2020s": 254
+    "2000s": 18,
+    "2010s": 71,
+    "2020s": 212
   },
   "listening_style": {
     "played_from": {
-      "other": 239,
-      "playlist": 107,
+      "other": 226,
+      "playlist": 71,
       "album": 12
     },
     "full_album_sessions": 1
@@ -331,9 +327,9 @@
         "Future",
         "Gunna",
         "Westside Gunn",
-        "Freddie Gibbs",
-        "LUCKI",
         "JAŸ-Z",
+        "LUCKI",
+        "Freddie Gibbs",
         "21 Savage"
       ]
     },
