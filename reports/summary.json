@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-11T05:20-05:00",
+  "generated_at": "2026-12-11T23:17-05:00",
   "window": {
     "start": "2026-12-04",
     "end": "2026-12-11"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3066,
+  "total_plays_logged": 3097,
   "this_week": {
-    "plays": 309,
-    "minutes": 988,
-    "unique_tracks": 262,
-    "unique_artists": 171
+    "plays": 308,
+    "minutes": 980,
+    "unique_tracks": 264,
+    "unique_artists": 165
   },
   "last_week": {
-    "plays": 313,
-    "minutes": 976
+    "plays": 338,
+    "minutes": 1059
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -37,72 +37,72 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 18,
-      "last_week_plays": 11,
-      "change": "+7"
+      "plays": 16,
+      "last_week_plays": 12,
+      "change": "+6"
     },
     {
       "rank": 2,
       "name": "Drake",
-      "plays": 16,
+      "plays": 15,
       "last_week_plays": 17,
-      "change": "-1"
+      "change": "="
     },
     {
       "rank": 3,
-      "name": "J. Cole",
-      "plays": 15,
-      "last_week_plays": 5,
-      "change": "+28"
+      "name": "Metro Boomin",
+      "plays": 14,
+      "last_week_plays": 4,
+      "change": "+41"
     },
     {
       "rank": 4,
-      "name": "Metro Boomin",
+      "name": "Westside Gunn",
       "plays": 14,
-      "last_week_plays": 3,
-      "change": "+46"
+      "last_week_plays": 7,
+      "change": "+16"
     },
     {
       "rank": 5,
-      "name": "Future",
+      "name": "J. Cole",
       "plays": 13,
-      "last_week_plays": 13,
-      "change": "+1"
+      "last_week_plays": 7,
+      "change": "+18"
     },
     {
       "rank": 6,
-      "name": "Benny The Butcher",
-      "plays": 12,
-      "last_week_plays": 5,
-      "change": "+22"
+      "name": "Veeze",
+      "plays": 13,
+      "last_week_plays": 11,
+      "change": "+3"
     },
     {
       "rank": 7,
-      "name": "Kanye West",
+      "name": "Benny The Butcher",
       "plays": 12,
-      "last_week_plays": 9,
-      "change": "+7"
+      "last_week_plays": 8,
+      "change": "+12"
     },
     {
       "rank": 8,
-      "name": "Veeze",
-      "plays": 12,
-      "last_week_plays": 11,
-      "change": "+1"
-    },
-    {
-      "rank": 9,
       "name": "Lil Baby",
       "plays": 11,
       "last_week_plays": 8,
-      "change": "+7"
+      "change": "+10"
+    },
+    {
+      "rank": 9,
+      "name": "Future",
+      "plays": 11,
+      "last_week_plays": 15,
+      "change": "-5"
     },
     {
       "rank": 10,
-      "name": "Tems",
+      "name": "Kanye West",
       "plays": 11,
-      "last_week_plays": 5,
-      "change": "+22"
+      "last_week_plays": 10,
+      "change": "+2"
     }
   ],
   "top_tracks": [
@@ -118,7 +118,7 @@
       "name": "Tiramisu - Don Toliver",
       "plays": 6,
       "last_week_plays": 1,
-      "change": "+261"
+      "change": "+257"
     },
     {
       "rank": 3,
@@ -129,52 +129,52 @@
     },
     {
       "rank": 4,
-      "name": "COUNT UP - Gunna",
-      "plays": 4,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 5,
       "name": "Fountains (with Tems) - Drake",
       "plays": 4,
       "last_week_plays": 2,
-      "change": "+8"
+      "change": "+10"
     },
     {
-      "rank": 6,
-      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+273"
-    },
-    {
-      "rank": 7,
-      "name": "GTA - Future",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "name": "Wickedest - Tems",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "name": "Malice in the Palace - Veeze",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
-      "name": "Livin' - Lil Double 0",
+      "rank": 7,
+      "name": "COUNT UP - Gunna",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+273"
+    },
+    {
+      "rank": 8,
+      "name": "Pallbearers - Rylo Rodriguez",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+254"
+      "change": "+22"
+    },
+    {
+      "rank": 9,
+      "name": "Shiesty Summer - Pooh Shiesty",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+175"
+    },
+    {
+      "rank": 10,
+      "name": "Poppin - Big Scarr",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+170"
     }
   ],
   "dropped_off": [],
@@ -183,14 +183,6 @@
       {
         "name": "Ama",
         "plays": 2
-      },
-      {
-        "name": "George Clinton",
-        "plays": 1
-      },
-      {
-        "name": "N.W.A.",
-        "plays": 1
       },
       {
         "name": "Royce Da 5'9\"",
@@ -219,9 +211,17 @@
       {
         "name": "JMANI",
         "plays": 1
+      },
+      {
+        "name": "GIVANO",
+        "plays": 1
+      },
+      {
+        "name": "Troye Sivan",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 34,
+    "plays_of_new_tracks_pct": 33,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -238,20 +238,8 @@
       "plays": 5
     },
     {
-      "track": "COUNT UP - Gunna",
-      "plays": 4
-    },
-    {
       "track": "Fountains (with Tems) - Drake",
       "plays": 4
-    },
-    {
-      "track": "MJ (feat. Quezz Ruthless) - Big Scarr",
-      "plays": 3
-    },
-    {
-      "track": "GTA - Future",
-      "plays": 3
     },
     {
       "track": "Wickedest - Tems",
@@ -260,21 +248,25 @@
     {
       "track": "Malice in the Palace - Veeze",
       "plays": 3
+    },
+    {
+      "track": "COUNT UP - Gunna",
+      "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 7,
-    "Morning (5am-12pm)": 35,
-    "Afternoon (12pm-5pm)": 140,
-    "Evening (5pm-9pm)": 99,
-    "Night (9pm-12am)": 28
+    "Morning (5am-12pm)": 41,
+    "Afternoon (12pm-5pm)": 153,
+    "Evening (5pm-9pm)": 82,
+    "Night (9pm-12am)": 25
   },
   "day_of_week": {
     "Mon": 31,
     "Tue": 56,
     "Wed": 50,
     "Thu": 22,
-    "Fri": 32,
+    "Fri": 31,
     "Sat": 37,
     "Sun": 81
   },
@@ -293,28 +285,27 @@
       "days": 10
     },
     {
-      "artist": "J. Cole",
-      "days": 7
+      "artist": "Benny The Butcher",
+      "days": 8
     },
     {
-      "artist": "Benny The Butcher",
+      "artist": "J. Cole",
       "days": 7
     }
   ],
   "release_eras": {
     "1960s": 1,
     "1970s": 1,
-    "1980s": 1,
     "1990s": 5,
-    "2000s": 18,
-    "2010s": 71,
-    "2020s": 212
+    "2000s": 15,
+    "2010s": 75,
+    "2020s": 211
   },
   "listening_style": {
     "played_from": {
-      "other": 226,
-      "playlist": 71,
-      "album": 12
+      "other": 213,
+      "playlist": 82,
+      "album": 13
     },
     "full_album_sessions": 1
   },
@@ -327,9 +318,9 @@
         "Future",
         "Gunna",
         "Westside Gunn",
+        "Freddie Gibbs",
         "JAŸ-Z",
         "LUCKI",
-        "Freddie Gibbs",
         "21 Savage"
       ]
     },
