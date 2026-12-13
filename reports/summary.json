@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-12T15:48-05:00",
+  "generated_at": "2026-12-13T04:08-05:00",
   "window": {
-    "start": "2026-12-05",
-    "end": "2026-12-12"
+    "start": "2026-12-06",
+    "end": "2026-12-13"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3121,
+  "total_plays_logged": 3125,
   "this_week": {
-    "plays": 309,
-    "minutes": 982,
-    "unique_tracks": 274,
-    "unique_artists": 174
+    "plays": 299,
+    "minutes": 950,
+    "unique_tracks": 268,
+    "unique_artists": 169
   },
   "last_week": {
-    "plays": 356,
-    "minutes": 1104
+    "plays": 347,
+    "minutes": 1073
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -27,7 +27,7 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 16,
+      "plays": 15,
       "last_week_plays": 13,
       "change": "+6"
     },
@@ -36,63 +36,63 @@
       "name": "Metro Boomin",
       "plays": 14,
       "last_week_plays": 4,
-      "change": "+45"
+      "change": "+41"
     },
     {
       "rank": 3,
       "name": "Westside Gunn",
       "plays": 14,
-      "last_week_plays": 6,
-      "change": "+24"
+      "last_week_plays": 2,
+      "change": "+56"
     },
     {
       "rank": 4,
-      "name": "J. Cole",
+      "name": "Veeze",
       "plays": 13,
-      "last_week_plays": 8,
-      "change": "+16"
+      "last_week_plays": 13,
+      "change": "+2"
     },
     {
       "rank": 5,
       "name": "Benny The Butcher",
       "plays": 12,
-      "last_week_plays": 8,
-      "change": "+14"
+      "last_week_plays": 5,
+      "change": "+28"
     },
     {
       "rank": 6,
-      "name": "Drake",
-      "plays": 12,
-      "last_week_plays": 19,
-      "change": "-5"
-    },
-    {
-      "rank": 7,
-      "name": "Veeze",
-      "plays": 12,
-      "last_week_plays": 13,
-      "change": "+2"
-    },
-    {
-      "rank": 8,
-      "name": "Kanye West",
-      "plays": 11,
-      "last_week_plays": 10,
-      "change": "+4"
-    },
-    {
-      "rank": 9,
       "name": "Future",
       "plays": 11,
       "last_week_plays": 16,
-      "change": "-5"
+      "change": "-3"
+    },
+    {
+      "rank": 7,
+      "name": "Lil Baby",
+      "plays": 11,
+      "last_week_plays": 8,
+      "change": "+13"
+    },
+    {
+      "rank": 8,
+      "name": "J. Cole",
+      "plays": 11,
+      "last_week_plays": 10,
+      "change": "+7"
+    },
+    {
+      "rank": 9,
+      "name": "Drake",
+      "plays": 11,
+      "last_week_plays": 20,
+      "change": "-8"
     },
     {
       "rank": 10,
-      "name": "Lil Baby",
-      "plays": 11,
-      "last_week_plays": 9,
-      "change": "+5"
+      "name": "Travis Scott",
+      "plays": 10,
+      "last_week_plays": 5,
+      "change": "+19"
     }
   ],
   "top_tracks": [
@@ -101,79 +101,77 @@
       "name": "Tiramisu - Don Toliver",
       "plays": 6,
       "last_week_plays": 1,
-      "change": "+257"
+      "change": "+237"
     },
     {
       "rank": 2,
       "name": "Bet I Whip It - YTB Fatt",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+306"
+      "change": "+285"
     },
     {
       "rank": 3,
-      "name": "Fountains (with Tems) - Drake",
-      "plays": 3,
-      "last_week_plays": 3,
-      "change": "+2"
-    },
-    {
-      "rank": 4,
       "name": "COUNT UP - Gunna",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+275"
+      "change": "+255"
     },
     {
-      "rank": 5,
-      "name": "Wickedest - Tems",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+301"
-    },
-    {
-      "rank": 6,
-      "name": "Money Talk (feat. YoungBoy Never Broke Again) - Rich The Kid",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+270"
-    },
-    {
-      "rank": 7,
-      "name": "Need it Bad (feat. Brent Faiyaz) - Ama",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 8,
+      "rank": 4,
       "name": "Packed Up - AZ Chike",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 5,
       "name": "Rich Nigga Shit (feat. Young Thug) - 21 Savage",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 6,
+      "name": "Fountains (with Tems) - Drake",
+      "plays": 2,
+      "last_week_plays": 4,
+      "change": "-3"
+    },
+    {
+      "rank": 7,
       "name": "Phantom - EsDeeKid",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 8,
+      "name": "Back On - Quality Control",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
+      "plays": 2,
+      "last_week_plays": 2,
+      "change": "+21"
+    },
+    {
+      "rank": 10,
+      "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     }
   ],
-  "dropped_off": [],
+  "dropped_off": [
+    "GIVĒON"
+  ],
   "discovery": {
     "new_artists": [
-      {
-        "name": "Ama",
-        "plays": 2
-      },
       {
         "name": "Royce Da 5'9\"",
         "plays": 1
@@ -209,6 +207,10 @@
       {
         "name": "Troye Sivan",
         "plays": 1
+      },
+      {
+        "name": "MADEN LANE",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 34,
@@ -224,10 +226,6 @@
       "plays": 4
     },
     {
-      "track": "Fountains (with Tems) - Drake",
-      "plays": 3
-    },
-    {
       "track": "COUNT UP - Gunna",
       "plays": 3
     }
@@ -235,9 +233,9 @@
   "time_of_day": {
     "Late night (12am-5am)": 9,
     "Morning (5am-12pm)": 39,
-    "Afternoon (12pm-5pm)": 154,
-    "Evening (5pm-9pm)": 82,
-    "Night (9pm-12am)": 25
+    "Afternoon (12pm-5pm)": 151,
+    "Evening (5pm-9pm)": 77,
+    "Night (9pm-12am)": 23
   },
   "day_of_week": {
     "Mon": 31,
@@ -245,14 +243,14 @@
     "Wed": 50,
     "Thu": 22,
     "Fri": 31,
-    "Sat": 38,
+    "Sat": 28,
     "Sun": 81
   },
   "busiest_day": "Sun",
   "streaks": [
     {
       "artist": "Benny The Butcher",
-      "days": 8
+      "days": 9
     },
     {
       "artist": "Veeze",
@@ -271,13 +269,13 @@
     "1960s": 1,
     "1970s": 1,
     "1990s": 6,
-    "2000s": 18,
-    "2010s": 74,
-    "2020s": 209
+    "2000s": 16,
+    "2010s": 72,
+    "2020s": 203
   },
   "listening_style": {
     "played_from": {
-      "other": 221,
+      "other": 211,
       "playlist": 75,
       "album": 13
     },
@@ -295,7 +293,7 @@
         "Freddie Gibbs",
         "JAŸ-Z",
         "LUCKI",
-        "21 Savage"
+        "Travis Scott"
       ]
     },
     "medium_term": {
