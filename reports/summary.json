@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-13T20:02-05:00",
+  "generated_at": "2026-12-14T10:45-05:00",
   "window": {
-    "start": "2026-12-06",
-    "end": "2026-12-13"
+    "start": "2026-12-07",
+    "end": "2026-12-14"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3135,
+  "total_plays_logged": 3159,
   "this_week": {
-    "plays": 247,
-    "minutes": 767,
-    "unique_tracks": 226,
-    "unique_artists": 146
+    "plays": 252,
+    "minutes": 776,
+    "unique_tracks": 229,
+    "unique_artists": 140
   },
   "last_week": {
-    "plays": 341,
-    "minutes": 1080
+    "plays": 343,
+    "minutes": 1084
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -26,73 +26,73 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Veeze",
+      "name": "Young Thug",
       "plays": 14,
-      "last_week_plays": 12,
-      "change": "+8"
+      "last_week_plays": 8,
+      "change": "+19"
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 12,
-      "last_week_plays": 15,
+      "plays": 14,
+      "last_week_plays": 16,
       "change": "+2"
     },
     {
       "rank": 3,
-      "name": "Westside Gunn",
-      "plays": 11,
-      "last_week_plays": 4,
-      "change": "+33"
+      "name": "Veeze",
+      "plays": 14,
+      "last_week_plays": 13,
+      "change": "+5"
     },
     {
       "rank": 4,
       "name": "Metro Boomin",
-      "plays": 10,
+      "plays": 13,
       "last_week_plays": 8,
-      "change": "+16"
+      "change": "+17"
     },
     {
       "rank": 5,
       "name": "Future",
-      "plays": 10,
-      "last_week_plays": 17,
+      "plays": 13,
+      "last_week_plays": 16,
       "change": "-3"
     },
     {
       "rank": 6,
       "name": "J. Cole",
-      "plays": 10,
-      "last_week_plays": 10,
-      "change": "+5"
+      "plays": 11,
+      "last_week_plays": 8,
+      "change": "+12"
     },
     {
       "rank": 7,
-      "name": "Benny The Butcher",
-      "plays": 10,
-      "last_week_plays": 7,
-      "change": "+17"
+      "name": "Westside Gunn",
+      "plays": 11,
+      "last_week_plays": 4,
+      "change": "+30"
     },
     {
       "rank": 8,
-      "name": "Freddie Gibbs",
+      "name": "Drake",
       "plays": 10,
-      "last_week_plays": 10,
-      "change": "+5"
+      "last_week_plays": 17,
+      "change": "-7"
     },
     {
       "rank": 9,
-      "name": "Young Thug",
-      "plays": 9,
-      "last_week_plays": 8,
-      "change": "+10"
+      "name": "Benny The Butcher",
+      "plays": 10,
+      "last_week_plays": 7,
+      "change": "+15"
     },
     {
       "rank": 10,
-      "name": "The Alchemist",
-      "plays": 9,
+      "name": "Freddie Gibbs",
+      "plays": 10,
       "last_week_plays": 10,
-      "change": "+4"
+      "change": "+1"
     }
   ],
   "top_tracks": [
@@ -101,67 +101,67 @@
       "name": "Tiramisu - Don Toliver",
       "plays": 5,
       "last_week_plays": 2,
-      "change": "+26"
+      "change": "+28"
     },
     {
       "rank": 2,
       "name": "Bet I Whip It - YTB Fatt",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+31"
+      "change": "+30"
     },
     {
       "rank": 3,
-      "name": "COUNT UP - Gunna",
-      "plays": 2,
-      "last_week_plays": 2,
-      "change": "+28"
-    },
-    {
-      "rank": 4,
-      "name": "Okay - YoungBoy Never Broke Again",
-      "plays": 2,
-      "last_week_plays": 2,
-      "change": "+25"
-    },
-    {
-      "rank": 5,
-      "name": "HALL OF FAME - EST Gee",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+97"
-    },
-    {
-      "rank": 6,
       "name": "HONEST - Baby Keem",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 4,
+      "name": "Millions - Young Thug",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 5,
       "name": "Hit Stick - Kodak Black",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+177"
+      "change": "+165"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "name": "Malice in the Palace - Veeze",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+226"
+      "change": "+215"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "GTA - Future",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+206"
+      "change": "+194"
+    },
+    {
+      "rank": 8,
+      "name": "TWIN FLOW - LUCKI",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "Ransom - A Boogie Wit da Hoodie",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "TWIN FLOW - LUCKI",
+      "name": "The Regular - Big Scarr",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -171,8 +171,8 @@
   "discovery": {
     "new_artists": [
       {
-        "name": "Mýa",
-        "plays": 1
+        "name": "Justin Bieber",
+        "plays": 2
       },
       {
         "name": "Baby Smoove",
@@ -180,10 +180,6 @@
       },
       {
         "name": "Talibando",
-        "plays": 1
-      },
-      {
-        "name": "Justin Bieber",
         "plays": 1
       },
       {
@@ -209,9 +205,13 @@
       {
         "name": "JaVonté",
         "plays": 1
+      },
+      {
+        "name": "BJ The Chicago Kid",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 32,
+    "plays_of_new_tracks_pct": 34,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -225,37 +225,29 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 9,
-    "Morning (5am-12pm)": 35,
+    "Late night (12am-5am)": 21,
+    "Morning (5am-12pm)": 37,
     "Afternoon (12pm-5pm)": 116,
-    "Evening (5pm-9pm)": 64,
-    "Night (9pm-12am)": 23
+    "Evening (5pm-9pm)": 74,
+    "Night (9pm-12am)": 4
   },
   "day_of_week": {
-    "Mon": 31,
+    "Mon": 45,
     "Tue": 56,
     "Wed": 50,
     "Thu": 22,
     "Fri": 31,
     "Sat": 28,
-    "Sun": 29
+    "Sun": 20
   },
   "busiest_day": "Tue",
   "streaks": [
     {
-      "artist": "Benny The Butcher",
-      "days": 9
-    },
-    {
       "artist": "Veeze",
-      "days": 9
+      "days": 10
     },
     {
-      "artist": "The Alchemist",
-      "days": 6
-    },
-    {
-      "artist": "Freddie Gibbs",
+      "artist": "Future",
       "days": 3
     },
     {
@@ -264,16 +256,15 @@
     }
   ],
   "release_eras": {
-    "1960s": 1,
-    "1990s": 5,
-    "2000s": 12,
-    "2010s": 56,
-    "2020s": 173
+    "1990s": 4,
+    "2000s": 11,
+    "2010s": 62,
+    "2020s": 175
   },
   "listening_style": {
     "played_from": {
-      "other": 178,
-      "playlist": 56,
+      "other": 192,
+      "playlist": 47,
       "album": 13
     },
     "full_album_sessions": 1

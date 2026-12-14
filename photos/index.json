@@ -1,45 +1,29 @@
 {
-  "generated_at": "2026-11-24T15:21+00:00",
+  "generated_at": "2026-12-14T15:46+00:00",
   "week": {
-    "start": "2026-11-17",
-    "end": "2026-11-24"
+    "start": "2026-12-07",
+    "end": "2026-12-14"
   },
   "note": "Credit each photo as: Photo: <credit>, <license>.",
   "photos": [
     {
-      "artist": "Drake",
+      "artist": "Young Thug",
       "why": [
-        "#1 artist this week (28 plays)",
-        "30-day listening streak"
+        "#1 artist this week (14 plays)"
       ],
-      "file": "photos/drake.jpg",
+      "file": "photos/young-thug.jpg",
       "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Drake_(musician)",
-      "about": "Canadian rapper and singer (born 1986)",
-      "credit": "GabboT",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg"
-    },
-    {
-      "artist": "Future",
-      "why": [
-        "#2 artist this week (26 plays)",
-        "11-day listening streak"
-      ],
-      "file": "photos/future.jpg",
-      "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Future_(rapper)",
-      "about": "American rapper (born 1983)",
-      "credit": "Frank Schwichtenberg",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Future_-_Openair_Frauenfeld_2019_01_(rectangular_crop).jpg"
+      "wikipedia": "https://en.wikipedia.org/wiki/Young_Thug",
+      "about": "American rapper (born 1991)",
+      "credit": "Marcus Rasmussen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Young_Thug_at_FIU_(cropped).jpg"
     },
     {
       "artist": "Gunna",
       "why": [
-        "#4 artist this week (21 plays)"
+        "#2 artist this week (14 plays)"
       ],
       "file": "photos/gunna.png",
       "found_via": "Wikipedia",
@@ -51,84 +35,111 @@
       "source": "https://commons.wikimedia.org/wiki/File:Gunna_June_2025.png"
     },
     {
+      "artist": "Veeze",
+      "why": [
+        "#3 artist this week (14 plays)",
+        "10-day listening streak"
+      ],
+      "file": "photos/veeze.jpg",
+      "found_via": "Wikipedia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Veeze",
+      "about": "American rapper (born 1995)",
+      "credit": "Abcicero",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Veeze_Detroit_(2023).jpg"
+    },
+    {
+      "artist": "Metro Boomin",
+      "why": [
+        "#4 artist this week (13 plays)"
+      ],
+      "file": "photos/metro-boomin.jpg",
+      "found_via": "Wikipedia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Metro_Boomin",
+      "about": "American record producer (born 1993)",
+      "credit": "HOTSPOTATL",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Metro_Boomin_November_2025.jpg"
+    },
+    {
+      "artist": "Future",
+      "why": [
+        "#5 artist this week (13 plays)",
+        "3-day listening streak"
+      ],
+      "file": "photos/future.jpg",
+      "found_via": "Wikipedia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Future_(rapper)",
+      "about": "American rapper (born 1983)",
+      "credit": "Frank Schwichtenberg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Future_-_Openair_Frauenfeld_2019_01_(rectangular_crop).jpg"
+    },
+    {
       "artist": "J. Cole",
       "why": [
-        "#5 artist this week (20 plays)",
-        "9-day listening streak"
+        "#6 artist this week (11 plays)"
       ],
       "file": "photos/j-cole.jpg",
-      "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/J._Cole",
-      "about": "American rapper (born 1985)",
-      "credit": "HOTSPOTATL",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped)_(cropped).jpg"
-    },
-    {
-      "artist": "Lil Baby",
-      "why": [
-        "#7 artist this week (19 plays)",
-        "9-day listening streak"
-      ],
-      "file": "photos/lil-baby.jpg",
       "found_via": "Openverse (flickr)",
       "wikipedia": "",
-      "about": "Lil Baby",
-      "credit": "rwoan",
-      "license": "BY-NC 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
-      "source": "https://www.flickr.com/photos/8502118@N08/51497977158"
+      "about": "SC 170040 - Capt. F. J. Cole, Group Weather Officer, is testing the anemometer. 16 February, 1943.",
+      "credit": "Signal Corps Archive",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://www.flickr.com/photos/186360156@N02/52233485089"
     },
     {
-      "artist": "Montana 700",
+      "artist": "Drake",
+      "why": [
+        "#8 artist this week (10 plays)"
+      ],
+      "file": "photos/drake.jpg",
+      "found_via": "Wikipedia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Drake_(musician)",
+      "about": "Canadian rapper and singer (born 1986)",
+      "credit": "GabboT",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg"
+    },
+    {
+      "artist": "Justin Bieber",
       "why": [
         "new discovery (2 plays)"
       ],
-      "file": "photos/montana-700.jpg",
+      "file": "photos/justin-bieber.jpg",
       "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Montana_700",
-      "about": "American rapper",
-      "credit": "Montana700",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:MONTANA700EDITS-70.jpg"
+      "wikipedia": "https://en.wikipedia.org/wiki/Justin_Bieber",
+      "about": "Canadian singer (born 1994)",
+      "credit": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg"
     },
     {
-      "artist": "Diana Ross",
+      "artist": "Baby Smoove",
       "why": [
         "new discovery (1 plays)"
       ],
-      "file": "photos/diana-ross.jpg",
+      "file": "photos/baby-smoove.png",
       "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Diana_Ross",
-      "about": "American singer and actress (born 1944)",
-      "credit": "Raph_PH",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg"
-    },
-    {
-      "artist": "Tems",
-      "why": [
-        "4-day listening streak"
-      ],
-      "file": "photos/tems.jpg",
-      "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Tems",
-      "about": "Nigerian singer (born 1995)",
-      "credit": "Maryland GovPics",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tems_Afro_Plus_Fest_(55514652102).jpg"
+      "wikipedia": "https://en.wikipedia.org/wiki/Baby_Smoove",
+      "about": "American rapper (born 1996)",
+      "credit": "Corey Watts",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baby_Smoove.png"
     }
   ],
   "no_photo_found": [
-    "Big Scarr",
-    "21 Savage",
-    "Travis Scott",
-    "Mustafa",
-    "Foogiano",
-    "Grand Theft Auto VI"
+    "Westside Gunn",
+    "Talibando",
+    "kiLL edward",
+    "Your Boy Posca",
+    "Lil Durk"
   ]
 }
