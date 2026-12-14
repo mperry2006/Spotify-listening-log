@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-13T04:08-05:00",
+  "generated_at": "2026-12-13T20:02-05:00",
   "window": {
     "start": "2026-12-06",
     "end": "2026-12-13"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3125,
+  "total_plays_logged": 3135,
   "this_week": {
-    "plays": 299,
-    "minutes": 950,
-    "unique_tracks": 268,
-    "unique_artists": 169
+    "plays": 247,
+    "minutes": 767,
+    "unique_tracks": 226,
+    "unique_artists": 146
   },
   "last_week": {
-    "plays": 347,
-    "minutes": 1073
+    "plays": 341,
+    "minutes": 1080
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -26,215 +26,209 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Gunna",
-      "plays": 15,
-      "last_week_plays": 13,
-      "change": "+6"
+      "name": "Veeze",
+      "plays": 14,
+      "last_week_plays": 12,
+      "change": "+8"
     },
     {
       "rank": 2,
-      "name": "Metro Boomin",
-      "plays": 14,
-      "last_week_plays": 4,
-      "change": "+41"
+      "name": "Gunna",
+      "plays": 12,
+      "last_week_plays": 15,
+      "change": "+2"
     },
     {
       "rank": 3,
       "name": "Westside Gunn",
-      "plays": 14,
-      "last_week_plays": 2,
-      "change": "+56"
+      "plays": 11,
+      "last_week_plays": 4,
+      "change": "+33"
     },
     {
       "rank": 4,
-      "name": "Veeze",
-      "plays": 13,
-      "last_week_plays": 13,
-      "change": "+2"
+      "name": "Metro Boomin",
+      "plays": 10,
+      "last_week_plays": 8,
+      "change": "+16"
     },
     {
       "rank": 5,
-      "name": "Benny The Butcher",
-      "plays": 12,
-      "last_week_plays": 5,
-      "change": "+28"
-    },
-    {
-      "rank": 6,
       "name": "Future",
-      "plays": 11,
-      "last_week_plays": 16,
+      "plays": 10,
+      "last_week_plays": 17,
       "change": "-3"
     },
     {
+      "rank": 6,
+      "name": "J. Cole",
+      "plays": 10,
+      "last_week_plays": 10,
+      "change": "+5"
+    },
+    {
       "rank": 7,
-      "name": "Lil Baby",
-      "plays": 11,
-      "last_week_plays": 8,
-      "change": "+13"
+      "name": "Benny The Butcher",
+      "plays": 10,
+      "last_week_plays": 7,
+      "change": "+17"
     },
     {
       "rank": 8,
-      "name": "J. Cole",
-      "plays": 11,
+      "name": "Freddie Gibbs",
+      "plays": 10,
       "last_week_plays": 10,
-      "change": "+7"
+      "change": "+5"
     },
     {
       "rank": 9,
-      "name": "Drake",
-      "plays": 11,
-      "last_week_plays": 20,
-      "change": "-8"
+      "name": "Young Thug",
+      "plays": 9,
+      "last_week_plays": 8,
+      "change": "+10"
     },
     {
       "rank": 10,
-      "name": "Travis Scott",
-      "plays": 10,
-      "last_week_plays": 5,
-      "change": "+19"
+      "name": "The Alchemist",
+      "plays": 9,
+      "last_week_plays": 10,
+      "change": "+4"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "Tiramisu - Don Toliver",
-      "plays": 6,
-      "last_week_plays": 1,
-      "change": "+237"
+      "plays": 5,
+      "last_week_plays": 2,
+      "change": "+26"
     },
     {
       "rank": 2,
       "name": "Bet I Whip It - YTB Fatt",
-      "plays": 4,
-      "last_week_plays": 1,
-      "change": "+285"
+      "plays": 3,
+      "last_week_plays": 2,
+      "change": "+31"
     },
     {
       "rank": 3,
       "name": "COUNT UP - Gunna",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+255"
+      "plays": 2,
+      "last_week_plays": 2,
+      "change": "+28"
     },
     {
       "rank": 4,
-      "name": "Packed Up - AZ Chike",
+      "name": "Okay - YoungBoy Never Broke Again",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 2,
+      "change": "+25"
     },
     {
       "rank": 5,
-      "name": "Rich Nigga Shit (feat. Young Thug) - 21 Savage",
+      "name": "HALL OF FAME - EST Gee",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+97"
     },
     {
       "rank": 6,
-      "name": "Fountains (with Tems) - Drake",
+      "name": "HONEST - Baby Keem",
       "plays": 2,
-      "last_week_plays": 4,
-      "change": "-3"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 7,
-      "name": "Phantom - EsDeeKid",
+      "name": "Hit Stick - Kodak Black",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+177"
     },
     {
       "rank": 8,
-      "name": "Back On - Quality Control",
+      "name": "Malice in the Palace - Veeze",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+226"
     },
     {
       "rank": 9,
-      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
+      "name": "GTA - Future",
       "plays": 2,
-      "last_week_plays": 2,
-      "change": "+21"
+      "last_week_plays": 1,
+      "change": "+206"
     },
     {
       "rank": 10,
-      "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
+      "name": "TWIN FLOW - LUCKI",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     }
   ],
-  "dropped_off": [
-    "GIVĒON"
-  ],
+  "dropped_off": [],
   "discovery": {
     "new_artists": [
       {
-        "name": "Royce Da 5'9\"",
+        "name": "Mýa",
         "plays": 1
       },
       {
-        "name": "Melanie Rutherford",
+        "name": "Baby Smoove",
         "plays": 1
       },
       {
-        "name": "Ella Mai",
+        "name": "Talibando",
         "plays": 1
       },
       {
-        "name": "AlunaGeorge",
+        "name": "Justin Bieber",
         "plays": 1
       },
       {
-        "name": "JMSN",
+        "name": "kiLL edward",
         "plays": 1
       },
       {
-        "name": "Kish",
+        "name": "Your Boy Posca",
         "plays": 1
       },
       {
-        "name": "JMANI",
+        "name": "Blu June",
         "plays": 1
       },
       {
-        "name": "GIVANO",
+        "name": "Yung Bleu",
         "plays": 1
       },
       {
-        "name": "Troye Sivan",
+        "name": "Swizz Beatz",
         "plays": 1
       },
       {
-        "name": "MADEN LANE",
+        "name": "JaVonté",
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 34,
+    "plays_of_new_tracks_pct": 32,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "Tiramisu - Don Toliver",
-      "plays": 6
+      "plays": 5
     },
     {
       "track": "Bet I Whip It - YTB Fatt",
-      "plays": 4
-    },
-    {
-      "track": "COUNT UP - Gunna",
       "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 9,
-    "Morning (5am-12pm)": 39,
-    "Afternoon (12pm-5pm)": 151,
-    "Evening (5pm-9pm)": 77,
+    "Morning (5am-12pm)": 35,
+    "Afternoon (12pm-5pm)": 116,
+    "Evening (5pm-9pm)": 64,
     "Night (9pm-12am)": 23
   },
   "day_of_week": {
@@ -244,9 +238,9 @@
     "Thu": 22,
     "Fri": 31,
     "Sat": 28,
-    "Sun": 81
+    "Sun": 29
   },
-  "busiest_day": "Sun",
+  "busiest_day": "Tue",
   "streaks": [
     {
       "artist": "Benny The Butcher",
@@ -254,7 +248,7 @@
     },
     {
       "artist": "Veeze",
-      "days": 8
+      "days": 9
     },
     {
       "artist": "The Alchemist",
@@ -263,20 +257,23 @@
     {
       "artist": "Freddie Gibbs",
       "days": 3
+    },
+    {
+      "artist": "Lil Durk",
+      "days": 3
     }
   ],
   "release_eras": {
     "1960s": 1,
-    "1970s": 1,
-    "1990s": 6,
-    "2000s": 16,
-    "2010s": 72,
-    "2020s": 203
+    "1990s": 5,
+    "2000s": 12,
+    "2010s": 56,
+    "2020s": 173
   },
   "listening_style": {
     "played_from": {
-      "other": 211,
-      "playlist": 75,
+      "other": 178,
+      "playlist": 56,
       "album": 13
     },
     "full_album_sessions": 1
@@ -291,9 +288,9 @@
         "Gunna",
         "Westside Gunn",
         "Freddie Gibbs",
-        "JAŸ-Z",
         "LUCKI",
-        "Travis Scott"
+        "JAŸ-Z",
+        "Pooh Shiesty"
       ]
     },
     "medium_term": {
