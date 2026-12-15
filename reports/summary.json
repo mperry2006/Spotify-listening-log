@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T10:45-05:00",
+  "generated_at": "2026-12-15T07:45-05:00",
   "window": {
-    "start": "2026-12-07",
-    "end": "2026-12-14"
+    "start": "2026-12-08",
+    "end": "2026-12-15"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3159,
+  "total_plays_logged": 3195,
   "this_week": {
-    "plays": 252,
-    "minutes": 776,
-    "unique_tracks": 229,
-    "unique_artists": 140
+    "plays": 251,
+    "minutes": 777,
+    "unique_tracks": 227,
+    "unique_artists": 143
   },
   "last_week": {
-    "plays": 343,
-    "minutes": 1084
+    "plays": 366,
+    "minutes": 1143
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -26,145 +26,145 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Young Thug",
-      "plays": 14,
-      "last_week_plays": 8,
-      "change": "+19"
-    },
-    {
-      "rank": 2,
       "name": "Gunna",
-      "plays": 14,
-      "last_week_plays": 16,
+      "plays": 17,
+      "last_week_plays": 17,
       "change": "+2"
     },
     {
-      "rank": 3,
-      "name": "Veeze",
+      "rank": 2,
+      "name": "Drake",
       "plays": 14,
-      "last_week_plays": 13,
-      "change": "+5"
+      "last_week_plays": 17,
+      "change": "="
+    },
+    {
+      "rank": 3,
+      "name": "Future",
+      "plays": 14,
+      "last_week_plays": 18,
+      "change": "-2"
     },
     {
       "rank": 4,
-      "name": "Metro Boomin",
-      "plays": 13,
-      "last_week_plays": 8,
-      "change": "+17"
+      "name": "Young Thug",
+      "plays": 14,
+      "last_week_plays": 12,
+      "change": "+6"
     },
     {
       "rank": 5,
-      "name": "Future",
+      "name": "Veeze",
       "plays": 13,
-      "last_week_plays": 16,
-      "change": "-3"
+      "last_week_plays": 15,
+      "change": "+2"
     },
     {
       "rank": 6,
-      "name": "J. Cole",
+      "name": "Metro Boomin",
       "plays": 11,
-      "last_week_plays": 8,
-      "change": "+12"
+      "last_week_plays": 12,
+      "change": "+5"
     },
     {
       "rank": 7,
-      "name": "Westside Gunn",
+      "name": "Freddie Gibbs",
       "plays": 11,
-      "last_week_plays": 4,
-      "change": "+30"
+      "last_week_plays": 10,
+      "change": "+10"
     },
     {
       "rank": 8,
-      "name": "Drake",
-      "plays": 10,
-      "last_week_plays": 17,
-      "change": "-7"
+      "name": "Westside Gunn",
+      "plays": 11,
+      "last_week_plays": 4,
+      "change": "+40"
     },
     {
       "rank": 9,
-      "name": "Benny The Butcher",
-      "plays": 10,
-      "last_week_plays": 7,
-      "change": "+15"
+      "name": "The Alchemist",
+      "plays": 9,
+      "last_week_plays": 11,
+      "change": "+3"
     },
     {
       "rank": 10,
-      "name": "Freddie Gibbs",
-      "plays": 10,
-      "last_week_plays": 10,
-      "change": "+1"
+      "name": "LUCKI",
+      "plays": 8,
+      "last_week_plays": 16,
+      "change": "-6"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Tiramisu - Don Toliver",
-      "plays": 5,
-      "last_week_plays": 2,
-      "change": "+28"
+      "name": "Won't Be Late (feat. Drake) - Swae Lee",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 2,
-      "name": "Bet I Whip It - YTB Fatt",
+      "name": "Tiramisu - Don Toliver",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+30"
+      "last_week_plays": 4,
+      "change": "="
     },
     {
       "rank": 3,
-      "name": "HONEST - Baby Keem",
-      "plays": 2,
+      "name": "Heavy On My Heart - LUCKI",
+      "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 4,
-      "name": "Millions - Young Thug",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 5,
-      "name": "Hit Stick - Kodak Black",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+165"
-    },
-    {
-      "rank": 6,
-      "name": "Malice in the Palace - Veeze",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+215"
-    },
-    {
-      "rank": 7,
-      "name": "GTA - Future",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+194"
-    },
-    {
-      "rank": 8,
       "name": "TWIN FLOW - LUCKI",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 5,
       "name": "Ransom - A Boogie Wit da Hoodie",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 6,
       "name": "The Regular - Big Scarr",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
+    },
+    {
+      "rank": 7,
+      "name": "Fountains (with Tems) - Drake",
+      "plays": 2,
+      "last_week_plays": 3,
+      "change": "+7"
+    },
+    {
+      "rank": 8,
+      "name": "Niagara Falls (Foot or 2) [with Travis Scott & 21 Savage] - Metro Boomin",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "HOT WIND BLOWS (feat. Lil Wayne) - Tyler, The Creator",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Bet I Whip It - YTB Fatt",
+      "plays": 2,
+      "last_week_plays": 3,
+      "change": "+5"
     }
   ],
   "dropped_off": [],
@@ -211,60 +211,72 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 34,
+    "plays_of_new_tracks_pct": 33,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
-      "track": "Tiramisu - Don Toliver",
-      "plays": 5
+      "track": "Won't Be Late (feat. Drake) - Swae Lee",
+      "plays": 3
     },
     {
-      "track": "Bet I Whip It - YTB Fatt",
+      "track": "Tiramisu - Don Toliver",
+      "plays": 3
+    },
+    {
+      "track": "Heavy On My Heart - LUCKI",
       "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 21,
-    "Morning (5am-12pm)": 37,
-    "Afternoon (12pm-5pm)": 116,
-    "Evening (5pm-9pm)": 74,
-    "Night (9pm-12am)": 4
+    "Late night (12am-5am)": 20,
+    "Morning (5am-12pm)": 36,
+    "Afternoon (12pm-5pm)": 124,
+    "Evening (5pm-9pm)": 71,
+    "Night (9pm-12am)": 0
   },
   "day_of_week": {
-    "Mon": 45,
-    "Tue": 56,
+    "Mon": 50,
+    "Tue": 50,
     "Wed": 50,
     "Thu": 22,
     "Fri": 31,
     "Sat": 28,
     "Sun": 20
   },
-  "busiest_day": "Tue",
+  "busiest_day": "Mon",
   "streaks": [
     {
       "artist": "Veeze",
       "days": 10
     },
     {
-      "artist": "Future",
+      "artist": "Lil Durk",
+      "days": 4
+    },
+    {
+      "artist": "Gunna",
       "days": 3
     },
     {
-      "artist": "Lil Durk",
+      "artist": "Young Thug",
+      "days": 3
+    },
+    {
+      "artist": "Future",
       "days": 3
     }
   ],
   "release_eras": {
     "1990s": 4,
-    "2000s": 11,
-    "2010s": 62,
-    "2020s": 175
+    "2000s": 8,
+    "2010s": 73,
+    "2020s": 166
   },
   "listening_style": {
     "played_from": {
-      "other": 192,
-      "playlist": 47,
+      "other": 174,
+      "playlist": 64,
       "album": 13
     },
     "full_album_sessions": 1
@@ -274,14 +286,14 @@
       "artists": [
         "Drake",
         "J. Cole",
-        "Big Scarr",
         "Future",
+        "Big Scarr",
         "Gunna",
         "Westside Gunn",
         "Freddie Gibbs",
         "LUCKI",
-        "JAŸ-Z",
-        "Pooh Shiesty"
+        "21 Savage",
+        "JAŸ-Z"
       ]
     },
     "medium_term": {
