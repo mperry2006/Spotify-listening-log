@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T01:37-05:00",
+  "generated_at": "2026-12-16T13:00-05:00",
   "window": {
     "start": "2026-12-09",
     "end": "2026-12-16"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3245,
+  "total_plays_logged": 3258,
   "this_week": {
-    "plays": 251,
-    "minutes": 785,
-    "unique_tracks": 228,
-    "unique_artists": 144
+    "plays": 257,
+    "minutes": 803,
+    "unique_tracks": 237,
+    "unique_artists": 146
   },
   "last_week": {
-    "plays": 348,
-    "minutes": 1087
+    "plays": 344,
+    "minutes": 1073
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -27,65 +27,65 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 19,
-      "last_week_plays": 18,
-      "change": "+1"
+      "plays": 20,
+      "last_week_plays": 16,
+      "change": "+3"
     },
     {
       "rank": 2,
       "name": "Future",
       "plays": 17,
-      "last_week_plays": 17,
-      "change": "+2"
+      "last_week_plays": 18,
+      "change": "-1"
     },
     {
       "rank": 3,
       "name": "Young Thug",
       "plays": 17,
-      "last_week_plays": 12,
-      "change": "+5"
+      "last_week_plays": 10,
+      "change": "+8"
     },
     {
       "rank": 4,
       "name": "Drake",
       "plays": 15,
-      "last_week_plays": 20,
-      "change": "-3"
+      "last_week_plays": 18,
+      "change": "-1"
     },
     {
       "rank": 5,
-      "name": "Freddie Gibbs",
-      "plays": 12,
-      "last_week_plays": 7,
-      "change": "+19"
+      "name": "Westside Gunn",
+      "plays": 13,
+      "last_week_plays": 5,
+      "change": "+28"
     },
     {
       "rank": 6,
-      "name": "The Alchemist",
-      "plays": 11,
-      "last_week_plays": 9,
-      "change": "+12"
+      "name": "Freddie Gibbs",
+      "plays": 12,
+      "last_week_plays": 7,
+      "change": "+18"
     },
     {
       "rank": 7,
-      "name": "Pooh Shiesty",
+      "name": "The Alchemist",
       "plays": 11,
-      "last_week_plays": 12,
-      "change": "+3"
+      "last_week_plays": 9,
+      "change": "+10"
     },
     {
       "rank": 8,
-      "name": "Westside Gunn",
+      "name": "Pooh Shiesty",
       "plays": 11,
-      "last_week_plays": 5,
-      "change": "+26"
+      "last_week_plays": 12,
+      "change": "+1"
     },
     {
       "rank": 9,
       "name": "Benny The Butcher",
       "plays": 10,
       "last_week_plays": 9,
-      "change": "+13"
+      "change": "+12"
     },
     {
       "rank": 10,
@@ -98,70 +98,70 @@
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Tiramisu - Don Toliver",
-      "plays": 3,
-      "last_week_plays": 5,
-      "change": "+1"
-    },
-    {
-      "rank": 2,
-      "name": "HOT WIND BLOWS (feat. Lil Wayne) - Tyler, The Creator",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 3,
-      "name": "Heavy On My Heart - LUCKI",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+287"
-    },
-    {
-      "rank": 4,
       "name": "Bet I Whip It - YTB Fatt",
       "plays": 2,
       "last_week_plays": 3,
-      "change": "+8"
+      "change": "+11"
     },
     {
-      "rank": 5,
+      "rank": 2,
       "name": "No Clues (feat. Big Scarr) - Pooh Shiesty",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+67"
+      "change": "+61"
     },
     {
-      "rank": 6,
+      "rank": 3,
       "name": "Rush - Odeal",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 4,
       "name": "Get Down - Odeal",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "name": "Get Ugly - Lil Baby",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "name": "7am On Bridle Path - Drake",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "name": "Tiramisu - Don Toliver",
+      "plays": 2,
+      "last_week_plays": 6,
+      "change": "-6"
+    },
+    {
+      "rank": 8,
       "name": "let that sink in - Gunna",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+35"
+    },
+    {
+      "rank": 9,
+      "name": "Having Our Way (feat. Drake) - Migos",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Heart Insurance - Veeze",
       "plays": 2,
       "last_week_plays": 1,
       "change": "+42"
@@ -170,14 +170,6 @@
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "kiLL edward",
-        "plays": 1
-      },
-      {
-        "name": "Your Boy Posca",
-        "plays": 1
-      },
       {
         "name": "Blu June",
         "plays": 1
@@ -211,63 +203,58 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 31,
+    "plays_of_new_tracks_pct": 32,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
-  "on_repeat": [
-    {
-      "track": "Tiramisu - Don Toliver",
-      "plays": 3
-    }
-  ],
+  "on_repeat": [],
   "time_of_day": {
     "Late night (12am-5am)": 20,
-    "Morning (5am-12pm)": 36,
-    "Afternoon (12pm-5pm)": 100,
+    "Morning (5am-12pm)": 34,
+    "Afternoon (12pm-5pm)": 108,
     "Evening (5pm-9pm)": 63,
     "Night (9pm-12am)": 32
   },
   "day_of_week": {
     "Mon": 50,
     "Tue": 50,
-    "Wed": 50,
+    "Wed": 56,
     "Thu": 22,
     "Fri": 31,
     "Sat": 28,
     "Sun": 20
   },
-  "busiest_day": "Mon",
+  "busiest_day": "Wed",
   "streaks": [
     {
       "artist": "Veeze",
-      "days": 11
+      "days": 12
+    },
+    {
+      "artist": "Gunna",
+      "days": 5
+    },
+    {
+      "artist": "Future",
+      "days": 5
     },
     {
       "artist": "Lil Durk",
       "days": 5
     },
     {
-      "artist": "Gunna",
-      "days": 4
-    },
-    {
       "artist": "Young Thug",
-      "days": 4
-    },
-    {
-      "artist": "Future",
       "days": 4
     }
   ],
   "release_eras": {
     "1990s": 4,
-    "2000s": 7,
+    "2000s": 8,
     "2010s": 65,
-    "2020s": 175
+    "2020s": 180
   },
   "listening_style": {
     "played_from": {
-      "other": 197,
+      "other": 203,
       "playlist": 41,
       "album": 13
     },
