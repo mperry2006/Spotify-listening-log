@@ -1,45 +1,43 @@
 # Listening Report
-**2026-12-10 to 2026-12-17** · updated 2026-12-17 08:16 ET
+**2026-12-10 to 2026-12-17** · updated 2026-12-17 13:30 ET
 
-**284 plays** (-67 vs last week) · **901 minutes** · 150 artists · 256 songs
+**267 plays** (-94 vs last week) · **847 minutes** · 146 artists · 242 songs
 
-_Counting real listens only. 2 skips left out (1% skip rate)._
+_Counting real listens only. 3 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 22 | = |
-| 2 | Gunna | 19 | = |
-| 3 | Future | 17 | = |
-| 4 | Young Thug | 16 | +6 |
-| 5 | Freddie Gibbs | 14 | +21 |
-| 6 | Westside Gunn | 14 | +24 |
-| 7 | Pooh Shiesty | 13 | +7 |
-| 8 | J. Cole | 12 | = |
-| 9 | The Alchemist | 12 | +7 |
-| 10 | Veeze | 11 | -4 |
+| 1 | Drake | 21 | +1 |
+| 2 | Future | 17 | +1 |
+| 3 | Gunna | 17 | -2 |
+| 4 | Young Thug | 15 | +6 |
+| 5 | Westside Gunn | 14 | +25 |
+| 6 | Freddie Gibbs | 12 | +13 |
+| 7 | The Alchemist | 11 | +7 |
+| 8 | Pooh Shiesty | 11 | +1 |
+| 9 | Metro Boomin | 10 | -3 |
+| 10 | Veeze | 10 | -6 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
-| 1 | Get Lucki - Veeze | 3 | NEW |
-| 2 | Having Our Way (feat. Drake) - Migos | 3 | NEW |
-| 3 | 1hunnit - A Boogie Wit da Hoodie | 3 | NEW |
-| 4 | Won't Be Late (feat. Drake) - Swae Lee | 3 | +234 |
-| 5 | Race My Mind - Drake | 3 | +103 |
-| 6 | let that sink in - Gunna | 2 | NEW |
-| 7 | Heart Insurance - Veeze | 2 | NEW |
-| 8 | Big AL (feat. Rome Streetz) - Westside Gunn | 2 | NEW |
-| 9 | Wine & Dine - YoungBoy Never Broke Again | 2 | NEW |
-| 10 | Pallbearers - Rylo Rodriguez | 2 | +96 |
+| 1 | 1hunnit - A Boogie Wit da Hoodie | 3 | NEW |
+| 2 | Won't Be Late (feat. Drake) - Swae Lee | 3 | +230 |
+| 3 | Race My Mind - Drake | 3 | +100 |
+| 4 | Heart Insurance - Veeze | 2 | NEW |
+| 5 | Big AL (feat. Rome Streetz) - Westside Gunn | 2 | NEW |
+| 6 | Wine & Dine - YoungBoy Never Broke Again | 2 | NEW |
+| 7 | Pallbearers - Rylo Rodriguez | 2 | +94 |
+| 8 | Shit Popperz - ShotOff | 2 | +8 |
+| 9 | The Blow - Curren$y | 2 | NEW |
+| 10 | Coming Of Age - JAŸ-Z | 2 | NEW |
 
 ## Discovery
-27% of plays were songs not in your log before this week.
-New artists: Yung Bleu (1), Swizz Beatz (1), JaVonté (1), BJ The Chicago Kid (1), Juice WRLD (1), Shots Almigh (1), Zona Man (1), Jamilah Barry (1), RISSA (1), Really Doe (1)
+28% of plays were songs not in your log before this week.
+New artists: Swizz Beatz (1), JaVonté (1), BJ The Chicago Kid (1), Juice WRLD (1), Shots Almigh (1), Zona Man (1), Jamilah Barry (1), RISSA (1), Really Doe (1), Rayven Tyler (1)
 
 ## On repeat (3+ plays)
-- Get Lucki - Veeze - 3x
-- Having Our Way (feat. Drake) - Migos - 3x
 - 1hunnit - A Boogie Wit da Hoodie - 3x
 - Won't Be Late (feat. Drake) - Swae Lee - 3x
 - Race My Mind - Drake - 3x
@@ -47,11 +45,12 @@ New artists: Yung Bleu (1), Swizz Beatz (1), JaVonté (1), BJ The Chicago Kid (1
 ## Most skipped
 - Party And Bullshit - The Notorious B.I.G. - skipped 1x
 - The Recipe - Bonus Track - Kendrick Lamar - skipped 1x
+- FUNCTION - BIG30 - skipped 1x
 
 ## When you listen
 ```
 Late night (12am-5am)  ███████ 28
-Morning (5am-12pm)     ████████████ 50
+Morning (5am-12pm)     ████████ 33
 Afternoon (12pm-5pm)   ███████████████████ 81
 Evening (5pm-9pm)      ████████████████████ 86
 Night (9pm-12am)       █████████ 39
@@ -59,7 +58,7 @@ Night (9pm-12am)       █████████ 39
 Mon                    █████████████████ 50
 Tue                    █████████████████ 50
 Wed                    ████████████████████ 59
-Thu                    ████████████████ 46
+Thu                    ██████████ 29
 Fri                    ███████████ 31
 Sat                    █████████ 28
 Sun                    ███████ 20
@@ -73,10 +72,10 @@ Sun                    ███████ 20
 - Young Thug: 5 days in a row
 
 ## Eras
-1990s: 5, 2000s: 12, 2010s: 79, 2020s: 188
+1990s: 5, 2000s: 12, 2010s: 76, 2020s: 174
 
 ## How you listen
-Played from: other 242, playlist 41, album 1
+Played from: other 229, playlist 37, album 1
 Full-album sessions (4+ tracks in a row): 0
 
-_Log started 2026-10-26 · 3334 plays recorded total._
+_Log started 2026-10-26 · 3335 plays recorded total._

@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-17T08:16-05:00",
+  "generated_at": "2026-12-17T13:30-05:00",
   "window": {
     "start": "2026-12-10",
     "end": "2026-12-17"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3334,
+  "total_plays_logged": 3335,
   "this_week": {
-    "plays": 284,
-    "minutes": 901,
-    "unique_tracks": 256,
-    "unique_artists": 150
+    "plays": 267,
+    "minutes": 847,
+    "unique_tracks": 242,
+    "unique_artists": 146
   },
   "last_week": {
-    "plays": 351,
-    "minutes": 1112
+    "plays": 361,
+    "minutes": 1141
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 1,
-    "skipped_plays": 2,
+    "skipped_plays": 3,
     "most_skipped_tracks": [
       {
         "track": "Party And Bullshit - The Notorious B.I.G.",
@@ -27,6 +27,10 @@
       },
       {
         "track": "The Recipe - Bonus Track - Kendrick Lamar",
+        "skips": 1
+      },
+      {
+        "track": "FUNCTION - BIG30",
         "skips": 1
       }
     ],
@@ -38,6 +42,10 @@
       {
         "artist": "Kendrick Lamar",
         "skips": 1
+      },
+      {
+        "artist": "BIG30",
+        "skips": 1
       }
     ]
   },
@@ -45,153 +53,149 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 22,
+      "plays": 21,
       "last_week_plays": 19,
-      "change": "="
+      "change": "+1"
     },
     {
       "rank": 2,
-      "name": "Gunna",
-      "plays": 19,
-      "last_week_plays": 18,
-      "change": "="
-    },
-    {
-      "rank": 3,
       "name": "Future",
       "plays": 17,
       "last_week_plays": 17,
-      "change": "="
+      "change": "+1"
+    },
+    {
+      "rank": 3,
+      "name": "Gunna",
+      "plays": 17,
+      "last_week_plays": 20,
+      "change": "-2"
     },
     {
       "rank": 4,
       "name": "Young Thug",
-      "plays": 16,
-      "last_week_plays": 11,
+      "plays": 15,
+      "last_week_plays": 12,
       "change": "+6"
     },
     {
       "rank": 5,
-      "name": "Freddie Gibbs",
-      "plays": 14,
-      "last_week_plays": 6,
-      "change": "+21"
-    },
-    {
-      "rank": 6,
       "name": "Westside Gunn",
       "plays": 14,
       "last_week_plays": 6,
-      "change": "+24"
+      "change": "+25"
+    },
+    {
+      "rank": 6,
+      "name": "Freddie Gibbs",
+      "plays": 12,
+      "last_week_plays": 8,
+      "change": "+13"
     },
     {
       "rank": 7,
-      "name": "Pooh Shiesty",
-      "plays": 13,
+      "name": "The Alchemist",
+      "plays": 11,
       "last_week_plays": 10,
       "change": "+7"
     },
     {
       "rank": 8,
-      "name": "J. Cole",
-      "plays": 12,
-      "last_week_plays": 13,
-      "change": "="
+      "name": "Pooh Shiesty",
+      "plays": 11,
+      "last_week_plays": 12,
+      "change": "+1"
     },
     {
       "rank": 9,
-      "name": "The Alchemist",
-      "plays": 12,
-      "last_week_plays": 9,
-      "change": "+7"
+      "name": "Metro Boomin",
+      "plays": 10,
+      "last_week_plays": 15,
+      "change": "-3"
     },
     {
       "rank": 10,
       "name": "Veeze",
-      "plays": 11,
-      "last_week_plays": 15,
-      "change": "-4"
+      "plays": 10,
+      "last_week_plays": 16,
+      "change": "-6"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Get Lucki - Veeze",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 2,
-      "name": "Having Our Way (feat. Drake) - Migos",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 3,
       "name": "1hunnit - A Boogie Wit da Hoodie",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+234"
+      "change": "+230"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "name": "Race My Mind - Drake",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+103"
+      "change": "+100"
     },
     {
-      "rank": 6,
-      "name": "let that sink in - Gunna",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 7,
+      "rank": 4,
       "name": "Heart Insurance - Veeze",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "name": "Big AL (feat. Rome Streetz) - Westside Gunn",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "name": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "name": "Pallbearers - Rylo Rodriguez",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+96"
+      "change": "+94"
+    },
+    {
+      "rank": 8,
+      "name": "Shit Popperz - ShotOff",
+      "plays": 2,
+      "last_week_plays": 2,
+      "change": "+8"
+    },
+    {
+      "rank": 9,
+      "name": "The Blow - Curren$y",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Coming Of Age - JAŸ-Z",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "Yung Bleu",
-        "plays": 1
-      },
       {
         "name": "Swizz Beatz",
         "plays": 1
@@ -227,20 +231,16 @@
       {
         "name": "Really Doe",
         "plays": 1
+      },
+      {
+        "name": "Rayven Tyler",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 27,
+    "plays_of_new_tracks_pct": 28,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
-    {
-      "track": "Get Lucki - Veeze",
-      "plays": 3
-    },
-    {
-      "track": "Having Our Way (feat. Drake) - Migos",
-      "plays": 3
-    },
     {
       "track": "1hunnit - A Boogie Wit da Hoodie",
       "plays": 3
@@ -256,7 +256,7 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 28,
-    "Morning (5am-12pm)": 50,
+    "Morning (5am-12pm)": 33,
     "Afternoon (12pm-5pm)": 81,
     "Evening (5pm-9pm)": 86,
     "Night (9pm-12am)": 39
@@ -265,7 +265,7 @@
     "Mon": 50,
     "Tue": 50,
     "Wed": 59,
-    "Thu": 46,
+    "Thu": 29,
     "Fri": 31,
     "Sat": 28,
     "Sun": 20
@@ -296,13 +296,13 @@
   "release_eras": {
     "1990s": 5,
     "2000s": 12,
-    "2010s": 79,
-    "2020s": 188
+    "2010s": 76,
+    "2020s": 174
   },
   "listening_style": {
     "played_from": {
-      "other": 242,
-      "playlist": 41,
+      "other": 229,
+      "playlist": 37,
       "album": 1
     },
     "full_album_sessions": 0
