@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-17T01:01-05:00",
+  "generated_at": "2026-12-17T08:16-05:00",
   "window": {
     "start": "2026-12-10",
     "end": "2026-12-17"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3314,
+  "total_plays_logged": 3334,
   "this_week": {
-    "plays": 268,
-    "minutes": 844,
-    "unique_tracks": 240,
-    "unique_artists": 142
+    "plays": 284,
+    "minutes": 901,
+    "unique_tracks": 256,
+    "unique_artists": 150
   },
   "last_week": {
-    "plays": 347,
-    "minutes": 1102
+    "plays": 351,
+    "minutes": 1112
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -45,72 +45,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 21,
+      "plays": 22,
       "last_week_plays": 19,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 20,
-      "last_week_plays": 17,
-      "change": "+1"
+      "plays": 19,
+      "last_week_plays": 18,
+      "change": "="
     },
     {
       "rank": 3,
-      "name": "Young Thug",
-      "plays": 16,
-      "last_week_plays": 11,
-      "change": "+7"
+      "name": "Future",
+      "plays": 17,
+      "last_week_plays": 17,
+      "change": "="
     },
     {
       "rank": 4,
-      "name": "Future",
+      "name": "Young Thug",
       "plays": 16,
-      "last_week_plays": 17,
-      "change": "-2"
+      "last_week_plays": 11,
+      "change": "+6"
     },
     {
       "rank": 5,
       "name": "Freddie Gibbs",
       "plays": 14,
       "last_week_plays": 6,
-      "change": "+20"
+      "change": "+21"
     },
     {
       "rank": 6,
+      "name": "Westside Gunn",
+      "plays": 14,
+      "last_week_plays": 6,
+      "change": "+24"
+    },
+    {
+      "rank": 7,
       "name": "Pooh Shiesty",
       "plays": 13,
       "last_week_plays": 10,
       "change": "+7"
     },
     {
-      "rank": 7,
-      "name": "Westside Gunn",
-      "plays": 13,
-      "last_week_plays": 6,
-      "change": "+23"
-    },
-    {
       "rank": 8,
-      "name": "The Alchemist",
+      "name": "J. Cole",
       "plays": 12,
-      "last_week_plays": 9,
-      "change": "+8"
+      "last_week_plays": 13,
+      "change": "="
     },
     {
       "rank": 9,
-      "name": "Veeze",
-      "plays": 11,
-      "last_week_plays": 15,
-      "change": "-3"
+      "name": "The Alchemist",
+      "plays": 12,
+      "last_week_plays": 9,
+      "change": "+7"
     },
     {
       "rank": 10,
-      "name": "Metro Boomin",
-      "plays": 10,
+      "name": "Veeze",
+      "plays": 11,
       "last_week_plays": 15,
-      "change": "-5"
+      "change": "-4"
     }
   ],
   "top_tracks": [
@@ -151,38 +151,38 @@
     },
     {
       "rank": 6,
-      "name": "Tiramisu - Don Toliver",
-      "plays": 2,
-      "last_week_plays": 6,
-      "change": "-5"
-    },
-    {
-      "rank": 7,
       "name": "let that sink in - Gunna",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Heart Insurance - Veeze",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Big AL (feat. Rome Streetz) - Westside Gunn",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Pallbearers - Rylo Rodriguez",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+96"
     }
   ],
   "dropped_off": [],
@@ -229,7 +229,7 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 28,
+    "plays_of_new_tracks_pct": 27,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -256,7 +256,7 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 28,
-    "Morning (5am-12pm)": 34,
+    "Morning (5am-12pm)": 50,
     "Afternoon (12pm-5pm)": 81,
     "Evening (5pm-9pm)": 86,
     "Night (9pm-12am)": 39
@@ -265,7 +265,7 @@
     "Mon": 50,
     "Tue": 50,
     "Wed": 59,
-    "Thu": 30,
+    "Thu": 46,
     "Fri": 31,
     "Sat": 28,
     "Sun": 20
@@ -275,6 +275,10 @@
     {
       "artist": "Veeze",
       "days": 12
+    },
+    {
+      "artist": "Future",
+      "days": 6
     },
     {
       "artist": "Lil Durk",
@@ -287,21 +291,17 @@
     {
       "artist": "Young Thug",
       "days": 5
-    },
-    {
-      "artist": "Future",
-      "days": 5
     }
   ],
   "release_eras": {
-    "1990s": 4,
-    "2000s": 10,
-    "2010s": 70,
-    "2020s": 184
+    "1990s": 5,
+    "2000s": 12,
+    "2010s": 79,
+    "2020s": 188
   },
   "listening_style": {
     "played_from": {
-      "other": 226,
+      "other": 242,
       "playlist": 41,
       "album": 1
     },
