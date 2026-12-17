@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T19:13-05:00",
+  "generated_at": "2026-12-17T01:01-05:00",
   "window": {
-    "start": "2026-12-09",
-    "end": "2026-12-16"
+    "start": "2026-12-10",
+    "end": "2026-12-17"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3284,
+  "total_plays_logged": 3314,
   "this_week": {
-    "plays": 243,
-    "minutes": 760,
-    "unique_tracks": 222,
-    "unique_artists": 134
+    "plays": 268,
+    "minutes": 844,
+    "unique_tracks": 240,
+    "unique_artists": 142
   },
   "last_week": {
-    "plays": 368,
-    "minutes": 1147
+    "plays": 347,
+    "minutes": 1102
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -44,73 +44,73 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Gunna",
-      "plays": 19,
-      "last_week_plays": 16,
-      "change": "+3"
+      "name": "Drake",
+      "plays": 21,
+      "last_week_plays": 19,
+      "change": "="
     },
     {
       "rank": 2,
-      "name": "Drake",
-      "plays": 19,
-      "last_week_plays": 18,
+      "name": "Gunna",
+      "plays": 20,
+      "last_week_plays": 17,
       "change": "+1"
     },
     {
       "rank": 3,
       "name": "Young Thug",
       "plays": 16,
-      "last_week_plays": 12,
+      "last_week_plays": 11,
       "change": "+7"
     },
     {
       "rank": 4,
       "name": "Future",
       "plays": 16,
-      "last_week_plays": 18,
+      "last_week_plays": 17,
       "change": "-2"
     },
     {
       "rank": 5,
       "name": "Freddie Gibbs",
-      "plays": 13,
+      "plays": 14,
       "last_week_plays": 6,
-      "change": "+21"
+      "change": "+20"
     },
     {
       "rank": 6,
-      "name": "Westside Gunn",
-      "plays": 12,
-      "last_week_plays": 6,
-      "change": "+25"
+      "name": "Pooh Shiesty",
+      "plays": 13,
+      "last_week_plays": 10,
+      "change": "+7"
     },
     {
       "rank": 7,
-      "name": "Veeze",
-      "plays": 11,
-      "last_week_plays": 19,
-      "change": "-6"
+      "name": "Westside Gunn",
+      "plays": 13,
+      "last_week_plays": 6,
+      "change": "+23"
     },
     {
       "rank": 8,
-      "name": "Pooh Shiesty",
-      "plays": 11,
-      "last_week_plays": 14,
-      "change": "-1"
+      "name": "The Alchemist",
+      "plays": 12,
+      "last_week_plays": 9,
+      "change": "+8"
     },
     {
       "rank": 9,
-      "name": "The Alchemist",
+      "name": "Veeze",
       "plays": 11,
-      "last_week_plays": 9,
-      "change": "+10"
+      "last_week_plays": 15,
+      "change": "-3"
     },
     {
       "rank": 10,
-      "name": "Benny The Butcher",
-      "plays": 9,
-      "last_week_plays": 11,
-      "change": "+5"
+      "name": "Metro Boomin",
+      "plays": 10,
+      "last_week_plays": 15,
+      "change": "-5"
     }
   ],
   "top_tracks": [
@@ -123,42 +123,42 @@
     },
     {
       "rank": 2,
-      "name": "1hunnit - A Boogie Wit da Hoodie",
+      "name": "Having Our Way (feat. Drake) - Migos",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 3,
-      "name": "Won't Be Late (feat. Drake) - Swae Lee",
+      "name": "1hunnit - A Boogie Wit da Hoodie",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+257"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 4,
-      "name": "7am On Bridle Path - Drake",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "name": "Won't Be Late (feat. Drake) - Swae Lee",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+234"
     },
     {
       "rank": 5,
-      "name": "Tiramisu - Don Toliver",
-      "plays": 2,
-      "last_week_plays": 6,
-      "change": "-4"
+      "name": "Race My Mind - Drake",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+103"
     },
     {
       "rank": 6,
-      "name": "let that sink in - Gunna",
+      "name": "Tiramisu - Don Toliver",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 6,
+      "change": "-5"
     },
     {
       "rank": 7,
-      "name": "Having Our Way (feat. Drake) - Migos",
+      "name": "let that sink in - Gunna",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -167,22 +167,22 @@
       "rank": 8,
       "name": "Heart Insurance - Veeze",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+35"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "Wine & Dine - YoungBoy Never Broke Again",
+      "name": "Big AL (feat. Rome Streetz) - Westside Gunn",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Shit Popperz - ShotOff",
+      "name": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 2,
-      "last_week_plays": 3,
-      "change": "-2"
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
@@ -219,6 +219,14 @@
       {
         "name": "Jamilah Barry",
         "plays": 1
+      },
+      {
+        "name": "RISSA",
+        "plays": 1
+      },
+      {
+        "name": "Really Doe",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 28,
@@ -230,31 +238,39 @@
       "plays": 3
     },
     {
+      "track": "Having Our Way (feat. Drake) - Migos",
+      "plays": 3
+    },
+    {
       "track": "1hunnit - A Boogie Wit da Hoodie",
       "plays": 3
     },
     {
       "track": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 3
+    },
+    {
+      "track": "Race My Mind - Drake",
+      "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 20,
+    "Late night (12am-5am)": 28,
     "Morning (5am-12pm)": 34,
     "Afternoon (12pm-5pm)": 81,
-    "Evening (5pm-9pm)": 76,
-    "Night (9pm-12am)": 32
+    "Evening (5pm-9pm)": 86,
+    "Night (9pm-12am)": 39
   },
   "day_of_week": {
     "Mon": 50,
     "Tue": 50,
-    "Wed": 42,
-    "Thu": 22,
+    "Wed": 59,
+    "Thu": 30,
     "Fri": 31,
     "Sat": 28,
     "Sun": 20
   },
-  "busiest_day": "Mon",
+  "busiest_day": "Wed",
   "streaks": [
     {
       "artist": "Veeze",
@@ -278,14 +294,14 @@
     }
   ],
   "release_eras": {
-    "1990s": 3,
-    "2000s": 9,
-    "2010s": 65,
-    "2020s": 166
+    "1990s": 4,
+    "2000s": 10,
+    "2010s": 70,
+    "2020s": 184
   },
   "listening_style": {
     "played_from": {
-      "other": 201,
+      "other": 226,
       "playlist": 41,
       "album": 1
     },
