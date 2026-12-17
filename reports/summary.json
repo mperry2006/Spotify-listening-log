@@ -1,179 +1,193 @@
 {
-  "generated_at": "2026-12-16T13:00-05:00",
+  "generated_at": "2026-12-16T19:13-05:00",
   "window": {
     "start": "2026-12-09",
     "end": "2026-12-16"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3258,
+  "total_plays_logged": 3284,
   "this_week": {
-    "plays": 257,
-    "minutes": 803,
-    "unique_tracks": 237,
-    "unique_artists": 146
+    "plays": 243,
+    "minutes": 760,
+    "unique_tracks": 222,
+    "unique_artists": 134
   },
   "last_week": {
-    "plays": 344,
-    "minutes": 1073
+    "plays": 368,
+    "minutes": 1147
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 0,
-    "skipped_plays": 0,
-    "most_skipped_tracks": [],
-    "most_skipped_artists": []
+    "skip_rate_pct": 1,
+    "skipped_plays": 2,
+    "most_skipped_tracks": [
+      {
+        "track": "Party And Bullshit - The Notorious B.I.G.",
+        "skips": 1
+      },
+      {
+        "track": "The Recipe - Bonus Track - Kendrick Lamar",
+        "skips": 1
+      }
+    ],
+    "most_skipped_artists": [
+      {
+        "artist": "The Notorious B.I.G.",
+        "skips": 1
+      },
+      {
+        "artist": "Kendrick Lamar",
+        "skips": 1
+      }
+    ]
   },
   "top_artists": [
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 20,
+      "plays": 19,
       "last_week_plays": 16,
       "change": "+3"
     },
     {
       "rank": 2,
-      "name": "Future",
-      "plays": 17,
+      "name": "Drake",
+      "plays": 19,
       "last_week_plays": 18,
-      "change": "-1"
+      "change": "+1"
     },
     {
       "rank": 3,
       "name": "Young Thug",
-      "plays": 17,
-      "last_week_plays": 10,
-      "change": "+8"
+      "plays": 16,
+      "last_week_plays": 12,
+      "change": "+7"
     },
     {
       "rank": 4,
-      "name": "Drake",
-      "plays": 15,
+      "name": "Future",
+      "plays": 16,
       "last_week_plays": 18,
-      "change": "-1"
+      "change": "-2"
     },
     {
       "rank": 5,
-      "name": "Westside Gunn",
+      "name": "Freddie Gibbs",
       "plays": 13,
-      "last_week_plays": 5,
-      "change": "+28"
+      "last_week_plays": 6,
+      "change": "+21"
     },
     {
       "rank": 6,
-      "name": "Freddie Gibbs",
+      "name": "Westside Gunn",
       "plays": 12,
-      "last_week_plays": 7,
-      "change": "+18"
+      "last_week_plays": 6,
+      "change": "+25"
     },
     {
       "rank": 7,
+      "name": "Veeze",
+      "plays": 11,
+      "last_week_plays": 19,
+      "change": "-6"
+    },
+    {
+      "rank": 8,
+      "name": "Pooh Shiesty",
+      "plays": 11,
+      "last_week_plays": 14,
+      "change": "-1"
+    },
+    {
+      "rank": 9,
       "name": "The Alchemist",
       "plays": 11,
       "last_week_plays": 9,
       "change": "+10"
     },
     {
-      "rank": 8,
-      "name": "Pooh Shiesty",
-      "plays": 11,
-      "last_week_plays": 12,
-      "change": "+1"
-    },
-    {
-      "rank": 9,
-      "name": "Benny The Butcher",
-      "plays": 10,
-      "last_week_plays": 9,
-      "change": "+12"
-    },
-    {
       "rank": 10,
-      "name": "Metro Boomin",
-      "plays": 10,
-      "last_week_plays": 15,
-      "change": "-5"
+      "name": "Benny The Butcher",
+      "plays": 9,
+      "last_week_plays": 11,
+      "change": "+5"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Bet I Whip It - YTB Fatt",
-      "plays": 2,
-      "last_week_plays": 3,
-      "change": "+11"
+      "name": "Get Lucki - Veeze",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 2,
-      "name": "No Clues (feat. Big Scarr) - Pooh Shiesty",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+61"
+      "name": "1hunnit - A Boogie Wit da Hoodie",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 3,
-      "name": "Rush - Odeal",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "name": "Won't Be Late (feat. Drake) - Swae Lee",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+257"
     },
     {
       "rank": 4,
-      "name": "Get Down - Odeal",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 5,
-      "name": "Get Ugly - Lil Baby",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 6,
       "name": "7am On Bridle Path - Drake",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "name": "Tiramisu - Don Toliver",
       "plays": 2,
       "last_week_plays": 6,
-      "change": "-6"
+      "change": "-4"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "name": "let that sink in - Gunna",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+35"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "Having Our Way (feat. Drake) - Migos",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "name": "Heart Insurance - Veeze",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+42"
+      "change": "+35"
+    },
+    {
+      "rank": 9,
+      "name": "Wine & Dine - YoungBoy Never Broke Again",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Shit Popperz - ShotOff",
+      "plays": 2,
+      "last_week_plays": 3,
+      "change": "-2"
     }
   ],
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "Blu June",
-        "plays": 1
-      },
       {
         "name": "Yung Bleu",
         "plays": 1
@@ -201,64 +215,81 @@
       {
         "name": "Zona Man",
         "plays": 1
+      },
+      {
+        "name": "Jamilah Barry",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 32,
+    "plays_of_new_tracks_pct": 28,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
-  "on_repeat": [],
+  "on_repeat": [
+    {
+      "track": "Get Lucki - Veeze",
+      "plays": 3
+    },
+    {
+      "track": "1hunnit - A Boogie Wit da Hoodie",
+      "plays": 3
+    },
+    {
+      "track": "Won't Be Late (feat. Drake) - Swae Lee",
+      "plays": 3
+    }
+  ],
   "time_of_day": {
     "Late night (12am-5am)": 20,
     "Morning (5am-12pm)": 34,
-    "Afternoon (12pm-5pm)": 108,
-    "Evening (5pm-9pm)": 63,
+    "Afternoon (12pm-5pm)": 81,
+    "Evening (5pm-9pm)": 76,
     "Night (9pm-12am)": 32
   },
   "day_of_week": {
     "Mon": 50,
     "Tue": 50,
-    "Wed": 56,
+    "Wed": 42,
     "Thu": 22,
     "Fri": 31,
     "Sat": 28,
     "Sun": 20
   },
-  "busiest_day": "Wed",
+  "busiest_day": "Mon",
   "streaks": [
     {
       "artist": "Veeze",
       "days": 12
     },
     {
+      "artist": "Lil Durk",
+      "days": 6
+    },
+    {
       "artist": "Gunna",
+      "days": 5
+    },
+    {
+      "artist": "Young Thug",
       "days": 5
     },
     {
       "artist": "Future",
       "days": 5
-    },
-    {
-      "artist": "Lil Durk",
-      "days": 5
-    },
-    {
-      "artist": "Young Thug",
-      "days": 4
     }
   ],
   "release_eras": {
-    "1990s": 4,
-    "2000s": 8,
+    "1990s": 3,
+    "2000s": 9,
     "2010s": 65,
-    "2020s": 180
+    "2020s": 166
   },
   "listening_style": {
     "played_from": {
-      "other": 203,
+      "other": 201,
       "playlist": 41,
-      "album": 13
+      "album": 1
     },
-    "full_album_sessions": 1
+    "full_album_sessions": 0
   },
   "spotify_top_snapshot": {
     "short_term": {
@@ -266,13 +297,13 @@
         "Drake",
         "J. Cole",
         "Future",
-        "Big Scarr",
         "Gunna",
+        "Big Scarr",
         "Westside Gunn",
-        "Freddie Gibbs",
         "Lil Baby",
-        "Pooh Shiesty",
-        "LUCKI"
+        "Freddie Gibbs",
+        "LUCKI",
+        "Pooh Shiesty"
       ]
     },
     "medium_term": {
@@ -286,7 +317,7 @@
         "LUCKI",
         "Gunna",
         "Benny The Butcher",
-        "Freddie Gibbs"
+        "Young Thug"
       ]
     },
     "long_term": {
