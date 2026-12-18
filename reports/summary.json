@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T04:43-05:00",
+  "generated_at": "2026-12-18T11:18-05:00",
   "window": {
     "start": "2026-12-11",
     "end": "2026-12-18"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3417,
+  "total_plays_logged": 3443,
   "this_week": {
-    "plays": 348,
-    "minutes": 1104,
-    "unique_tracks": 307,
-    "unique_artists": 164
+    "plays": 372,
+    "minutes": 1187,
+    "unique_tracks": 324,
+    "unique_artists": 173
   },
   "last_week": {
-    "plays": 309,
-    "minutes": 988
+    "plays": 310,
+    "minutes": 989
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -53,28 +53,28 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 30,
+      "plays": 32,
       "last_week_plays": 16,
       "change": "+1"
     },
     {
       "rank": 2,
-      "name": "Lil Double 0",
+      "name": "Future",
       "plays": 21,
-      "last_week_plays": 2,
-      "change": "+50"
+      "last_week_plays": 13,
+      "change": "+3"
     },
     {
       "rank": 3,
-      "name": "Future",
-      "plays": 20,
-      "last_week_plays": 13,
-      "change": "+2"
+      "name": "Lil Double 0",
+      "plays": 21,
+      "last_week_plays": 2,
+      "change": "+49"
     },
     {
       "rank": 4,
       "name": "Gunna",
-      "plays": 19,
+      "plays": 20,
       "last_week_plays": 18,
       "change": "-3"
     },
@@ -87,38 +87,38 @@
     },
     {
       "rank": 6,
-      "name": "Lil Durk",
+      "name": "Westside Gunn",
       "plays": 15,
-      "last_week_plays": 3,
-      "change": "+33"
+      "last_week_plays": 6,
+      "change": "+18"
     },
     {
       "rank": 7,
-      "name": "Westside Gunn",
+      "name": "Lil Durk",
       "plays": 14,
-      "last_week_plays": 6,
-      "change": "+17"
+      "last_week_plays": 4,
+      "change": "+26"
     },
     {
       "rank": 8,
-      "name": "Freddie Gibbs",
+      "name": "Metro Boomin",
       "plays": 13,
-      "last_week_plays": 5,
-      "change": "+21"
+      "last_week_plays": 14,
+      "change": "-4"
     },
     {
       "rank": 9,
-      "name": "The Alchemist",
-      "plays": 12,
-      "last_week_plays": 7,
-      "change": "+8"
+      "name": "Freddie Gibbs",
+      "plays": 13,
+      "last_week_plays": 5,
+      "change": "+20"
     },
     {
       "rank": 10,
-      "name": "Pooh Shiesty",
-      "plays": 12,
-      "last_week_plays": 9,
-      "change": "+4"
+      "name": "J. Cole",
+      "plays": 13,
+      "last_week_plays": 15,
+      "change": "-7"
     }
   ],
   "top_tracks": [
@@ -197,6 +197,10 @@
   "discovery": {
     "new_artists": [
       {
+        "name": "Shots Almigh",
+        "plays": 2
+      },
+      {
         "name": "Jamilah Barry",
         "plays": 2
       },
@@ -217,10 +221,6 @@
         "plays": 1
       },
       {
-        "name": "Shots Almigh",
-        "plays": 1
-      },
-      {
         "name": "Zona Man",
         "plays": 1
       },
@@ -237,7 +237,7 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 35,
+    "plays_of_new_tracks_pct": 34,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -267,8 +267,8 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 41,
-    "Morning (5am-12pm)": 33,
+    "Late night (12am-5am)": 42,
+    "Morning (5am-12pm)": 56,
     "Afternoon (12pm-5pm)": 109,
     "Evening (5pm-9pm)": 104,
     "Night (9pm-12am)": 61
@@ -278,7 +278,7 @@
     "Tue": 50,
     "Wed": 59,
     "Thu": 97,
-    "Fri": 44,
+    "Fri": 68,
     "Sat": 28,
     "Sun": 20
   },
@@ -293,12 +293,12 @@
       "days": 8
     },
     {
-      "artist": "Future",
+      "artist": "Gunna",
       "days": 7
     },
     {
-      "artist": "Gunna",
-      "days": 6
+      "artist": "Future",
+      "days": 7
     },
     {
       "artist": "Young Thug",
@@ -307,13 +307,13 @@
   ],
   "release_eras": {
     "1990s": 8,
-    "2000s": 17,
-    "2010s": 88,
-    "2020s": 235
+    "2000s": 18,
+    "2010s": 95,
+    "2020s": 251
   },
   "listening_style": {
     "played_from": {
-      "other": 299,
+      "other": 323,
       "playlist": 36,
       "album": 13
     },
