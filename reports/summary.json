@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T11:18-05:00",
+  "generated_at": "2026-12-18T16:10-05:00",
   "window": {
     "start": "2026-12-11",
     "end": "2026-12-18"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3443,
+  "total_plays_logged": 3468,
   "this_week": {
-    "plays": 372,
-    "minutes": 1187,
-    "unique_tracks": 324,
-    "unique_artists": 173
+    "plays": 377,
+    "minutes": 1195,
+    "unique_tracks": 329,
+    "unique_artists": 177
   },
   "last_week": {
-    "plays": 310,
-    "minutes": 989
+    "plays": 328,
+    "minutes": 1050
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 1,
-    "skipped_plays": 3,
+    "skipped_plays": 4,
     "most_skipped_tracks": [
       {
         "track": "Party And Bullshit - The Notorious B.I.G.",
@@ -31,6 +31,10 @@
       },
       {
         "track": "FUNCTION - BIG30",
+        "skips": 1
+      },
+      {
+        "track": "Went Silly - King Von",
         "skips": 1
       }
     ],
@@ -46,6 +50,10 @@
       {
         "artist": "BIG30",
         "skips": 1
+      },
+      {
+        "artist": "King Von",
+        "skips": 1
       }
     ]
   },
@@ -53,7 +61,7 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 32,
+      "plays": 33,
       "last_week_plays": 16,
       "change": "+1"
     },
@@ -68,8 +76,8 @@
       "rank": 3,
       "name": "Lil Double 0",
       "plays": 21,
-      "last_week_plays": 2,
-      "change": "+49"
+      "last_week_plays": 1,
+      "change": "+123"
     },
     {
       "rank": 4,
@@ -81,44 +89,44 @@
     {
       "rank": 5,
       "name": "Young Thug",
-      "plays": 17,
+      "plays": 19,
       "last_week_plays": 10,
-      "change": "+7"
+      "change": "+8"
     },
     {
       "rank": 6,
-      "name": "Westside Gunn",
-      "plays": 15,
-      "last_week_plays": 6,
-      "change": "+18"
+      "name": "J. Cole",
+      "plays": 16,
+      "last_week_plays": 15,
+      "change": "-3"
     },
     {
       "rank": 7,
       "name": "Lil Durk",
-      "plays": 14,
+      "plays": 15,
       "last_week_plays": 4,
-      "change": "+26"
+      "change": "+28"
     },
     {
       "rank": 8,
-      "name": "Metro Boomin",
+      "name": "Pooh Shiesty",
       "plays": 13,
-      "last_week_plays": 14,
-      "change": "-4"
+      "last_week_plays": 9,
+      "change": "+8"
     },
     {
       "rank": 9,
-      "name": "Freddie Gibbs",
-      "plays": 13,
-      "last_week_plays": 5,
-      "change": "+20"
+      "name": "Metro Boomin",
+      "plays": 12,
+      "last_week_plays": 15,
+      "change": "-5"
     },
     {
       "rank": 10,
-      "name": "J. Cole",
-      "plays": 13,
-      "last_week_plays": 15,
-      "change": "-7"
+      "name": "Freddie Gibbs",
+      "plays": 11,
+      "last_week_plays": 8,
+      "change": "+8"
     }
   ],
   "top_tracks": [
@@ -134,7 +142,7 @@
       "name": "Shit Popperz - ShotOff",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+28"
+      "change": "+29"
     },
     {
       "rank": 3,
@@ -161,36 +169,36 @@
       "rank": 6,
       "name": "Livin' - Lil Double 0",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+4"
+      "last_week_plays": 1,
+      "change": "+126"
     },
     {
       "rank": 7,
-      "name": "Heart Insurance - Veeze",
-      "plays": 2,
+      "name": "G.I.H.F. - Rylo Rodriguez",
+      "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Big AL (feat. Rome Streetz) - Westside Gunn",
+      "name": "The Blow - Curren$y",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "Wine & Dine - YoungBoy Never Broke Again",
+      "name": "Hit Stick - Kodak Black",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+142"
     },
     {
       "rank": 10,
-      "name": "Pallbearers - Rylo Rodriguez",
+      "name": "Leave Her - LUCKI",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+45"
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
@@ -203,10 +211,6 @@
       {
         "name": "Jamilah Barry",
         "plays": 2
-      },
-      {
-        "name": "Swizz Beatz",
-        "plays": 1
       },
       {
         "name": "JaVonté",
@@ -235,9 +239,13 @@
       {
         "name": "Rayven Tyler",
         "plays": 1
+      },
+      {
+        "name": "Mina Wavii",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 34,
+    "plays_of_new_tracks_pct": 36,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -264,12 +272,16 @@
     {
       "track": "Livin' - Lil Double 0",
       "plays": 3
+    },
+    {
+      "track": "G.I.H.F. - Rylo Rodriguez",
+      "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 42,
-    "Morning (5am-12pm)": 56,
-    "Afternoon (12pm-5pm)": 109,
+    "Morning (5am-12pm)": 63,
+    "Afternoon (12pm-5pm)": 107,
     "Evening (5pm-9pm)": 104,
     "Night (9pm-12am)": 61
   },
@@ -278,7 +290,7 @@
     "Tue": 50,
     "Wed": 59,
     "Thu": 97,
-    "Fri": 68,
+    "Fri": 73,
     "Sat": 28,
     "Sun": 20
   },
@@ -297,25 +309,25 @@
       "days": 7
     },
     {
-      "artist": "Future",
+      "artist": "Young Thug",
       "days": 7
     },
     {
-      "artist": "Young Thug",
-      "days": 6
+      "artist": "Future",
+      "days": 7
     }
   ],
   "release_eras": {
-    "1990s": 8,
-    "2000s": 18,
-    "2010s": 95,
-    "2020s": 251
+    "1990s": 9,
+    "2000s": 19,
+    "2010s": 100,
+    "2020s": 249
   },
   "listening_style": {
     "played_from": {
-      "other": 323,
-      "playlist": 36,
-      "album": 13
+      "other": 340,
+      "playlist": 25,
+      "album": 12
     },
     "full_album_sessions": 1
   },
