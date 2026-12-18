@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-17T17:50-05:00",
+  "generated_at": "2026-12-17T21:25-05:00",
   "window": {
     "start": "2026-12-10",
     "end": "2026-12-17"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3377,
+  "total_plays_logged": 3382,
   "this_week": {
-    "plays": 308,
-    "minutes": 969,
-    "unique_tracks": 275,
-    "unique_artists": 153
+    "plays": 313,
+    "minutes": 987,
+    "unique_tracks": 279,
+    "unique_artists": 155
   },
   "last_week": {
-    "plays": 344,
-    "minutes": 1089
+    "plays": 324,
+    "minutes": 1031
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -54,35 +54,35 @@
       "rank": 1,
       "name": "Drake",
       "plays": 26,
-      "last_week_plays": 17,
+      "last_week_plays": 16,
       "change": "+1"
     },
     {
       "rank": 2,
       "name": "Lil Double 0",
       "plays": 19,
-      "last_week_plays": 4,
-      "change": "+37"
+      "last_week_plays": 3,
+      "change": "+41"
     },
     {
       "rank": 3,
       "name": "Future",
       "plays": 18,
-      "last_week_plays": 16,
-      "change": "="
+      "last_week_plays": 14,
+      "change": "+1"
     },
     {
       "rank": 4,
       "name": "Gunna",
       "plays": 17,
-      "last_week_plays": 19,
+      "last_week_plays": 18,
       "change": "-3"
     },
     {
       "rank": 5,
       "name": "Young Thug",
       "plays": 16,
-      "last_week_plays": 11,
+      "last_week_plays": 10,
       "change": "+7"
     },
     {
@@ -90,35 +90,35 @@
       "name": "Westside Gunn",
       "plays": 14,
       "last_week_plays": 6,
-      "change": "+22"
+      "change": "+21"
     },
     {
       "rank": 7,
       "name": "Freddie Gibbs",
       "plays": 12,
       "last_week_plays": 6,
-      "change": "+16"
+      "change": "+14"
     },
     {
       "rank": 8,
       "name": "Lil Durk",
       "plays": 11,
       "last_week_plays": 3,
-      "change": "+45"
+      "change": "+36"
     },
     {
       "rank": 9,
-      "name": "Veeze",
+      "name": "Metro Boomin",
       "plays": 11,
-      "last_week_plays": 15,
-      "change": "-5"
+      "last_week_plays": 14,
+      "change": "-4"
     },
     {
       "rank": 10,
-      "name": "The Alchemist",
+      "name": "Veeze",
       "plays": 11,
-      "last_week_plays": 8,
-      "change": "+9"
+      "last_week_plays": 12,
+      "change": "="
     }
   ],
   "top_tracks": [
@@ -127,14 +127,14 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+213"
+      "change": "+199"
     },
     {
       "rank": 2,
       "name": "Shit Popperz - ShotOff",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+14"
+      "last_week_plays": 1,
+      "change": "+39"
     },
     {
       "rank": 3,
@@ -148,14 +148,14 @@
       "name": "Race My Mind - Drake",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+81"
+      "change": "+64"
     },
     {
       "rank": 5,
       "name": "Livin' - Lil Double 0",
       "plays": 3,
-      "last_week_plays": 3,
-      "change": "+3"
+      "last_week_plays": 2,
+      "change": "+8"
     },
     {
       "rank": 6,
@@ -183,7 +183,7 @@
       "name": "Pallbearers - Rylo Rodriguez",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+74"
+      "change": "+57"
     },
     {
       "rank": 10,
@@ -266,14 +266,14 @@
     "Late night (12am-5am)": 28,
     "Morning (5am-12pm)": 33,
     "Afternoon (12pm-5pm)": 109,
-    "Evening (5pm-9pm)": 99,
+    "Evening (5pm-9pm)": 104,
     "Night (9pm-12am)": 39
   },
   "day_of_week": {
     "Mon": 50,
     "Tue": 50,
     "Wed": 59,
-    "Thu": 70,
+    "Thu": 75,
     "Fri": 31,
     "Sat": 28,
     "Sun": 20
@@ -302,14 +302,14 @@
     }
   ],
   "release_eras": {
-    "1990s": 6,
+    "1990s": 7,
     "2000s": 14,
-    "2010s": 80,
-    "2020s": 208
+    "2010s": 81,
+    "2020s": 211
   },
   "listening_style": {
     "played_from": {
-      "other": 259,
+      "other": 264,
       "playlist": 36,
       "album": 13
     },
@@ -322,18 +322,18 @@
         "J. Cole",
         "Future",
         "Gunna",
-        "Big Scarr",
         "Westside Gunn",
-        "Lil Baby",
         "Freddie Gibbs",
+        "Curren$y",
+        "Lil Baby",
         "LUCKI",
         "Pooh Shiesty"
       ]
     },
     "medium_term": {
       "artists": [
-        "Future",
         "J. Cole",
+        "Future",
         "Drake",
         "Westside Gunn",
         "Lil Baby",
