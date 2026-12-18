@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-17T21:25-05:00",
+  "generated_at": "2026-12-18T04:43-05:00",
   "window": {
-    "start": "2026-12-10",
-    "end": "2026-12-17"
+    "start": "2026-12-11",
+    "end": "2026-12-18"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3382,
+  "total_plays_logged": 3417,
   "this_week": {
-    "plays": 313,
-    "minutes": 987,
-    "unique_tracks": 279,
-    "unique_artists": 155
+    "plays": 348,
+    "minutes": 1104,
+    "unique_tracks": 307,
+    "unique_artists": 164
   },
   "last_week": {
-    "plays": 324,
-    "minutes": 1031
+    "plays": 309,
+    "minutes": 988
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -53,72 +53,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 26,
+      "plays": 30,
       "last_week_plays": 16,
       "change": "+1"
     },
     {
       "rank": 2,
       "name": "Lil Double 0",
-      "plays": 19,
-      "last_week_plays": 3,
-      "change": "+41"
+      "plays": 21,
+      "last_week_plays": 2,
+      "change": "+50"
     },
     {
       "rank": 3,
       "name": "Future",
-      "plays": 18,
-      "last_week_plays": 14,
-      "change": "+1"
+      "plays": 20,
+      "last_week_plays": 13,
+      "change": "+2"
     },
     {
       "rank": 4,
       "name": "Gunna",
-      "plays": 17,
+      "plays": 19,
       "last_week_plays": 18,
       "change": "-3"
     },
     {
       "rank": 5,
       "name": "Young Thug",
-      "plays": 16,
+      "plays": 17,
       "last_week_plays": 10,
       "change": "+7"
     },
     {
       "rank": 6,
-      "name": "Westside Gunn",
-      "plays": 14,
-      "last_week_plays": 6,
-      "change": "+21"
+      "name": "Lil Durk",
+      "plays": 15,
+      "last_week_plays": 3,
+      "change": "+33"
     },
     {
       "rank": 7,
-      "name": "Freddie Gibbs",
-      "plays": 12,
+      "name": "Westside Gunn",
+      "plays": 14,
       "last_week_plays": 6,
-      "change": "+14"
+      "change": "+17"
     },
     {
       "rank": 8,
-      "name": "Lil Durk",
-      "plays": 11,
-      "last_week_plays": 3,
-      "change": "+36"
+      "name": "Freddie Gibbs",
+      "plays": 13,
+      "last_week_plays": 5,
+      "change": "+21"
     },
     {
       "rank": 9,
-      "name": "Metro Boomin",
-      "plays": 11,
-      "last_week_plays": 14,
-      "change": "-4"
+      "name": "The Alchemist",
+      "plays": 12,
+      "last_week_plays": 7,
+      "change": "+8"
     },
     {
       "rank": 10,
-      "name": "Veeze",
-      "plays": 11,
-      "last_week_plays": 12,
-      "change": "="
+      "name": "Pooh Shiesty",
+      "plays": 12,
+      "last_week_plays": 9,
+      "change": "+4"
     }
   ],
   "top_tracks": [
@@ -127,14 +127,14 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+199"
+      "change": "+189"
     },
     {
       "rank": 2,
       "name": "Shit Popperz - ShotOff",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+39"
+      "change": "+28"
     },
     {
       "rank": 3,
@@ -145,57 +145,61 @@
     },
     {
       "rank": 4,
-      "name": "Race My Mind - Drake",
+      "name": "Fountains (with Tems) - Drake",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+64"
+      "last_week_plays": 4,
+      "change": "+1"
     },
     {
       "rank": 5,
-      "name": "Livin' - Lil Double 0",
+      "name": "Race My Mind - Drake",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+8"
+      "last_week_plays": 1,
+      "change": "+52"
     },
     {
       "rank": 6,
+      "name": "Livin' - Lil Double 0",
+      "plays": 3,
+      "last_week_plays": 2,
+      "change": "+4"
+    },
+    {
+      "rank": 7,
       "name": "Heart Insurance - Veeze",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Big AL (feat. Rome Streetz) - Westside Gunn",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Wine & Dine - YoungBoy Never Broke Again",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Pallbearers - Rylo Rodriguez",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+57"
-    },
-    {
-      "rank": 10,
-      "name": "The Blow - Curren$y",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "change": "+45"
     }
   ],
   "dropped_off": [],
   "discovery": {
     "new_artists": [
+      {
+        "name": "Jamilah Barry",
+        "plays": 2
+      },
       {
         "name": "Swizz Beatz",
         "plays": 1
@@ -221,10 +225,6 @@
         "plays": 1
       },
       {
-        "name": "Jamilah Barry",
-        "plays": 1
-      },
-      {
         "name": "RISSA",
         "plays": 1
       },
@@ -237,7 +237,7 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 32,
+    "plays_of_new_tracks_pct": 35,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -254,6 +254,10 @@
       "plays": 3
     },
     {
+      "track": "Fountains (with Tems) - Drake",
+      "plays": 3
+    },
+    {
       "track": "Race My Mind - Drake",
       "plays": 3
     },
@@ -263,18 +267,18 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 28,
+    "Late night (12am-5am)": 41,
     "Morning (5am-12pm)": 33,
     "Afternoon (12pm-5pm)": 109,
     "Evening (5pm-9pm)": 104,
-    "Night (9pm-12am)": 39
+    "Night (9pm-12am)": 61
   },
   "day_of_week": {
     "Mon": 50,
     "Tue": 50,
     "Wed": 59,
-    "Thu": 75,
-    "Fri": 31,
+    "Thu": 97,
+    "Fri": 44,
     "Sat": 28,
     "Sun": 20
   },
@@ -286,30 +290,30 @@
     },
     {
       "artist": "Lil Durk",
+      "days": 8
+    },
+    {
+      "artist": "Future",
       "days": 7
+    },
+    {
+      "artist": "Gunna",
+      "days": 6
     },
     {
       "artist": "Young Thug",
       "days": 6
-    },
-    {
-      "artist": "Future",
-      "days": 6
-    },
-    {
-      "artist": "Gunna",
-      "days": 5
     }
   ],
   "release_eras": {
-    "1990s": 7,
-    "2000s": 14,
-    "2010s": 81,
-    "2020s": 211
+    "1990s": 8,
+    "2000s": 17,
+    "2010s": 88,
+    "2020s": 235
   },
   "listening_style": {
     "played_from": {
-      "other": 264,
+      "other": 299,
       "playlist": 36,
       "album": 13
     },
