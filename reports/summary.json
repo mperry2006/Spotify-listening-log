@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T13:29-05:00",
+  "generated_at": "2026-12-19T17:14-05:00",
   "window": {
     "start": "2026-12-12",
     "end": "2026-12-19"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3547,
+  "total_plays_logged": 3553,
   "this_week": {
-    "plays": 434,
-    "minutes": 1402,
-    "unique_tracks": 375,
-    "unique_artists": 190
+    "plays": 428,
+    "minutes": 1378,
+    "unique_tracks": 371,
+    "unique_artists": 182
   },
   "last_week": {
-    "plays": 308,
-    "minutes": 971
+    "plays": 304,
+    "minutes": 966
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -63,70 +63,70 @@
       "name": "Drake",
       "plays": 37,
       "last_week_plays": 12,
-      "change": "+8"
+      "change": "+5"
     },
     {
       "rank": 2,
-      "name": "Gunna",
-      "plays": 26,
-      "last_week_plays": 15,
-      "change": "-1"
+      "name": "Future",
+      "plays": 25,
+      "last_week_plays": 11,
+      "change": "+7"
     },
     {
       "rank": 3,
-      "name": "Future",
-      "plays": 24,
-      "last_week_plays": 12,
-      "change": "+3"
+      "name": "Gunna",
+      "plays": 25,
+      "last_week_plays": 16,
+      "change": "-2"
     },
     {
       "rank": 4,
       "name": "Lil Double 0",
-      "plays": 22,
+      "plays": 23,
       "last_week_plays": 1,
-      "change": "+107"
+      "change": "+103"
     },
     {
       "rank": 5,
       "name": "Young Thug",
-      "plays": 19,
-      "last_week_plays": 9,
-      "change": "+11"
+      "plays": 18,
+      "last_week_plays": 10,
+      "change": "+8"
     },
     {
       "rank": 6,
       "name": "J. Cole",
-      "plays": 19,
-      "last_week_plays": 12,
-      "change": "+1"
+      "plays": 18,
+      "last_week_plays": 13,
+      "change": "-2"
     },
     {
       "rank": 7,
       "name": "Kanye West",
       "plays": 16,
       "last_week_plays": 11,
-      "change": "+3"
+      "change": "+1"
     },
     {
       "rank": 8,
-      "name": "Freddie Gibbs",
+      "name": "Lil Durk",
       "plays": 15,
-      "last_week_plays": 7,
-      "change": "+15"
+      "last_week_plays": 4,
+      "change": "+25"
     },
     {
       "rank": 9,
-      "name": "Travis Scott",
+      "name": "Metro Boomin",
       "plays": 15,
-      "last_week_plays": 10,
-      "change": "+3"
+      "last_week_plays": 14,
+      "change": "-7"
     },
     {
       "rank": 10,
-      "name": "The Alchemist",
-      "plays": 14,
-      "last_week_plays": 9,
-      "change": "+5"
+      "name": "Travis Scott",
+      "plays": 15,
+      "last_week_plays": 10,
+      "change": "+2"
     }
   ],
   "top_tracks": [
@@ -135,56 +135,56 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+159"
+      "change": "+148"
     },
     {
       "rank": 2,
-      "name": "1hunnit - A Boogie Wit da Hoodie",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 3,
       "name": "Fountains (with Tems) - Drake",
       "plays": 3,
       "last_week_plays": 3,
       "change": "+1"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Race My Mind - Drake",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+12"
+      "change": "+6"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "All Falls Down - Kanye West",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "scapegoats - Baby Keem",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+97"
+      "change": "+86"
+    },
+    {
+      "rank": 8,
+      "name": "007 - Lil Double 0",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 9,
@@ -195,7 +195,7 @@
     },
     {
       "rank": 10,
-      "name": "Catching Feelings - Babyfxce E",
+      "name": "WORST - Gallery Provence",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -215,10 +215,6 @@
       {
         "name": "Faith Evans",
         "plays": 2
-      },
-      {
-        "name": "BJ The Chicago Kid",
-        "plays": 1
       },
       {
         "name": "Juice WRLD",
@@ -243,6 +239,10 @@
       {
         "name": "Mina Wavii",
         "plays": 1
+      },
+      {
+        "name": "Smokey Robinson",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 33,
@@ -252,10 +252,6 @@
     {
       "track": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4
-    },
-    {
-      "track": "1hunnit - A Boogie Wit da Hoodie",
-      "plays": 3
     },
     {
       "track": "Fountains (with Tems) - Drake",
@@ -282,6 +278,10 @@
       "plays": 3
     },
     {
+      "track": "007 - Lil Double 0",
+      "plays": 3
+    },
+    {
       "track": "G.I.H.F. - Rylo Rodriguez",
       "plays": 3
     }
@@ -289,7 +289,7 @@
   "time_of_day": {
     "Late night (12am-5am)": 34,
     "Morning (5am-12pm)": 63,
-    "Afternoon (12pm-5pm)": 118,
+    "Afternoon (12pm-5pm)": 112,
     "Evening (5pm-9pm)": 133,
     "Night (9pm-12am)": 86
   },
@@ -299,7 +299,7 @@
     "Wed": 59,
     "Thu": 97,
     "Fri": 129,
-    "Sat": 29,
+    "Sat": 23,
     "Sun": 20
   },
   "busiest_day": "Fri",
@@ -307,6 +307,10 @@
     {
       "artist": "Veeze",
       "days": 15
+    },
+    {
+      "artist": "Lil Durk",
+      "days": 9
     },
     {
       "artist": "Gunna",
@@ -317,23 +321,19 @@
       "days": 8
     },
     {
-      "artist": "Lil Durk",
-      "days": 8
-    },
-    {
       "artist": "Young Thug",
       "days": 7
     }
   ],
   "release_eras": {
-    "1990s": 11,
-    "2000s": 26,
-    "2010s": 112,
-    "2020s": 285
+    "1990s": 10,
+    "2000s": 23,
+    "2010s": 109,
+    "2020s": 286
   },
   "listening_style": {
     "played_from": {
-      "other": 404,
+      "other": 398,
       "playlist": 18,
       "album": 12
     },
