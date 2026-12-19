@@ -1,7 +1,7 @@
 # Listening Report
-**2026-12-12 to 2026-12-19** · updated 2026-12-19 01:21 ET
+**2026-12-12 to 2026-12-19** · updated 2026-12-19 08:18 ET
 
-**425 plays** (+113 vs last week) · **1374 minutes** · 187 artists · 369 songs
+**425 plays** (+117 vs last week) · **1374 minutes** · 187 artists · 369 songs
 
 _Counting real listens only. 4 skips left out (1% skip rate)._
 
@@ -15,8 +15,8 @@ _Counting real listens only. 4 skips left out (1% skip rate)._
 | 5 | Young Thug | 19 | +11 |
 | 6 | J. Cole | 19 | +1 |
 | 7 | Kanye West | 16 | +3 |
-| 8 | Lil Durk | 15 | +36 |
-| 9 | Travis Scott | 15 | +4 |
+| 8 | Lil Durk | 15 | +34 |
+| 9 | Travis Scott | 15 | +3 |
 | 10 | Pooh Shiesty | 14 | +7 |
 
 ## Top songs
@@ -24,9 +24,9 @@ _Counting real listens only. 4 skips left out (1% skip rate)._
 |---|---|---|---|
 | 1 | Won't Be Late (feat. Drake) - Swae Lee | 4 | +162 |
 | 2 | 1hunnit - A Boogie Wit da Hoodie | 3 | NEW |
-| 3 | Fountains (with Tems) - Drake | 3 | +1 |
-| 4 | Race My Mind - Drake | 3 | +28 |
-| 5 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 3 | +13 |
+| 3 | Fountains (with Tems) - Drake | 3 | = |
+| 4 | Race My Mind - Drake | 3 | +27 |
+| 5 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 3 | +12 |
 | 6 | All Falls Down - Kanye West | 3 | NEW |
 | 7 | scapegoats - Baby Keem | 3 | NEW |
 | 8 | Livin' - Lil Double 0 | 3 | +99 |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:21-05:00",
+  "generated_at": "2026-12-19T08:18-05:00",
   "window": {
     "start": "2026-12-12",
     "end": "2026-12-19"
@@ -13,8 +13,8 @@
     "unique_artists": 187
   },
   "last_week": {
-    "plays": 312,
-    "minutes": 989
+    "plays": 308,
+    "minutes": 975
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -112,14 +112,14 @@
       "name": "Lil Durk",
       "plays": 15,
       "last_week_plays": 3,
-      "change": "+36"
+      "change": "+34"
     },
     {
       "rank": 9,
       "name": "Travis Scott",
       "plays": 15,
       "last_week_plays": 10,
-      "change": "+4"
+      "change": "+3"
     },
     {
       "rank": 10,
@@ -149,21 +149,21 @@
       "name": "Fountains (with Tems) - Drake",
       "plays": 3,
       "last_week_plays": 4,
-      "change": "+1"
+      "change": "="
     },
     {
       "rank": 4,
       "name": "Race My Mind - Drake",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+28"
+      "change": "+27"
     },
     {
       "rank": 5,
       "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+13"
+      "change": "+12"
     },
     {
       "rank": 6,
