@@ -1,35 +1,35 @@
 # Listening Report
-**2026-12-12 to 2026-12-19** · updated 2026-12-19 08:18 ET
+**2026-12-12 to 2026-12-19** · updated 2026-12-19 13:29 ET
 
-**425 plays** (+117 vs last week) · **1374 minutes** · 187 artists · 369 songs
+**434 plays** (+126 vs last week) · **1402 minutes** · 190 artists · 375 songs
 
 _Counting real listens only. 4 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 37 | +1 |
-| 2 | Gunna | 25 | -1 |
-| 3 | Future | 21 | +3 |
-| 4 | Lil Double 0 | 21 | +108 |
+| 1 | Drake | 37 | +8 |
+| 2 | Gunna | 26 | -1 |
+| 3 | Future | 24 | +3 |
+| 4 | Lil Double 0 | 22 | +107 |
 | 5 | Young Thug | 19 | +11 |
 | 6 | J. Cole | 19 | +1 |
 | 7 | Kanye West | 16 | +3 |
-| 8 | Lil Durk | 15 | +34 |
+| 8 | Freddie Gibbs | 15 | +15 |
 | 9 | Travis Scott | 15 | +3 |
-| 10 | Pooh Shiesty | 14 | +7 |
+| 10 | The Alchemist | 14 | +5 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
-| 1 | Won't Be Late (feat. Drake) - Swae Lee | 4 | +162 |
+| 1 | Won't Be Late (feat. Drake) - Swae Lee | 4 | +159 |
 | 2 | 1hunnit - A Boogie Wit da Hoodie | 3 | NEW |
-| 3 | Fountains (with Tems) - Drake | 3 | = |
-| 4 | Race My Mind - Drake | 3 | +27 |
+| 3 | Fountains (with Tems) - Drake | 3 | +1 |
+| 4 | Race My Mind - Drake | 3 | NEW |
 | 5 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 3 | +12 |
 | 6 | All Falls Down - Kanye West | 3 | NEW |
 | 7 | scapegoats - Baby Keem | 3 | NEW |
-| 8 | Livin' - Lil Double 0 | 3 | +99 |
+| 8 | Livin' - Lil Double 0 | 3 | +97 |
 | 9 | G.I.H.F. - Rylo Rodriguez | 3 | NEW |
 | 10 | Catching Feelings - Babyfxce E | 2 | NEW |
 
@@ -58,7 +58,7 @@ New artists: Shots Almigh (2), Jamilah Barry (2), Faith Evans (2), BJ The Chicag
 ```
 Late night (12am-5am)  █████ 34
 Morning (5am-12pm)     █████████ 63
-Afternoon (12pm-5pm)   ████████████████ 109
+Afternoon (12pm-5pm)   ██████████████████ 118
 Evening (5pm-9pm)      ████████████████████ 133
 Night (9pm-12am)       █████████████ 86
 
@@ -67,22 +67,22 @@ Tue                    ████████ 50
 Wed                    █████████ 59
 Thu                    ███████████████ 97
 Fri                    ████████████████████ 129
-Sat                    ███ 20
+Sat                    ████ 29
 Sun                    ███ 20
 ```
 
 ## Streaks
-- Veeze: 14 days in a row
+- Veeze: 15 days in a row
+- Gunna: 8 days in a row
+- Future: 8 days in a row
 - Lil Durk: 8 days in a row
-- Gunna: 7 days in a row
 - Young Thug: 7 days in a row
-- Future: 7 days in a row
 
 ## Eras
-1990s: 10, 2000s: 26, 2010s: 111, 2020s: 278
+1990s: 11, 2000s: 26, 2010s: 112, 2020s: 285
 
 ## How you listen
-Played from: other 395, playlist 18, album 12
+Played from: other 404, playlist 18, album 12
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 3534 plays recorded total._
+_Log started 2026-10-26 · 3547 plays recorded total._

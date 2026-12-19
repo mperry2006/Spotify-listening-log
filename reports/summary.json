@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T08:18-05:00",
+  "generated_at": "2026-12-19T13:29-05:00",
   "window": {
     "start": "2026-12-12",
     "end": "2026-12-19"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3534,
+  "total_plays_logged": 3547,
   "this_week": {
-    "plays": 425,
-    "minutes": 1374,
-    "unique_tracks": 369,
-    "unique_artists": 187
+    "plays": 434,
+    "minutes": 1402,
+    "unique_tracks": 375,
+    "unique_artists": 190
   },
   "last_week": {
     "plays": 308,
-    "minutes": 975
+    "minutes": 971
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -62,29 +62,29 @@
       "rank": 1,
       "name": "Drake",
       "plays": 37,
-      "last_week_plays": 15,
-      "change": "+1"
+      "last_week_plays": 12,
+      "change": "+8"
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 25,
-      "last_week_plays": 16,
+      "plays": 26,
+      "last_week_plays": 15,
       "change": "-1"
     },
     {
       "rank": 3,
       "name": "Future",
-      "plays": 21,
+      "plays": 24,
       "last_week_plays": 12,
       "change": "+3"
     },
     {
       "rank": 4,
       "name": "Lil Double 0",
-      "plays": 21,
+      "plays": 22,
       "last_week_plays": 1,
-      "change": "+108"
+      "change": "+107"
     },
     {
       "rank": 5,
@@ -109,10 +109,10 @@
     },
     {
       "rank": 8,
-      "name": "Lil Durk",
+      "name": "Freddie Gibbs",
       "plays": 15,
-      "last_week_plays": 3,
-      "change": "+34"
+      "last_week_plays": 7,
+      "change": "+15"
     },
     {
       "rank": 9,
@@ -123,10 +123,10 @@
     },
     {
       "rank": 10,
-      "name": "Pooh Shiesty",
+      "name": "The Alchemist",
       "plays": 14,
-      "last_week_plays": 8,
-      "change": "+7"
+      "last_week_plays": 9,
+      "change": "+5"
     }
   ],
   "top_tracks": [
@@ -135,7 +135,7 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+162"
+      "change": "+159"
     },
     {
       "rank": 2,
@@ -148,15 +148,15 @@
       "rank": 3,
       "name": "Fountains (with Tems) - Drake",
       "plays": 3,
-      "last_week_plays": 4,
-      "change": "="
+      "last_week_plays": 3,
+      "change": "+1"
     },
     {
       "rank": 4,
       "name": "Race My Mind - Drake",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+27"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 5,
@@ -184,7 +184,7 @@
       "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+99"
+      "change": "+97"
     },
     {
       "rank": 9,
@@ -289,7 +289,7 @@
   "time_of_day": {
     "Late night (12am-5am)": 34,
     "Morning (5am-12pm)": 63,
-    "Afternoon (12pm-5pm)": 109,
+    "Afternoon (12pm-5pm)": 118,
     "Evening (5pm-9pm)": 133,
     "Night (9pm-12am)": 86
   },
@@ -299,41 +299,41 @@
     "Wed": 59,
     "Thu": 97,
     "Fri": 129,
-    "Sat": 20,
+    "Sat": 29,
     "Sun": 20
   },
   "busiest_day": "Fri",
   "streaks": [
     {
       "artist": "Veeze",
-      "days": 14
+      "days": 15
+    },
+    {
+      "artist": "Gunna",
+      "days": 8
+    },
+    {
+      "artist": "Future",
+      "days": 8
     },
     {
       "artist": "Lil Durk",
       "days": 8
     },
     {
-      "artist": "Gunna",
-      "days": 7
-    },
-    {
       "artist": "Young Thug",
-      "days": 7
-    },
-    {
-      "artist": "Future",
       "days": 7
     }
   ],
   "release_eras": {
-    "1990s": 10,
+    "1990s": 11,
     "2000s": 26,
-    "2010s": 111,
-    "2020s": 278
+    "2010s": 112,
+    "2020s": 285
   },
   "listening_style": {
     "played_from": {
-      "other": 395,
+      "other": 404,
       "playlist": 18,
       "album": 12
     },
