@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T16:10-05:00",
+  "generated_at": "2026-12-18T19:35-05:00",
   "window": {
     "start": "2026-12-11",
     "end": "2026-12-18"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3468,
+  "total_plays_logged": 3496,
   "this_week": {
-    "plays": 377,
-    "minutes": 1195,
-    "unique_tracks": 329,
-    "unique_artists": 177
+    "plays": 398,
+    "minutes": 1264,
+    "unique_tracks": 347,
+    "unique_artists": 178
   },
   "last_week": {
-    "plays": 328,
-    "minutes": 1050
+    "plays": 318,
+    "minutes": 1015
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -61,72 +61,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 33,
+      "plays": 35,
       "last_week_plays": 16,
       "change": "+1"
     },
     {
       "rank": 2,
-      "name": "Future",
-      "plays": 21,
-      "last_week_plays": 13,
-      "change": "+3"
+      "name": "Gunna",
+      "plays": 25,
+      "last_week_plays": 17,
+      "change": "-1"
     },
     {
       "rank": 3,
-      "name": "Lil Double 0",
+      "name": "Future",
       "plays": 21,
-      "last_week_plays": 1,
-      "change": "+123"
+      "last_week_plays": 11,
+      "change": "+8"
     },
     {
       "rank": 4,
-      "name": "Gunna",
-      "plays": 20,
-      "last_week_plays": 18,
-      "change": "-3"
+      "name": "Lil Double 0",
+      "plays": 21,
+      "last_week_plays": 1,
+      "change": "+113"
     },
     {
       "rank": 5,
       "name": "Young Thug",
       "plays": 19,
-      "last_week_plays": 10,
-      "change": "+8"
+      "last_week_plays": 9,
+      "change": "+11"
     },
     {
       "rank": 6,
       "name": "J. Cole",
       "plays": 16,
-      "last_week_plays": 15,
-      "change": "-3"
+      "last_week_plays": 13,
+      "change": "-2"
     },
     {
       "rank": 7,
       "name": "Lil Durk",
       "plays": 15,
-      "last_week_plays": 4,
-      "change": "+28"
+      "last_week_plays": 3,
+      "change": "+40"
     },
     {
       "rank": 8,
       "name": "Pooh Shiesty",
-      "plays": 13,
-      "last_week_plays": 9,
-      "change": "+8"
+      "plays": 14,
+      "last_week_plays": 8,
+      "change": "+9"
     },
     {
       "rank": 9,
       "name": "Metro Boomin",
-      "plays": 12,
-      "last_week_plays": 15,
-      "change": "-5"
+      "plays": 13,
+      "last_week_plays": 14,
+      "change": "-6"
     },
     {
       "rank": 10,
       "name": "Freddie Gibbs",
-      "plays": 11,
-      "last_week_plays": 8,
-      "change": "+8"
+      "plays": 12,
+      "last_week_plays": 7,
+      "change": "+13"
     }
   ],
   "top_tracks": [
@@ -135,42 +135,42 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+189"
+      "change": "+175"
     },
     {
       "rank": 2,
-      "name": "Shit Popperz - ShotOff",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+29"
-    },
-    {
-      "rank": 3,
       "name": "1hunnit - A Boogie Wit da Hoodie",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Fountains (with Tems) - Drake",
       "plays": 3,
       "last_week_plays": 4,
       "change": "+1"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Race My Mind - Drake",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+52"
+      "change": "+39"
+    },
+    {
+      "rank": 5,
+      "name": "scapegoats - Baby Keem",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 6,
       "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+126"
+      "change": "+112"
     },
     {
       "rank": 7,
@@ -181,21 +181,21 @@
     },
     {
       "rank": 8,
-      "name": "The Blow - Curren$y",
+      "name": "Hit Stick - Kodak Black",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+129"
+    },
+    {
+      "rank": 9,
+      "name": "Leave Her - LUCKI",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
-      "name": "Hit Stick - Kodak Black",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+142"
-    },
-    {
       "rank": 10,
-      "name": "Leave Her - LUCKI",
+      "name": "Catching Feelings - Babyfxce E",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -210,6 +210,10 @@
       },
       {
         "name": "Jamilah Barry",
+        "plays": 2
+      },
+      {
+        "name": "Faith Evans",
         "plays": 2
       },
       {
@@ -239,23 +243,15 @@
       {
         "name": "Rayven Tyler",
         "plays": 1
-      },
-      {
-        "name": "Mina Wavii",
-        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 36,
+    "plays_of_new_tracks_pct": 35,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4
-    },
-    {
-      "track": "Shit Popperz - ShotOff",
-      "plays": 3
     },
     {
       "track": "1hunnit - A Boogie Wit da Hoodie",
@@ -270,6 +266,10 @@
       "plays": 3
     },
     {
+      "track": "scapegoats - Baby Keem",
+      "plays": 3
+    },
+    {
       "track": "Livin' - Lil Double 0",
       "plays": 3
     },
@@ -281,8 +281,8 @@
   "time_of_day": {
     "Late night (12am-5am)": 42,
     "Morning (5am-12pm)": 63,
-    "Afternoon (12pm-5pm)": 107,
-    "Evening (5pm-9pm)": 104,
+    "Afternoon (12pm-5pm)": 109,
+    "Evening (5pm-9pm)": 123,
     "Night (9pm-12am)": 61
   },
   "day_of_week": {
@@ -290,7 +290,7 @@
     "Tue": 50,
     "Wed": 59,
     "Thu": 97,
-    "Fri": 73,
+    "Fri": 94,
     "Sat": 28,
     "Sun": 20
   },
@@ -318,14 +318,14 @@
     }
   ],
   "release_eras": {
-    "1990s": 9,
-    "2000s": 19,
+    "1990s": 10,
+    "2000s": 22,
     "2010s": 100,
-    "2020s": 249
+    "2020s": 266
   },
   "listening_style": {
     "played_from": {
-      "other": 340,
+      "other": 361,
       "playlist": 25,
       "album": 12
     },
@@ -340,10 +340,10 @@
         "Gunna",
         "Westside Gunn",
         "Freddie Gibbs",
-        "Curren$y",
         "Lil Baby",
+        "Curren$y",
         "LUCKI",
-        "Pooh Shiesty"
+        "JAŸ-Z"
       ]
     },
     "medium_term": {
