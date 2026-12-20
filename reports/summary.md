@@ -1,23 +1,23 @@
 # Listening Report
-**2026-12-13 to 2026-12-20** · updated 2026-12-20 01:27 ET
+**2026-12-13 to 2026-12-20** · updated 2026-12-20 08:27 ET
 
-**425 plays** (+126 vs last week) · **1366 minutes** · 181 artists · 369 songs
+**475 plays** (+176 vs last week) · **1549 minutes** · 200 artists · 415 songs
 
 _Counting real listens only. 4 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 37 | +8 |
-| 2 | Future | 25 | +4 |
-| 3 | Gunna | 25 | -2 |
+| 1 | Drake | 38 | +8 |
+| 2 | Future | 27 | +4 |
+| 3 | Gunna | 26 | -2 |
 | 4 | Lil Double 0 | 23 | +96 |
-| 5 | Young Thug | 18 | +6 |
-| 6 | J. Cole | 18 | +2 |
-| 7 | Kanye West | 16 | +5 |
-| 8 | Lil Durk | 15 | +25 |
-| 9 | Metro Boomin | 15 | -7 |
-| 10 | Travis Scott | 15 | = |
+| 5 | J. Cole | 22 | +3 |
+| 6 | The Alchemist | 20 | +9 |
+| 7 | Kanye West | 18 | +5 |
+| 8 | Young Thug | 18 | +3 |
+| 9 | Freddie Gibbs | 18 | +4 |
+| 10 | Lil Durk | 16 | +23 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
@@ -34,8 +34,8 @@ _Counting real listens only. 4 skips left out (1% skip rate)._
 | 10 | Ribbon In The Sky - Rod Wave | 2 | NEW |
 
 ## Discovery
-33% of plays were songs not in your log before this week.
-New artists: Shots Almigh (2), Jamilah Barry (2), Faith Evans (2), Juice WRLD (1), Zona Man (1), RISSA (1), Really Doe (1), Rayven Tyler (1), Mina Wavii (1), Smokey Robinson (1)
+35% of plays were songs not in your log before this week.
+New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Juice WRLD (1), Zona Man (1), RISSA (1), Really Doe (1), Rayven Tyler (1), Mina Wavii (1), Smokey Robinson (1)
 
 ## On repeat (3+ plays)
 - Won't Be Late (feat. Drake) - Swae Lee - 4x
@@ -57,7 +57,7 @@ New artists: Shots Almigh (2), Jamilah Barry (2), Faith Evans (2), Juice WRLD (1
 ## When you listen
 ```
 Late night (12am-5am)  █████ 35
-Morning (5am-12pm)     ██████████ 63
+Morning (5am-12pm)     ██████████████████ 113
 Afternoon (12pm-5pm)   █████████████████ 112
 Evening (5pm-9pm)      ████████████████████ 129
 Night (9pm-12am)       █████████████ 86
@@ -68,21 +68,21 @@ Wed                    █████████ 59
 Thu                    ███████████████ 97
 Fri                    ████████████████████ 129
 Sat                    ███ 19
-Sun                    ███ 21
+Sun                    ███████████ 71
 ```
 
 ## Streaks
 - Veeze: 15 days in a row
-- Lil Durk: 9 days in a row
-- Gunna: 8 days in a row
-- Future: 8 days in a row
+- Lil Durk: 10 days in a row
+- Gunna: 9 days in a row
+- Future: 9 days in a row
 - Lil Baby: 6 days in a row
 
 ## Eras
-1990s: 10, 2000s: 23, 2010s: 110, 2020s: 282
+1990s: 10, 2000s: 24, 2010s: 125, 2020s: 316
 
 ## How you listen
-Played from: other 395, playlist 18, album 12
+Played from: other 445, playlist 18, album 12
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 3554 plays recorded total._
+_Log started 2026-10-26 · 3604 plays recorded total._

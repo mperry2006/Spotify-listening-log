@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T01:27-05:00",
+  "generated_at": "2026-12-20T08:27-05:00",
   "window": {
     "start": "2026-12-13",
     "end": "2026-12-20"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3554,
+  "total_plays_logged": 3604,
   "this_week": {
-    "plays": 425,
-    "minutes": 1366,
-    "unique_tracks": 369,
-    "unique_artists": 181
+    "plays": 475,
+    "minutes": 1549,
+    "unique_tracks": 415,
+    "unique_artists": 200
   },
   "last_week": {
     "plays": 299,
@@ -61,21 +61,21 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 37,
+      "plays": 38,
       "last_week_plays": 11,
       "change": "+8"
     },
     {
       "rank": 2,
       "name": "Future",
-      "plays": 25,
+      "plays": 27,
       "last_week_plays": 11,
       "change": "+4"
     },
     {
       "rank": 3,
       "name": "Gunna",
-      "plays": 25,
+      "plays": 26,
       "last_week_plays": 15,
       "change": "-2"
     },
@@ -88,45 +88,45 @@
     },
     {
       "rank": 5,
-      "name": "Young Thug",
-      "plays": 18,
-      "last_week_plays": 10,
-      "change": "+6"
+      "name": "J. Cole",
+      "plays": 22,
+      "last_week_plays": 11,
+      "change": "+3"
     },
     {
       "rank": 6,
-      "name": "J. Cole",
-      "plays": 18,
-      "last_week_plays": 11,
-      "change": "+2"
+      "name": "The Alchemist",
+      "plays": 20,
+      "last_week_plays": 9,
+      "change": "+9"
     },
     {
       "rank": 7,
       "name": "Kanye West",
-      "plays": 16,
+      "plays": 18,
       "last_week_plays": 10,
       "change": "+5"
     },
     {
       "rank": 8,
-      "name": "Lil Durk",
-      "plays": 15,
-      "last_week_plays": 4,
-      "change": "+25"
+      "name": "Young Thug",
+      "plays": 18,
+      "last_week_plays": 10,
+      "change": "+3"
     },
     {
       "rank": 9,
-      "name": "Metro Boomin",
-      "plays": 15,
-      "last_week_plays": 14,
-      "change": "-7"
+      "name": "Freddie Gibbs",
+      "plays": 18,
+      "last_week_plays": 10,
+      "change": "+4"
     },
     {
       "rank": 10,
-      "name": "Travis Scott",
-      "plays": 15,
-      "last_week_plays": 10,
-      "change": "="
+      "name": "Lil Durk",
+      "plays": 16,
+      "last_week_plays": 4,
+      "change": "+23"
     }
   ],
   "top_tracks": [
@@ -205,11 +205,11 @@
   "discovery": {
     "new_artists": [
       {
-        "name": "Shots Almigh",
-        "plays": 2
+        "name": "Jamilah Barry",
+        "plays": 3
       },
       {
-        "name": "Jamilah Barry",
+        "name": "Shots Almigh",
         "plays": 2
       },
       {
@@ -245,7 +245,7 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 33,
+    "plays_of_new_tracks_pct": 35,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -288,7 +288,7 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 35,
-    "Morning (5am-12pm)": 63,
+    "Morning (5am-12pm)": 113,
     "Afternoon (12pm-5pm)": 112,
     "Evening (5pm-9pm)": 129,
     "Night (9pm-12am)": 86
@@ -300,7 +300,7 @@
     "Thu": 97,
     "Fri": 129,
     "Sat": 19,
-    "Sun": 21
+    "Sun": 71
   },
   "busiest_day": "Fri",
   "streaks": [
@@ -310,15 +310,15 @@
     },
     {
       "artist": "Lil Durk",
-      "days": 9
+      "days": 10
     },
     {
       "artist": "Gunna",
-      "days": 8
+      "days": 9
     },
     {
       "artist": "Future",
-      "days": 8
+      "days": 9
     },
     {
       "artist": "Lil Baby",
@@ -327,13 +327,13 @@
   ],
   "release_eras": {
     "1990s": 10,
-    "2000s": 23,
-    "2010s": 110,
-    "2020s": 282
+    "2000s": 24,
+    "2010s": 125,
+    "2020s": 316
   },
   "listening_style": {
     "played_from": {
-      "other": 395,
+      "other": 445,
       "playlist": 18,
       "album": 12
     },
