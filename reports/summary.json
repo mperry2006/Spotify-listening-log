@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T20:05-05:00",
+  "generated_at": "2026-12-20T01:27-05:00",
   "window": {
-    "start": "2026-12-12",
-    "end": "2026-12-19"
+    "start": "2026-12-13",
+    "end": "2026-12-20"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3553,
+  "total_plays_logged": 3554,
   "this_week": {
-    "plays": 426,
-    "minutes": 1372,
+    "plays": 425,
+    "minutes": 1366,
     "unique_tracks": 369,
     "unique_artists": 181
   },
   "last_week": {
     "plays": 299,
-    "minutes": 948
+    "minutes": 950
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -62,15 +62,15 @@
       "rank": 1,
       "name": "Drake",
       "plays": 37,
-      "last_week_plays": 12,
-      "change": "+3"
+      "last_week_plays": 11,
+      "change": "+8"
     },
     {
       "rank": 2,
       "name": "Future",
       "plays": 25,
       "last_week_plays": 11,
-      "change": "+6"
+      "change": "+4"
     },
     {
       "rank": 3,
@@ -84,7 +84,7 @@
       "name": "Lil Double 0",
       "plays": 23,
       "last_week_plays": 1,
-      "change": "+97"
+      "change": "+96"
     },
     {
       "rank": 5,
@@ -97,8 +97,8 @@
       "rank": 6,
       "name": "J. Cole",
       "plays": 18,
-      "last_week_plays": 12,
-      "change": "-1"
+      "last_week_plays": 11,
+      "change": "+2"
     },
     {
       "rank": 7,
@@ -135,14 +135,14 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+141"
+      "change": "+140"
     },
     {
       "rank": 2,
       "name": "Fountains (with Tems) - Drake",
       "plays": 3,
-      "last_week_plays": 3,
-      "change": "+1"
+      "last_week_plays": 2,
+      "change": "+4"
     },
     {
       "rank": 3,
@@ -177,7 +177,7 @@
       "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+79"
+      "change": "+78"
     },
     {
       "rank": 8,
@@ -195,7 +195,7 @@
     },
     {
       "rank": 10,
-      "name": "WORST - Gallery Provence",
+      "name": "Ribbon In The Sky - Rod Wave",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -287,10 +287,10 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 34,
+    "Late night (12am-5am)": 35,
     "Morning (5am-12pm)": 63,
     "Afternoon (12pm-5pm)": 112,
-    "Evening (5pm-9pm)": 131,
+    "Evening (5pm-9pm)": 129,
     "Night (9pm-12am)": 86
   },
   "day_of_week": {
@@ -299,8 +299,8 @@
     "Wed": 59,
     "Thu": 97,
     "Fri": 129,
-    "Sat": 21,
-    "Sun": 20
+    "Sat": 19,
+    "Sun": 21
   },
   "busiest_day": "Fri",
   "streaks": [
@@ -321,19 +321,19 @@
       "days": 8
     },
     {
-      "artist": "Young Thug",
-      "days": 7
+      "artist": "Lil Baby",
+      "days": 6
     }
   ],
   "release_eras": {
     "1990s": 10,
     "2000s": 23,
-    "2010s": 109,
-    "2020s": 284
+    "2010s": 110,
+    "2020s": 282
   },
   "listening_style": {
     "played_from": {
-      "other": 396,
+      "other": 395,
       "playlist": 18,
       "album": 12
     },
