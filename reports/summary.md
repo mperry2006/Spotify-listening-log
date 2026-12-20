@@ -1,46 +1,47 @@
 # Listening Report
-**2026-12-13 to 2026-12-20** · updated 2026-12-20 08:27 ET
+**2026-12-13 to 2026-12-20** · updated 2026-12-20 13:30 ET
 
-**475 plays** (+176 vs last week) · **1549 minutes** · 200 artists · 415 songs
+**498 plays** (+217 vs last week) · **1638 minutes** · 208 artists · 433 songs
 
 _Counting real listens only. 4 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 38 | +8 |
-| 2 | Future | 27 | +4 |
+| 1 | Drake | 42 | +6 |
+| 2 | Future | 27 | +7 |
 | 3 | Gunna | 26 | -2 |
-| 4 | Lil Double 0 | 23 | +96 |
-| 5 | J. Cole | 22 | +3 |
-| 6 | The Alchemist | 20 | +9 |
-| 7 | Kanye West | 18 | +5 |
-| 8 | Young Thug | 18 | +3 |
-| 9 | Freddie Gibbs | 18 | +4 |
-| 10 | Lil Durk | 16 | +23 |
+| 4 | J. Cole | 24 | +6 |
+| 5 | Lil Double 0 | 23 | +92 |
+| 6 | The Alchemist | 21 | +8 |
+| 7 | Young Thug | 19 | -1 |
+| 8 | Freddie Gibbs | 19 | +3 |
+| 9 | Kanye West | 18 | -1 |
+| 10 | Travis Scott | 18 | +2 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
-| 1 | Won't Be Late (feat. Drake) - Swae Lee | 4 | +140 |
-| 2 | Fountains (with Tems) - Drake | 3 | +4 |
+| 1 | Won't Be Late (feat. Drake) - Swae Lee | 4 | +123 |
+| 2 | Fountains (with Tems) - Drake | 3 | +3 |
 | 3 | Race My Mind - Drake | 3 | NEW |
-| 4 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 3 | +6 |
-| 5 | All Falls Down - Kanye West | 3 | NEW |
-| 6 | scapegoats - Baby Keem | 3 | NEW |
-| 7 | Livin' - Lil Double 0 | 3 | +78 |
-| 8 | 007 - Lil Double 0 | 3 | NEW |
-| 9 | G.I.H.F. - Rylo Rodriguez | 3 | NEW |
-| 10 | Ribbon In The Sky - Rod Wave | 2 | NEW |
+| 4 | Shot Callin - YoungBoy Never Broke Again | 3 | NEW |
+| 5 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 3 | +4 |
+| 6 | All Falls Down - Kanye West | 3 | NEW |
+| 7 | scapegoats - Baby Keem | 3 | NEW |
+| 8 | Livin' - Lil Double 0 | 3 | +60 |
+| 9 | 007 - Lil Double 0 | 3 | NEW |
+| 10 | G.I.H.F. - Rylo Rodriguez | 3 | NEW |
 
 ## Discovery
-35% of plays were songs not in your log before this week.
-New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Juice WRLD (1), Zona Man (1), RISSA (1), Really Doe (1), Rayven Tyler (1), Mina Wavii (1), Smokey Robinson (1)
+36% of plays were songs not in your log before this week.
+New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Smokey Robinson (2), Juice WRLD (1), Zona Man (1), RISSA (1), Really Doe (1), Rayven Tyler (1), Mina Wavii (1)
 
 ## On repeat (3+ plays)
 - Won't Be Late (feat. Drake) - Swae Lee - 4x
 - Fountains (with Tems) - Drake - 3x
 - Race My Mind - Drake - 3x
+- Shot Callin - YoungBoy Never Broke Again - 3x
 - Raindrops (Insane) [with Travis Scott] - Metro Boomin - 3x
 - All Falls Down - Kanye West - 3x
 - scapegoats - Baby Keem - 3x
@@ -57,8 +58,8 @@ New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Juice WRLD (1
 ## When you listen
 ```
 Late night (12am-5am)  █████ 35
-Morning (5am-12pm)     ██████████████████ 113
-Afternoon (12pm-5pm)   █████████████████ 112
+Morning (5am-12pm)     ████████████████████ 132
+Afternoon (12pm-5pm)   ██████████████████ 116
 Evening (5pm-9pm)      ████████████████████ 129
 Night (9pm-12am)       █████████████ 86
 
@@ -68,7 +69,7 @@ Wed                    █████████ 59
 Thu                    ███████████████ 97
 Fri                    ████████████████████ 129
 Sat                    ███ 19
-Sun                    ███████████ 71
+Sun                    ███████████████ 94
 ```
 
 ## Streaks
@@ -79,10 +80,10 @@ Sun                    ███████████ 71
 - Lil Baby: 6 days in a row
 
 ## Eras
-1990s: 10, 2000s: 24, 2010s: 125, 2020s: 316
+1990s: 10, 2000s: 25, 2010s: 135, 2020s: 328
 
 ## How you listen
-Played from: other 445, playlist 18, album 12
+Played from: other 468, playlist 18, album 12
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 3604 plays recorded total._
+_Log started 2026-10-26 · 3628 plays recorded total._
