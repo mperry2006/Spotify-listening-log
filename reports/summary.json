@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:14-05:00",
+  "generated_at": "2026-12-19T20:05-05:00",
   "window": {
     "start": "2026-12-12",
     "end": "2026-12-19"
@@ -7,14 +7,14 @@
   "log_since": "2026-10-26",
   "total_plays_logged": 3553,
   "this_week": {
-    "plays": 428,
-    "minutes": 1378,
-    "unique_tracks": 371,
-    "unique_artists": 182
+    "plays": 426,
+    "minutes": 1372,
+    "unique_tracks": 369,
+    "unique_artists": 181
   },
   "last_week": {
-    "plays": 304,
-    "minutes": 966
+    "plays": 299,
+    "minutes": 948
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -63,20 +63,20 @@
       "name": "Drake",
       "plays": 37,
       "last_week_plays": 12,
-      "change": "+5"
+      "change": "+3"
     },
     {
       "rank": 2,
       "name": "Future",
       "plays": 25,
       "last_week_plays": 11,
-      "change": "+7"
+      "change": "+6"
     },
     {
       "rank": 3,
       "name": "Gunna",
       "plays": 25,
-      "last_week_plays": 16,
+      "last_week_plays": 15,
       "change": "-2"
     },
     {
@@ -84,28 +84,28 @@
       "name": "Lil Double 0",
       "plays": 23,
       "last_week_plays": 1,
-      "change": "+103"
+      "change": "+97"
     },
     {
       "rank": 5,
       "name": "Young Thug",
       "plays": 18,
       "last_week_plays": 10,
-      "change": "+8"
+      "change": "+6"
     },
     {
       "rank": 6,
       "name": "J. Cole",
       "plays": 18,
-      "last_week_plays": 13,
-      "change": "-2"
+      "last_week_plays": 12,
+      "change": "-1"
     },
     {
       "rank": 7,
       "name": "Kanye West",
       "plays": 16,
-      "last_week_plays": 11,
-      "change": "+1"
+      "last_week_plays": 10,
+      "change": "+5"
     },
     {
       "rank": 8,
@@ -126,7 +126,7 @@
       "name": "Travis Scott",
       "plays": 15,
       "last_week_plays": 10,
-      "change": "+2"
+      "change": "="
     }
   ],
   "top_tracks": [
@@ -135,7 +135,7 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+148"
+      "change": "+141"
     },
     {
       "rank": 2,
@@ -177,7 +177,7 @@
       "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+86"
+      "change": "+79"
     },
     {
       "rank": 8,
@@ -290,7 +290,7 @@
     "Late night (12am-5am)": 34,
     "Morning (5am-12pm)": 63,
     "Afternoon (12pm-5pm)": 112,
-    "Evening (5pm-9pm)": 133,
+    "Evening (5pm-9pm)": 131,
     "Night (9pm-12am)": 86
   },
   "day_of_week": {
@@ -299,7 +299,7 @@
     "Wed": 59,
     "Thu": 97,
     "Fri": 129,
-    "Sat": 23,
+    "Sat": 21,
     "Sun": 20
   },
   "busiest_day": "Fri",
@@ -329,11 +329,11 @@
     "1990s": 10,
     "2000s": 23,
     "2010s": 109,
-    "2020s": 286
+    "2020s": 284
   },
   "listening_style": {
     "played_from": {
-      "other": 398,
+      "other": 396,
       "playlist": 18,
       "album": 12
     },
@@ -348,10 +348,10 @@
         "Gunna",
         "Westside Gunn",
         "Freddie Gibbs",
-        "Lil Baby",
         "Curren$y",
-        "LUCKI",
-        "JAŸ-Z"
+        "Lil Baby",
+        "Kanye West",
+        "LUCKI"
       ]
     },
     "medium_term": {
