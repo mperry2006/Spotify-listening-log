@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:29-05:00",
+  "generated_at": "2026-12-20T21:13-05:00",
   "window": {
     "start": "2026-12-13",
     "end": "2026-12-20"
@@ -7,14 +7,14 @@
   "log_since": "2026-10-26",
   "total_plays_logged": 3642,
   "this_week": {
-    "plays": 503,
-    "minutes": 1655,
-    "unique_tracks": 436,
-    "unique_artists": 206
+    "plays": 493,
+    "minutes": 1625,
+    "unique_tracks": 427,
+    "unique_artists": 203
   },
   "last_week": {
-    "plays": 260,
-    "minutes": 816
+    "plays": 257,
+    "minutes": 796
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -62,71 +62,71 @@
       "rank": 1,
       "name": "Drake",
       "plays": 43,
-      "last_week_plays": 9,
-      "change": "+9"
+      "last_week_plays": 8,
+      "change": "+11"
     },
     {
       "rank": 2,
       "name": "Future",
-      "plays": 28,
+      "plays": 27,
       "last_week_plays": 11,
-      "change": "+2"
+      "change": "+3"
     },
     {
       "rank": 3,
-      "name": "Gunna",
-      "plays": 26,
-      "last_week_plays": 12,
-      "change": "="
-    },
-    {
-      "rank": 4,
       "name": "J. Cole",
       "plays": 24,
       "last_week_plays": 10,
-      "change": "+2"
+      "change": "+4"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Lil Double 0",
       "plays": 23,
       "last_week_plays": 1,
-      "change": "+73"
+      "change": "+70"
+    },
+    {
+      "rank": 5,
+      "name": "Gunna",
+      "plays": 23,
+      "last_week_plays": 15,
+      "change": "-4"
     },
     {
       "rank": 6,
       "name": "The Alchemist",
       "plays": 22,
       "last_week_plays": 9,
-      "change": "+6"
+      "change": "+4"
     },
     {
       "rank": 7,
       "name": "Freddie Gibbs",
       "plays": 20,
       "last_week_plays": 10,
-      "change": "+1"
+      "change": "+2"
     },
     {
       "rank": 8,
-      "name": "Young Thug",
-      "plays": 19,
-      "last_week_plays": 9,
-      "change": "+3"
+      "name": "Travis Scott",
+      "plays": 18,
+      "last_week_plays": 7,
+      "change": "+10"
     },
     {
       "rank": 9,
-      "name": "Travis Scott",
-      "plays": 18,
-      "last_week_plays": 8,
-      "change": "+5"
+      "name": "Kanye West",
+      "plays": 17,
+      "last_week_plays": 7,
+      "change": "+10"
     },
     {
       "rank": 10,
-      "name": "Kanye West",
-      "plays": 17,
-      "last_week_plays": 9,
-      "change": "-1"
+      "name": "Lil Durk",
+      "plays": 15,
+      "last_week_plays": 4,
+      "change": "+21"
     }
   ],
   "top_tracks": [
@@ -135,14 +135,14 @@
       "name": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+99"
+      "change": "+87"
     },
     {
       "rank": 2,
       "name": "Fountains (with Tems) - Drake",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+95"
+      "change": "+83"
     },
     {
       "rank": 3,
@@ -162,8 +162,8 @@
       "rank": 5,
       "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "-2"
+      "last_week_plays": 1,
+      "change": "+87"
     },
     {
       "rank": 6,
@@ -184,7 +184,7 @@
       "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+34"
+      "change": "+23"
     },
     {
       "rank": 9,
@@ -221,10 +221,6 @@
         "plays": 2
       },
       {
-        "name": "Juice WRLD",
-        "plays": 1
-      },
-      {
         "name": "Zona Man",
         "plays": 1
       },
@@ -242,6 +238,10 @@
       },
       {
         "name": "Mina Wavii",
+        "plays": 1
+      },
+      {
+        "name": "Jay Rock",
         "plays": 1
       }
     ],
@@ -294,7 +294,7 @@
     "Late night (12am-5am)": 35,
     "Morning (5am-12pm)": 132,
     "Afternoon (12pm-5pm)": 121,
-    "Evening (5pm-9pm)": 129,
+    "Evening (5pm-9pm)": 119,
     "Night (9pm-12am)": 86
   },
   "day_of_week": {
@@ -304,7 +304,7 @@
     "Thu": 97,
     "Fri": 129,
     "Sat": 19,
-    "Sun": 99
+    "Sun": 89
   },
   "busiest_day": "Fri",
   "streaks": [
@@ -332,12 +332,12 @@
   "release_eras": {
     "1990s": 11,
     "2000s": 24,
-    "2010s": 139,
-    "2020s": 329
+    "2010s": 136,
+    "2020s": 322
   },
   "listening_style": {
     "played_from": {
-      "other": 473,
+      "other": 463,
       "playlist": 18,
       "album": 12
     },
@@ -350,12 +350,12 @@
         "J. Cole",
         "Future",
         "Gunna",
-        "Westside Gunn",
         "Freddie Gibbs",
         "Curren$y",
+        "Westside Gunn",
         "Lil Baby",
         "Kanye West",
-        "LUCKI"
+        "JAŸ-Z"
       ]
     },
     "medium_term": {
@@ -368,8 +368,8 @@
         "Curren$y",
         "LUCKI",
         "Gunna",
-        "Benny The Butcher",
-        "Young Thug"
+        "Freddie Gibbs",
+        "Benny The Butcher"
       ]
     },
     "long_term": {
