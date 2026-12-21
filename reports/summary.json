@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T04:06-05:00",
+  "generated_at": "2026-12-21T14:05-05:00",
   "window": {
     "start": "2026-12-14",
     "end": "2026-12-21"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3692,
+  "total_plays_logged": 3742,
   "this_week": {
-    "plays": 531,
-    "minutes": 1757,
-    "unique_tracks": 461,
-    "unique_artists": 215
+    "plays": 569,
+    "minutes": 1879,
+    "unique_tracks": 489,
+    "unique_artists": 228
   },
   "last_week": {
-    "plays": 250,
-    "minutes": 769
+    "plays": 257,
+    "minutes": 796
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 1,
-    "skipped_plays": 4,
+    "skipped_plays": 5,
     "most_skipped_tracks": [
       {
         "track": "Party And Bullshit - The Notorious B.I.G.",
@@ -35,6 +35,10 @@
       },
       {
         "track": "Went Silly - King Von",
+        "skips": 1
+      },
+      {
+        "track": "Lights Off (feat. Gunna & Lil Durk) - Tay Keith",
         "skips": 1
       }
     ],
@@ -54,6 +58,10 @@
       {
         "artist": "King Von",
         "skips": 1
+      },
+      {
+        "artist": "Tay Keith",
+        "skips": 1
       }
     ]
   },
@@ -62,141 +70,141 @@
       "rank": 1,
       "name": "Drake",
       "plays": 45,
-      "last_week_plays": 10,
-      "change": "+6"
+      "last_week_plays": 12,
+      "change": "+5"
     },
     {
       "rank": 2,
-      "name": "Future",
-      "plays": 28,
-      "last_week_plays": 12,
-      "change": "+3"
+      "name": "J. Cole",
+      "plays": 32,
+      "last_week_plays": 11,
+      "change": "+6"
     },
     {
       "rank": 3,
-      "name": "J. Cole",
-      "plays": 27,
-      "last_week_plays": 10,
-      "change": "+5"
+      "name": "Future",
+      "plays": 28,
+      "last_week_plays": 13,
+      "change": "-1"
     },
     {
       "rank": 4,
       "name": "Lil Double 0",
-      "plays": 24,
+      "plays": 25,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 5,
-      "name": "The Alchemist",
-      "plays": 23,
-      "last_week_plays": 9,
-      "change": "+6"
+      "name": "Gunna",
+      "plays": 24,
+      "last_week_plays": 13,
+      "change": "="
     },
     {
       "rank": 6,
-      "name": "Gunna",
+      "name": "Travis Scott",
       "plays": 23,
-      "last_week_plays": 14,
-      "change": "-4"
+      "last_week_plays": 7,
+      "change": "+13"
     },
     {
       "rank": 7,
-      "name": "Freddie Gibbs",
+      "name": "The Alchemist",
       "plays": 22,
       "last_week_plays": 10,
       "change": "+3"
     },
     {
       "rank": 8,
-      "name": "Travis Scott",
-      "plays": 20,
-      "last_week_plays": 6,
-      "change": "+14"
+      "name": "Freddie Gibbs",
+      "plays": 22,
+      "last_week_plays": 11,
+      "change": "+1"
     },
     {
       "rank": 9,
       "name": "Kanye West",
       "plays": 18,
       "last_week_plays": 7,
-      "change": "+5"
+      "change": "+4"
     },
     {
       "rank": 10,
       "name": "Metro Boomin",
       "plays": 17,
-      "last_week_plays": 12,
+      "last_week_plays": 13,
       "change": "-6"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
-      "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
+      "name": "Shot Callin - YoungBoy Never Broke Again",
       "plays": 4,
-      "last_week_plays": 1,
-      "change": "+76"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 2,
+      "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
+      "plays": 4,
+      "last_week_plays": 1,
+      "change": "+74"
+    },
+    {
+      "rank": 3,
       "name": "007 - Lil Double 0",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 3,
-      "name": "Won't Be Late (feat. Drake) - Swae Lee",
-      "plays": 3,
-      "last_week_plays": 2,
-      "change": "+10"
-    },
-    {
       "rank": 4,
-      "name": "Shot Callin - YoungBoy Never Broke Again",
-      "plays": 3,
+      "name": "G.I.H.F. - Rylo Rodriguez",
+      "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 5,
+      "name": "Won't Be Late (feat. Drake) - Swae Lee",
+      "plays": 3,
+      "last_week_plays": 2,
+      "change": "+6"
+    },
+    {
+      "rank": 6,
+      "name": "Having Our Way (feat. Drake) - Migos",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+143"
+    },
+    {
+      "rank": 7,
       "name": "All Falls Down - Kanye West",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "name": "scapegoats - Baby Keem",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "name": "Livin' - Lil Double 0",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
-      "name": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 9,
-      "name": "New Thangs - Curren$y",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+189"
-    },
-    {
       "rank": 10,
-      "name": "Madiba Riddim - Drake",
-      "plays": 2,
+      "name": "Open Air - Pusha T",
+      "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     }
@@ -250,6 +258,10 @@
   },
   "on_repeat": [
     {
+      "track": "Shot Callin - YoungBoy Never Broke Again",
+      "plays": 4
+    },
+    {
       "track": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
       "plays": 4
     },
@@ -258,11 +270,15 @@
       "plays": 4
     },
     {
+      "track": "G.I.H.F. - Rylo Rodriguez",
+      "plays": 4
+    },
+    {
       "track": "Won't Be Late (feat. Drake) - Swae Lee",
       "plays": 3
     },
     {
-      "track": "Shot Callin - YoungBoy Never Broke Again",
+      "track": "Having Our Way (feat. Drake) - Migos",
       "plays": 3
     },
     {
@@ -278,19 +294,19 @@
       "plays": 3
     },
     {
-      "track": "G.I.H.F. - Rylo Rodriguez",
+      "track": "Open Air - Pusha T",
       "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 73,
+    "Late night (12am-5am)": 89,
     "Morning (5am-12pm)": 132,
-    "Afternoon (12pm-5pm)": 121,
+    "Afternoon (12pm-5pm)": 143,
     "Evening (5pm-9pm)": 119,
     "Night (9pm-12am)": 86
   },
   "day_of_week": {
-    "Mon": 88,
+    "Mon": 126,
     "Tue": 50,
     "Wed": 59,
     "Thu": 97,
@@ -305,16 +321,16 @@
       "days": 17
     },
     {
-      "artist": "Future",
-      "days": 10
-    },
-    {
       "artist": "Lil Durk",
-      "days": 10
+      "days": 11
     },
     {
       "artist": "Gunna",
-      "days": 9
+      "days": 10
+    },
+    {
+      "artist": "Future",
+      "days": 10
     },
     {
       "artist": "Lil Baby",
@@ -322,15 +338,16 @@
     }
   ],
   "release_eras": {
-    "1990s": 12,
-    "2000s": 25,
-    "2010s": 151,
-    "2020s": 343
+    "1970s": 1,
+    "1990s": 17,
+    "2000s": 27,
+    "2010s": 164,
+    "2020s": 360
   },
   "listening_style": {
     "played_from": {
-      "other": 501,
-      "playlist": 18,
+      "other": 537,
+      "playlist": 20,
       "album": 12
     },
     "full_album_sessions": 1
