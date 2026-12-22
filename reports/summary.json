@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T04:00-05:00",
+  "generated_at": "2026-12-22T11:52-05:00",
   "window": {
     "start": "2026-12-15",
     "end": "2026-12-22"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3775,
+  "total_plays_logged": 3797,
   "this_week": {
-    "plays": 574,
-    "minutes": 1909,
-    "unique_tracks": 499,
-    "unique_artists": 233
+    "plays": 596,
+    "minutes": 1978,
+    "unique_tracks": 513,
+    "unique_artists": 238
   },
   "last_week": {
-    "plays": 256,
-    "minutes": 792
+    "plays": 251,
+    "minutes": 777
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,42 +69,42 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 43,
+      "plays": 45,
       "last_week_plays": 14,
-      "change": "+2"
+      "change": "+1"
     },
     {
       "rank": 2,
       "name": "J. Cole",
       "plays": 33,
       "last_week_plays": 8,
-      "change": "+11"
+      "change": "+10"
     },
     {
       "rank": 3,
       "name": "Future",
       "plays": 26,
-      "last_week_plays": 15,
-      "change": "-1"
+      "last_week_plays": 14,
+      "change": "="
     },
     {
       "rank": 4,
-      "name": "Lil Double 0",
-      "plays": 25,
-      "last_week_plays": 1,
-      "change": "+140"
-    },
-    {
-      "rank": 5,
       "name": "Travis Scott",
-      "plays": 24,
+      "plays": 26,
       "last_week_plays": 8,
       "change": "+9"
     },
     {
+      "rank": 5,
+      "name": "Lil Double 0",
+      "plays": 25,
+      "last_week_plays": 1,
+      "change": "+138"
+    },
+    {
       "rank": 6,
       "name": "Freddie Gibbs",
-      "plays": 23,
+      "plays": 24,
       "last_week_plays": 11,
       "change": "+1"
     },
@@ -113,7 +113,7 @@
       "name": "The Alchemist",
       "plays": 22,
       "last_week_plays": 9,
-      "change": "+3"
+      "change": "+2"
     },
     {
       "rank": 8,
@@ -124,17 +124,17 @@
     },
     {
       "rank": 9,
-      "name": "Kanye West",
+      "name": "Metro Boomin",
       "plays": 18,
-      "last_week_plays": 6,
-      "change": "+10"
+      "last_week_plays": 11,
+      "change": "-3"
     },
     {
       "rank": 10,
-      "name": "Metro Boomin",
-      "plays": 17,
-      "last_week_plays": 12,
-      "change": "-4"
+      "name": "Kanye West",
+      "plays": 18,
+      "last_week_plays": 6,
+      "change": "+8"
     }
   ],
   "top_tracks": [
@@ -150,7 +150,7 @@
       "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+53"
+      "change": "+49"
     },
     {
       "rank": 3,
@@ -296,14 +296,14 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 89,
-    "Morning (5am-12pm)": 132,
+    "Morning (5am-12pm)": 154,
     "Afternoon (12pm-5pm)": 156,
     "Evening (5pm-9pm)": 111,
     "Night (9pm-12am)": 86
   },
   "day_of_week": {
     "Mon": 131,
-    "Tue": 50,
+    "Tue": 72,
     "Wed": 59,
     "Thu": 97,
     "Fri": 129,
@@ -314,7 +314,7 @@
   "streaks": [
     {
       "artist": "Veeze",
-      "days": 17
+      "days": 18
     },
     {
       "artist": "Lil Durk",
@@ -330,19 +330,19 @@
     },
     {
       "artist": "Lil Baby",
-      "days": 8
+      "days": 9
     }
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 18,
-    "2000s": 32,
-    "2010s": 162,
-    "2020s": 361
+    "1990s": 19,
+    "2000s": 33,
+    "2010s": 169,
+    "2020s": 374
   },
   "listening_style": {
     "played_from": {
-      "other": 560,
+      "other": 582,
       "album": 12,
       "playlist": 2
     },
