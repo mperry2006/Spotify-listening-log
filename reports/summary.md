@@ -1,37 +1,37 @@
 # Listening Report
-**2026-12-14 to 2026-12-21** · updated 2026-12-21 14:05 ET
+**2026-12-14 to 2026-12-21** · updated 2026-12-21 20:30 ET
 
-**569 plays** (+312 vs last week) · **1879 minutes** · 228 artists · 489 songs
+**574 plays** (+313 vs last week) · **1909 minutes** · 233 artists · 499 songs
 
 _Counting real listens only. 5 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 45 | +5 |
-| 2 | J. Cole | 32 | +6 |
-| 3 | Future | 28 | -1 |
-| 4 | Lil Double 0 | 25 | NEW |
-| 5 | Gunna | 24 | = |
-| 6 | Travis Scott | 23 | +13 |
-| 7 | The Alchemist | 22 | +3 |
-| 8 | Freddie Gibbs | 22 | +1 |
-| 9 | Kanye West | 18 | +4 |
-| 10 | Metro Boomin | 17 | -6 |
+| 1 | Drake | 43 | +2 |
+| 2 | J. Cole | 33 | +9 |
+| 3 | Future | 26 | -1 |
+| 4 | Lil Double 0 | 25 | +141 |
+| 5 | Travis Scott | 24 | +9 |
+| 6 | Freddie Gibbs | 23 | +2 |
+| 7 | The Alchemist | 22 | +5 |
+| 8 | Gunna | 20 | -7 |
+| 9 | Kanye West | 18 | +11 |
+| 10 | Metro Boomin | 17 | -5 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | Shot Callin - YoungBoy Never Broke Again | 4 | NEW |
-| 2 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 4 | +74 |
+| 2 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 4 | +57 |
 | 3 | 007 - Lil Double 0 | 4 | NEW |
 | 4 | G.I.H.F. - Rylo Rodriguez | 4 | NEW |
-| 5 | Won't Be Late (feat. Drake) - Swae Lee | 3 | +6 |
-| 6 | Having Our Way (feat. Drake) - Migos | 3 | +143 |
-| 7 | All Falls Down - Kanye West | 3 | NEW |
-| 8 | scapegoats - Baby Keem | 3 | NEW |
-| 9 | Livin' - Lil Double 0 | 3 | NEW |
-| 10 | Open Air - Pusha T | 3 | NEW |
+| 5 | U Sellin Dope (with Future) - Lil Double 0 | 3 | NEW |
+| 6 | All Falls Down - Kanye West | 3 | NEW |
+| 7 | scapegoats - Baby Keem | 3 | NEW |
+| 8 | Livin' - Lil Double 0 | 3 | NEW |
+| 9 | Open Air - Pusha T | 3 | NEW |
+| 10 | Blue Glass - Jae Skeese | 2 | NEW |
 
 ## Discovery
 36% of plays were songs not in your log before this week.
@@ -42,8 +42,7 @@ New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Smokey Robins
 - Raindrops (Insane) [with Travis Scott] - Metro Boomin - 4x
 - 007 - Lil Double 0 - 4x
 - G.I.H.F. - Rylo Rodriguez - 4x
-- Won't Be Late (feat. Drake) - Swae Lee - 3x
-- Having Our Way (feat. Drake) - Migos - 3x
+- U Sellin Dope (with Future) - Lil Double 0 - 3x
 - All Falls Down - Kanye West - 3x
 - scapegoats - Baby Keem - 3x
 - Livin' - Lil Double 0 - 3x
@@ -58,13 +57,13 @@ New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Smokey Robins
 
 ## When you listen
 ```
-Late night (12am-5am)  ████████████ 89
-Morning (5am-12pm)     ██████████████████ 132
-Afternoon (12pm-5pm)   ████████████████████ 143
-Evening (5pm-9pm)      █████████████████ 119
-Night (9pm-12am)       ████████████ 86
+Late night (12am-5am)  ███████████ 89
+Morning (5am-12pm)     █████████████████ 132
+Afternoon (12pm-5pm)   ████████████████████ 156
+Evening (5pm-9pm)      ██████████████ 111
+Night (9pm-12am)       ███████████ 86
 
-Mon                    ████████████████████ 126
+Mon                    ████████████████████ 131
 Tue                    ████████ 50
 Wed                    █████████ 59
 Thu                    ███████████████ 97
@@ -81,10 +80,10 @@ Sun                    ██████████████ 89
 - Lil Baby: 8 days in a row
 
 ## Eras
-1970s: 1, 1990s: 17, 2000s: 27, 2010s: 164, 2020s: 360
+1970s: 1, 1990s: 18, 2000s: 32, 2010s: 162, 2020s: 361
 
 ## How you listen
-Played from: other 537, playlist 20, album 12
+Played from: other 560, album 12, playlist 2
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 3742 plays recorded total._
+_Log started 2026-10-26 · 3774 plays recorded total._
