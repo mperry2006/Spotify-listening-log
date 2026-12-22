@@ -1,29 +1,29 @@
 # Listening Report
-**2026-12-14 to 2026-12-21** · updated 2026-12-21 20:30 ET
+**2026-12-15 to 2026-12-22** · updated 2026-12-22 04:00 ET
 
-**574 plays** (+313 vs last week) · **1909 minutes** · 233 artists · 499 songs
+**574 plays** (+318 vs last week) · **1909 minutes** · 233 artists · 499 songs
 
-_Counting real listens only. 5 skips left out (1% skip rate)._
+_Counting real listens only. 6 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
 | 1 | Drake | 43 | +2 |
-| 2 | J. Cole | 33 | +9 |
+| 2 | J. Cole | 33 | +11 |
 | 3 | Future | 26 | -1 |
-| 4 | Lil Double 0 | 25 | +141 |
+| 4 | Lil Double 0 | 25 | +140 |
 | 5 | Travis Scott | 24 | +9 |
-| 6 | Freddie Gibbs | 23 | +2 |
-| 7 | The Alchemist | 22 | +5 |
+| 6 | Freddie Gibbs | 23 | +1 |
+| 7 | The Alchemist | 22 | +3 |
 | 8 | Gunna | 20 | -7 |
-| 9 | Kanye West | 18 | +11 |
-| 10 | Metro Boomin | 17 | -5 |
+| 9 | Kanye West | 18 | +10 |
+| 10 | Metro Boomin | 17 | -4 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | Shot Callin - YoungBoy Never Broke Again | 4 | NEW |
-| 2 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 4 | +57 |
+| 2 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 4 | +53 |
 | 3 | 007 - Lil Double 0 | 4 | NEW |
 | 4 | G.I.H.F. - Rylo Rodriguez | 4 | NEW |
 | 5 | U Sellin Dope (with Future) - Lil Double 0 | 3 | NEW |
@@ -86,4 +86,4 @@ Sun                    ██████████████ 89
 Played from: other 560, album 12, playlist 2
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 3774 plays recorded total._
+_Log started 2026-10-26 · 3775 plays recorded total._

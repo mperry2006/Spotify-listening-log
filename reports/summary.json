@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T20:30-05:00",
+  "generated_at": "2026-12-22T04:00-05:00",
   "window": {
-    "start": "2026-12-14",
-    "end": "2026-12-21"
+    "start": "2026-12-15",
+    "end": "2026-12-22"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3774,
+  "total_plays_logged": 3775,
   "this_week": {
     "plays": 574,
     "minutes": 1909,
@@ -13,13 +13,13 @@
     "unique_artists": 233
   },
   "last_week": {
-    "plays": 261,
-    "minutes": 811
+    "plays": 256,
+    "minutes": 792
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 1,
-    "skipped_plays": 5,
+    "skipped_plays": 6,
     "most_skipped_tracks": [
       {
         "track": "Party And Bullshit - The Notorious B.I.G.",
@@ -77,14 +77,14 @@
       "rank": 2,
       "name": "J. Cole",
       "plays": 33,
-      "last_week_plays": 9,
-      "change": "+9"
+      "last_week_plays": 8,
+      "change": "+11"
     },
     {
       "rank": 3,
       "name": "Future",
       "plays": 26,
-      "last_week_plays": 16,
+      "last_week_plays": 15,
       "change": "-1"
     },
     {
@@ -92,7 +92,7 @@
       "name": "Lil Double 0",
       "plays": 25,
       "last_week_plays": 1,
-      "change": "+141"
+      "change": "+140"
     },
     {
       "rank": 5,
@@ -106,14 +106,14 @@
       "name": "Freddie Gibbs",
       "plays": 23,
       "last_week_plays": 11,
-      "change": "+2"
+      "change": "+1"
     },
     {
       "rank": 7,
       "name": "The Alchemist",
       "plays": 22,
       "last_week_plays": 9,
-      "change": "+5"
+      "change": "+3"
     },
     {
       "rank": 8,
@@ -127,14 +127,14 @@
       "name": "Kanye West",
       "plays": 18,
       "last_week_plays": 6,
-      "change": "+11"
+      "change": "+10"
     },
     {
       "rank": 10,
       "name": "Metro Boomin",
       "plays": 17,
-      "last_week_plays": 13,
-      "change": "-5"
+      "last_week_plays": 12,
+      "change": "-4"
     }
   ],
   "top_tracks": [
@@ -150,7 +150,7 @@
       "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+57"
+      "change": "+53"
     },
     {
       "rank": 3,
