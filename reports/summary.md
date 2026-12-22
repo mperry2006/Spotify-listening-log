@@ -1,45 +1,46 @@
 # Listening Report
-**2026-12-15 to 2026-12-22** · updated 2026-12-22 11:52 ET
+**2026-12-15 to 2026-12-22** · updated 2026-12-22 17:03 ET
 
-**596 plays** (+345 vs last week) · **1978 minutes** · 238 artists · 513 songs
+**610 plays** (+383 vs last week) · **2018 minutes** · 240 artists · 523 songs
 
 _Counting real listens only. 6 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 45 | +1 |
-| 2 | J. Cole | 33 | +10 |
-| 3 | Future | 26 | = |
-| 4 | Travis Scott | 26 | +9 |
-| 5 | Lil Double 0 | 25 | +138 |
-| 6 | Freddie Gibbs | 24 | +1 |
-| 7 | The Alchemist | 22 | +2 |
-| 8 | Gunna | 20 | -7 |
-| 9 | Metro Boomin | 18 | -3 |
-| 10 | Kanye West | 18 | +8 |
+| 1 | Drake | 45 | +3 |
+| 2 | J. Cole | 34 | +10 |
+| 3 | Future | 27 | -1 |
+| 4 | Travis Scott | 27 | +4 |
+| 5 | Lil Double 0 | 27 | +130 |
+| 6 | Freddie Gibbs | 25 | +1 |
+| 7 | The Alchemist | 24 | +2 |
+| 8 | Gunna | 21 | -7 |
+| 9 | Metro Boomin | 19 | -3 |
+| 10 | Kanye West | 18 | +14 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | Shot Callin - YoungBoy Never Broke Again | 4 | NEW |
-| 2 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 4 | +49 |
-| 3 | 007 - Lil Double 0 | 4 | NEW |
-| 4 | G.I.H.F. - Rylo Rodriguez | 4 | NEW |
-| 5 | U Sellin Dope (with Future) - Lil Double 0 | 3 | NEW |
-| 6 | All Falls Down - Kanye West | 3 | NEW |
-| 7 | scapegoats - Baby Keem | 3 | NEW |
-| 8 | Livin' - Lil Double 0 | 3 | NEW |
-| 9 | Open Air - Pusha T | 3 | NEW |
-| 10 | Blue Glass - Jae Skeese | 2 | NEW |
+| 2 | Raindrops (Insane) [with Travis Scott] - Metro Boomin | 4 | +25 |
+| 3 | No Rapper - Lil Double 0 | 4 | NEW |
+| 4 | 007 - Lil Double 0 | 4 | NEW |
+| 5 | G.I.H.F. - Rylo Rodriguez | 4 | NEW |
+| 6 | U Sellin Dope (with Future) - Lil Double 0 | 3 | NEW |
+| 7 | All Falls Down - Kanye West | 3 | NEW |
+| 8 | scapegoats - Baby Keem | 3 | NEW |
+| 9 | Livin' - Lil Double 0 | 3 | NEW |
+| 10 | Open Air - Pusha T | 3 | NEW |
 
 ## Discovery
-36% of plays were songs not in your log before this week.
+37% of plays were songs not in your log before this week.
 New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Smokey Robinson (2), Zona Man (1), RISSA (1), Really Doe (1), Rayven Tyler (1), Mina Wavii (1), Jay Rock (1)
 
 ## On repeat (3+ plays)
 - Shot Callin - YoungBoy Never Broke Again - 4x
 - Raindrops (Insane) [with Travis Scott] - Metro Boomin - 4x
+- No Rapper - Lil Double 0 - 4x
 - 007 - Lil Double 0 - 4x
 - G.I.H.F. - Rylo Rodriguez - 4x
 - U Sellin Dope (with Future) - Lil Double 0 - 3x
@@ -58,13 +59,13 @@ New artists: Jamilah Barry (3), Shots Almigh (2), Faith Evans (2), Smokey Robins
 ## When you listen
 ```
 Late night (12am-5am)  ███████████ 89
-Morning (5am-12pm)     ████████████████████ 154
-Afternoon (12pm-5pm)   ████████████████████ 156
-Evening (5pm-9pm)      ██████████████ 111
-Night (9pm-12am)       ███████████ 86
+Morning (5am-12pm)     ██████████████████ 155
+Afternoon (12pm-5pm)   ████████████████████ 169
+Evening (5pm-9pm)      █████████████ 111
+Night (9pm-12am)       ██████████ 86
 
 Mon                    ████████████████████ 131
-Tue                    ███████████ 72
+Tue                    █████████████ 86
 Wed                    █████████ 59
 Thu                    ███████████████ 97
 Fri                    ████████████████████ 129
@@ -74,16 +75,16 @@ Sun                    ██████████████ 89
 
 ## Streaks
 - Veeze: 18 days in a row
+- Gunna: 11 days in a row
+- Future: 11 days in a row
 - Lil Durk: 11 days in a row
-- Gunna: 10 days in a row
-- Future: 10 days in a row
 - Lil Baby: 9 days in a row
 
 ## Eras
-1970s: 1, 1990s: 19, 2000s: 33, 2010s: 169, 2020s: 374
+1970s: 1, 1990s: 19, 2000s: 33, 2010s: 170, 2020s: 387
 
 ## How you listen
-Played from: other 582, album 12, playlist 2
+Played from: other 596, album 12, playlist 2
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 3797 plays recorded total._
+_Log started 2026-10-26 · 3811 plays recorded total._
