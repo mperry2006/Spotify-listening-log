@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T21:29-05:00",
+  "generated_at": "2026-12-23T05:14-05:00",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-22"
+    "start": "2026-12-16",
+    "end": "2026-12-23"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3830,
+  "total_plays_logged": 3880,
   "this_week": {
-    "plays": 605,
-    "minutes": 2002,
-    "unique_tracks": 514,
-    "unique_artists": 232
+    "plays": 629,
+    "minutes": 2104,
+    "unique_tracks": 533,
+    "unique_artists": 240
   },
   "last_week": {
-    "plays": 225,
-    "minutes": 701
+    "plays": 251,
+    "minutes": 785
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 44,
-      "last_week_plays": 12,
+      "plays": 47,
+      "last_week_plays": 15,
       "change": "+3"
     },
     {
       "rank": 2,
       "name": "J. Cole",
-      "plays": 33,
-      "last_week_plays": 7,
-      "change": "+12"
+      "plays": 39,
+      "last_week_plays": 9,
+      "change": "+9"
     },
     {
       "rank": 3,
-      "name": "Future",
+      "name": "Freddie Gibbs",
       "plays": 27,
-      "last_week_plays": 13,
-      "change": "="
+      "last_week_plays": 12,
+      "change": "+2"
     },
     {
       "rank": 4,
-      "name": "Lil Double 0",
+      "name": "Travis Scott",
       "plays": 27,
-      "last_week_plays": 1,
-      "change": "+126"
+      "last_week_plays": 5,
+      "change": "+20"
     },
     {
       "rank": 5,
-      "name": "Freddie Gibbs",
+      "name": "Lil Double 0",
       "plays": 26,
-      "last_week_plays": 10,
-      "change": "+1"
+      "last_week_plays": 2,
+      "change": "+63"
     },
     {
       "rank": 6,
-      "name": "Travis Scott",
-      "plays": 26,
-      "last_week_plays": 5,
-      "change": "+16"
+      "name": "Future",
+      "plays": 24,
+      "last_week_plays": 17,
+      "change": "-4"
     },
     {
       "rank": 7,
       "name": "The Alchemist",
-      "plays": 24,
-      "last_week_plays": 9,
-      "change": "="
+      "plays": 23,
+      "last_week_plays": 11,
+      "change": "-1"
     },
     {
       "rank": 8,
-      "name": "Gunna",
-      "plays": 21,
-      "last_week_plays": 15,
-      "change": "-7"
+      "name": "Kanye West",
+      "plays": 20,
+      "last_week_plays": 5,
+      "change": "+17"
     },
     {
       "rank": 9,
-      "name": "Kanye West",
-      "plays": 20,
-      "last_week_plays": 4,
-      "change": "+19"
+      "name": "Gunna",
+      "plays": 19,
+      "last_week_plays": 19,
+      "change": "-8"
     },
     {
       "rank": 10,
-      "name": "Metro Boomin",
+      "name": "Kendrick Lamar",
       "plays": 17,
-      "last_week_plays": 9,
-      "change": "-1"
+      "last_week_plays": 1,
+      "change": "+91"
     }
   ],
   "top_tracks": [
@@ -225,6 +225,14 @@
         "plays": 2
       },
       {
+        "name": "Rae Khalil",
+        "plays": 2
+      },
+      {
+        "name": "Yungeen Ace",
+        "plays": 2
+      },
+      {
         "name": "RISSA",
         "plays": 1
       },
@@ -242,14 +250,6 @@
       },
       {
         "name": "Jay Rock",
-        "plays": 1
-      },
-      {
-        "name": "Olivia Dean",
-        "plays": 1
-      },
-      {
-        "name": "Lucky Daye",
         "plays": 1
       }
     ],
@@ -299,16 +299,16 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 89,
-    "Morning (5am-12pm)": 155,
+    "Late night (12am-5am)": 134,
+    "Morning (5am-12pm)": 160,
     "Afternoon (12pm-5pm)": 169,
     "Evening (5pm-9pm)": 112,
-    "Night (9pm-12am)": 80
+    "Night (9pm-12am)": 54
   },
   "day_of_week": {
     "Mon": 131,
-    "Tue": 81,
-    "Wed": 59,
+    "Tue": 55,
+    "Wed": 109,
     "Thu": 97,
     "Fri": 129,
     "Sat": 19,
@@ -322,15 +322,15 @@
     },
     {
       "artist": "Lil Durk",
-      "days": 12
+      "days": 13
     },
     {
       "artist": "Gunna",
-      "days": 11
+      "days": 12
     },
     {
       "artist": "Future",
-      "days": 11
+      "days": 12
     },
     {
       "artist": "Lil Baby",
@@ -339,14 +339,14 @@
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 20,
-    "2000s": 34,
-    "2010s": 168,
-    "2020s": 382
+    "1990s": 19,
+    "2000s": 35,
+    "2010s": 187,
+    "2020s": 387
   },
   "listening_style": {
     "played_from": {
-      "other": 591,
+      "other": 615,
       "album": 12,
       "playlist": 2
     },
