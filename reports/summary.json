@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T18:05-05:00",
+  "generated_at": "2026-12-23T22:21-05:00",
   "window": {
     "start": "2026-12-16",
     "end": "2026-12-23"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3949,
+  "total_plays_logged": 3959,
   "this_week": {
-    "plays": 669,
-    "minutes": 2241,
-    "unique_tracks": 565,
-    "unique_artists": 253
+    "plays": 654,
+    "minutes": 2193,
+    "unique_tracks": 557,
+    "unique_artists": 252
   },
   "last_week": {
-    "plays": 236,
-    "minutes": 740
+    "plays": 253,
+    "minutes": 793
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 54,
-      "last_week_plays": 17,
+      "plays": 52,
+      "last_week_plays": 19,
       "change": "+1"
     },
     {
       "rank": 2,
       "name": "J. Cole",
-      "plays": 40,
+      "plays": 39,
       "last_week_plays": 8,
-      "change": "+9"
+      "change": "+12"
     },
     {
       "rank": 3,
       "name": "Freddie Gibbs",
       "plays": 29,
-      "last_week_plays": 12,
-      "change": "+2"
+      "last_week_plays": 13,
+      "change": "+3"
     },
     {
       "rank": 4,
-      "name": "Lil Double 0",
-      "plays": 28,
-      "last_week_plays": 2,
-      "change": "+62"
-    },
-    {
-      "rank": 5,
       "name": "Travis Scott",
       "plays": 28,
       "last_week_plays": 4,
-      "change": "+23"
+      "change": "+25"
+    },
+    {
+      "rank": 5,
+      "name": "Lil Double 0",
+      "plays": 27,
+      "last_week_plays": 3,
+      "change": "+36"
     },
     {
       "rank": 6,
-      "name": "Future",
-      "plays": 26,
-      "last_week_plays": 15,
-      "change": "-2"
+      "name": "The Alchemist",
+      "plays": 25,
+      "last_week_plays": 11,
+      "change": "+3"
     },
     {
       "rank": 7,
-      "name": "The Alchemist",
-      "plays": 26,
-      "last_week_plays": 10,
-      "change": "+1"
+      "name": "Future",
+      "plays": 25,
+      "last_week_plays": 16,
+      "change": "-3"
     },
     {
       "rank": 8,
-      "name": "Kanye West",
+      "name": "Gunna",
       "plays": 21,
-      "last_week_plays": 5,
-      "change": "+13"
+      "last_week_plays": 19,
+      "change": "-7"
     },
     {
       "rank": 9,
-      "name": "Gunna",
-      "plays": 21,
-      "last_week_plays": 20,
-      "change": "-8"
+      "name": "Kanye West",
+      "plays": 19,
+      "last_week_plays": 5,
+      "change": "+16"
     },
     {
       "rank": 10,
       "name": "Metro Boomin",
       "plays": 17,
       "last_week_plays": 9,
-      "change": "="
+      "change": "+3"
     }
   ],
   "top_tracks": [
@@ -175,51 +175,43 @@
     },
     {
       "rank": 6,
-      "name": "U Sellin Dope (with Future) - Lil Double 0",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 7,
-      "name": "Won't Be Late (feat. Drake) - Swae Lee",
-      "plays": 3,
-      "last_week_plays": 2,
-      "change": "+6"
-    },
-    {
-      "rank": 8,
       "name": "All Falls Down - Kanye West",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "scapegoats - Baby Keem",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "name": "Shot Callin - YoungBoy Never Broke Again",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+191"
+      "change": "+187"
+    },
+    {
+      "rank": 9,
+      "name": "Shit Crazy (feat. BIG30) - Gucci Mane",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Open Air - Pusha T",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "Jamilah Barry",
-        "plays": 3
-      },
-      {
-        "name": "Really Doe",
-        "plays": 2
-      },
       {
         "name": "Faith Evans",
         "plays": 2
@@ -237,10 +229,6 @@
         "plays": 2
       },
       {
-        "name": "RISSA",
-        "plays": 1
-      },
-      {
         "name": "Rayven Tyler",
         "plays": 1
       },
@@ -251,9 +239,21 @@
       {
         "name": "Jay Rock",
         "plays": 1
+      },
+      {
+        "name": "Olivia Dean",
+        "plays": 1
+      },
+      {
+        "name": "Lucky Daye",
+        "plays": 1
+      },
+      {
+        "name": "Erykah Badu",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 37,
+    "plays_of_new_tracks_pct": 36,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -278,14 +278,6 @@
       "plays": 4
     },
     {
-      "track": "U Sellin Dope (with Future) - Lil Double 0",
-      "plays": 3
-    },
-    {
-      "track": "Won't Be Late (feat. Drake) - Swae Lee",
-      "plays": 3
-    },
-    {
       "track": "All Falls Down - Kanye West",
       "plays": 3
     },
@@ -296,19 +288,27 @@
     {
       "track": "Shot Callin - YoungBoy Never Broke Again",
       "plays": 3
+    },
+    {
+      "track": "Shit Crazy (feat. BIG30) - Gucci Mane",
+      "plays": 3
+    },
+    {
+      "track": "Open Air - Pusha T",
+      "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 134,
     "Morning (5am-12pm)": 191,
     "Afternoon (12pm-5pm)": 178,
-    "Evening (5pm-9pm)": 112,
+    "Evening (5pm-9pm)": 97,
     "Night (9pm-12am)": 54
   },
   "day_of_week": {
     "Mon": 131,
     "Tue": 55,
-    "Wed": 149,
+    "Wed": 134,
     "Thu": 97,
     "Fri": 129,
     "Sat": 19,
@@ -340,13 +340,13 @@
   "release_eras": {
     "1970s": 1,
     "1990s": 23,
-    "2000s": 38,
-    "2010s": 202,
-    "2020s": 405
+    "2000s": 36,
+    "2010s": 200,
+    "2020s": 394
   },
   "listening_style": {
     "played_from": {
-      "other": 655,
+      "other": 640,
       "album": 12,
       "playlist": 2
     },
@@ -358,23 +358,23 @@
         "Drake",
         "J. Cole",
         "Future",
-        "Gunna",
-        "Freddie Gibbs",
         "Westside Gunn",
         "Lil Double 0",
         "Curren$y",
+        "Freddie Gibbs",
+        "Kanye West",
         "Lil Baby",
-        "Kanye West"
+        "Gunna"
       ]
     },
     "medium_term": {
       "artists": [
         "J. Cole",
-        "Future",
         "Drake",
+        "Future",
         "Westside Gunn",
-        "Lil Baby",
         "Curren$y",
+        "Lil Baby",
         "LUCKI",
         "Gunna",
         "Freddie Gibbs",
