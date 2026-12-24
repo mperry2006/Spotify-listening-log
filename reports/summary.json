@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-23T22:21-05:00",
+  "generated_at": "2026-12-24T06:35-05:00",
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-23"
+    "start": "2026-12-17",
+    "end": "2026-12-24"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3959,
+  "total_plays_logged": 3965,
   "this_week": {
-    "plays": 654,
-    "minutes": 2193,
-    "unique_tracks": 557,
-    "unique_artists": 252
+    "plays": 638,
+    "minutes": 2136,
+    "unique_tracks": 548,
+    "unique_artists": 249
   },
   "last_week": {
-    "plays": 253,
-    "minutes": 793
+    "plays": 274,
+    "minutes": 866
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 1,
-    "skipped_plays": 6,
+    "skipped_plays": 7,
     "most_skipped_tracks": [
       {
         "track": "FUNCTION - BIG30",
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 52,
-      "last_week_plays": 19,
-      "change": "+1"
+      "plays": 50,
+      "last_week_plays": 21,
+      "change": "="
     },
     {
       "rank": 2,
       "name": "J. Cole",
-      "plays": 39,
-      "last_week_plays": 8,
-      "change": "+12"
+      "plays": 38,
+      "last_week_plays": 9,
+      "change": "+9"
     },
     {
       "rank": 3,
       "name": "Freddie Gibbs",
-      "plays": 29,
-      "last_week_plays": 13,
-      "change": "+3"
+      "plays": 28,
+      "last_week_plays": 14,
+      "change": "+2"
     },
     {
       "rank": 4,
-      "name": "Travis Scott",
-      "plays": 28,
-      "last_week_plays": 4,
-      "change": "+25"
-    },
-    {
-      "rank": 5,
       "name": "Lil Double 0",
       "plays": 27,
       "last_week_plays": 3,
-      "change": "+36"
+      "change": "+41"
+    },
+    {
+      "rank": 5,
+      "name": "Travis Scott",
+      "plays": 26,
+      "last_week_plays": 6,
+      "change": "+16"
     },
     {
       "rank": 6,
-      "name": "The Alchemist",
-      "plays": 25,
-      "last_week_plays": 11,
-      "change": "+3"
-    },
-    {
-      "rank": 7,
       "name": "Future",
       "plays": 25,
       "last_week_plays": 16,
-      "change": "-3"
+      "change": "-2"
+    },
+    {
+      "rank": 7,
+      "name": "The Alchemist",
+      "plays": 24,
+      "last_week_plays": 12,
+      "change": "+1"
     },
     {
       "rank": 8,
       "name": "Gunna",
       "plays": 21,
-      "last_week_plays": 19,
-      "change": "-7"
+      "last_week_plays": 20,
+      "change": "-6"
     },
     {
       "rank": 9,
       "name": "Kanye West",
-      "plays": 19,
-      "last_week_plays": 5,
-      "change": "+16"
+      "plays": 18,
+      "last_week_plays": 6,
+      "change": "+14"
     },
     {
       "rank": 10,
       "name": "Metro Boomin",
-      "plays": 17,
-      "last_week_plays": 9,
-      "change": "+3"
+      "plays": 16,
+      "last_week_plays": 10,
+      "change": "="
     }
   ],
   "top_tracks": [
@@ -147,66 +147,66 @@
     },
     {
       "rank": 2,
-      "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
-      "plays": 4,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 3,
       "name": "Livin' - Lil Double 0",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "No Rapper - Lil Double 0",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "007 - Lil Double 0",
       "plays": 4,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 6,
-      "name": "All Falls Down - Kanye West",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "name": "scapegoats - Baby Keem",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "name": "Shot Callin - YoungBoy Never Broke Again",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+187"
+      "change": "+189"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "Shit Crazy (feat. BIG30) - Gucci Mane",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+228"
+    },
+    {
+      "rank": 9,
       "name": "Open Air - Pusha T",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Eternal Light - Free Nationals",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+120"
     }
   ],
   "dropped_off": [],
@@ -229,10 +229,6 @@
         "plays": 2
       },
       {
-        "name": "Rayven Tyler",
-        "plays": 1
-      },
-      {
         "name": "Mina Wavii",
         "plays": 1
       },
@@ -251,19 +247,19 @@
       {
         "name": "Erykah Badu",
         "plays": 1
+      },
+      {
+        "name": "Gloria Carter",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 36,
+    "plays_of_new_tracks_pct": 37,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
       "plays": 5
-    },
-    {
-      "track": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
-      "plays": 4
     },
     {
       "track": "Livin' - Lil Double 0",
@@ -278,10 +274,6 @@
       "plays": 4
     },
     {
-      "track": "All Falls Down - Kanye West",
-      "plays": 3
-    },
-    {
       "track": "scapegoats - Baby Keem",
       "plays": 3
     },
@@ -294,22 +286,30 @@
       "plays": 3
     },
     {
+      "track": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
+      "plays": 3
+    },
+    {
       "track": "Open Air - Pusha T",
+      "plays": 3
+    },
+    {
+      "track": "Eternal Light - Free Nationals",
       "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 134,
-    "Morning (5am-12pm)": 191,
+    "Late night (12am-5am)": 126,
+    "Morning (5am-12pm)": 185,
     "Afternoon (12pm-5pm)": 178,
     "Evening (5pm-9pm)": 97,
-    "Night (9pm-12am)": 54
+    "Night (9pm-12am)": 52
   },
   "day_of_week": {
     "Mon": 131,
     "Tue": 55,
-    "Wed": 134,
-    "Thu": 97,
+    "Wed": 132,
+    "Thu": 83,
     "Fri": 129,
     "Sat": 19,
     "Sun": 89
@@ -339,14 +339,14 @@
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 23,
-    "2000s": 36,
-    "2010s": 200,
-    "2020s": 394
+    "1990s": 22,
+    "2000s": 35,
+    "2010s": 195,
+    "2020s": 385
   },
   "listening_style": {
     "played_from": {
-      "other": 640,
+      "other": 624,
       "album": 12,
       "playlist": 2
     },
