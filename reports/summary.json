@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T01:14-05:00",
+  "generated_at": "2026-12-25T09:00-05:00",
   "window": {
     "start": "2026-12-18",
     "end": "2026-12-25"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4036,
+  "total_plays_logged": 4086,
   "this_week": {
-    "plays": 610,
-    "minutes": 2058,
-    "unique_tracks": 531,
-    "unique_artists": 248
+    "plays": 660,
+    "minutes": 2265,
+    "unique_tracks": 581,
+    "unique_artists": 266
   },
   "last_week": {
     "plays": 349,
@@ -89,36 +89,36 @@
     },
     {
       "rank": 4,
-      "name": "Gunna",
+      "name": "Future",
       "plays": 25,
-      "last_week_plays": 19,
-      "change": "="
+      "last_week_plays": 20,
+      "change": "-1"
     },
     {
       "rank": 5,
-      "name": "The Alchemist",
+      "name": "Gunna",
       "plays": 25,
-      "last_week_plays": 12,
-      "change": "+4"
+      "last_week_plays": 19,
+      "change": "-1"
     },
     {
       "rank": 6,
-      "name": "Future",
-      "plays": 24,
-      "last_week_plays": 20,
-      "change": "-3"
+      "name": "The Alchemist",
+      "plays": 25,
+      "last_week_plays": 12,
+      "change": "+3"
     },
     {
       "rank": 7,
       "name": "Travis Scott",
-      "plays": 23,
+      "plays": 24,
       "last_week_plays": 9,
       "change": "+8"
     },
     {
       "rank": 8,
       "name": "Kanye West",
-      "plays": 18,
+      "plays": 22,
       "last_week_plays": 7,
       "change": "+15"
     },
@@ -213,6 +213,10 @@
   "discovery": {
     "new_artists": [
       {
+        "name": "Avenoir",
+        "plays": 6
+      },
+      {
         "name": "Faith Evans",
         "plays": 2
       },
@@ -247,13 +251,9 @@
       {
         "name": "Gloria Carter",
         "plays": 1
-      },
-      {
-        "name": "Ab Liva",
-        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 34,
+    "plays_of_new_tracks_pct": 38,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -296,7 +296,7 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 119,
-    "Morning (5am-12pm)": 173,
+    "Morning (5am-12pm)": 223,
     "Afternoon (12pm-5pm)": 172,
     "Evening (5pm-9pm)": 111,
     "Night (9pm-12am)": 35
@@ -306,15 +306,19 @@
     "Tue": 55,
     "Wed": 133,
     "Thu": 61,
-    "Fri": 122,
+    "Fri": 172,
     "Sat": 19,
     "Sun": 89
   },
-  "busiest_day": "Wed",
+  "busiest_day": "Fri",
   "streaks": [
     {
       "artist": "Veeze",
       "days": 20
+    },
+    {
+      "artist": "Future",
+      "days": 14
     },
     {
       "artist": "Lil Durk",
@@ -325,10 +329,6 @@
       "days": 13
     },
     {
-      "artist": "Future",
-      "days": 13
-    },
-    {
       "artist": "Lil Baby",
       "days": 11
     }
@@ -336,13 +336,13 @@
   "release_eras": {
     "1970s": 1,
     "1990s": 18,
-    "2000s": 32,
-    "2010s": 206,
-    "2020s": 353
+    "2000s": 34,
+    "2010s": 237,
+    "2020s": 370
   },
   "listening_style": {
     "played_from": {
-      "other": 608,
+      "other": 658,
       "playlist": 2
     },
     "full_album_sessions": 0
