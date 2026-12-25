@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T18:30-05:00",
+  "generated_at": "2026-12-25T01:14-05:00",
   "window": {
-    "start": "2026-12-17",
-    "end": "2026-12-24"
+    "start": "2026-12-18",
+    "end": "2026-12-25"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 3991,
+  "total_plays_logged": 4036,
   "this_week": {
-    "plays": 606,
-    "minutes": 2046,
-    "unique_tracks": 527,
-    "unique_artists": 250
+    "plays": 610,
+    "minutes": 2058,
+    "unique_tracks": 531,
+    "unique_artists": 248
   },
   "last_week": {
-    "plays": 308,
-    "minutes": 969
+    "plays": 349,
+    "minutes": 1108
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,142 +69,142 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 44,
-      "last_week_plays": 26,
+      "plays": 42,
+      "last_week_plays": 30,
       "change": "="
     },
     {
       "rank": 2,
       "name": "J. Cole",
-      "plays": 35,
-      "last_week_plays": 10,
-      "change": "+11"
+      "plays": 36,
+      "last_week_plays": 12,
+      "change": "+9"
     },
     {
       "rank": 3,
       "name": "Freddie Gibbs",
       "plays": 29,
-      "last_week_plays": 12,
-      "change": "+4"
+      "last_week_plays": 13,
+      "change": "+5"
     },
     {
       "rank": 4,
-      "name": "Travis Scott",
+      "name": "Gunna",
       "plays": 25,
-      "last_week_plays": 7,
-      "change": "+16"
+      "last_week_plays": 19,
+      "change": "="
     },
     {
       "rank": 5,
       "name": "The Alchemist",
       "plays": 25,
-      "last_week_plays": 11,
-      "change": "+5"
+      "last_week_plays": 12,
+      "change": "+4"
     },
     {
       "rank": 6,
       "name": "Future",
       "plays": 24,
-      "last_week_plays": 18,
+      "last_week_plays": 20,
       "change": "-3"
     },
     {
       "rank": 7,
-      "name": "Gunna",
+      "name": "Travis Scott",
       "plays": 23,
-      "last_week_plays": 17,
-      "change": "-3"
+      "last_week_plays": 9,
+      "change": "+8"
     },
     {
       "rank": 8,
       "name": "Kanye West",
       "plays": 18,
       "last_week_plays": 7,
-      "change": "+14"
+      "change": "+15"
     },
     {
       "rank": 9,
       "name": "Metro Boomin",
       "plays": 17,
-      "last_week_plays": 10,
+      "last_week_plays": 11,
       "change": "+3"
     },
     {
       "rank": 10,
-      "name": "Lil Durk",
+      "name": "Kendrick Lamar",
       "plays": 16,
-      "last_week_plays": 11,
-      "change": "-2"
+      "last_week_plays": 5,
+      "change": "+18"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 5,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "plays": 4,
+      "last_week_plays": 1,
+      "change": "+283"
     },
     {
       "rank": 2,
       "name": "No Rapper - Lil Double 0",
       "plays": 4,
       "last_week_plays": 1,
-      "change": "+246"
+      "change": "+247"
     },
     {
       "rank": 3,
-      "name": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+217"
-    },
-    {
-      "rank": 4,
-      "name": "U Sellin Dope (with Future) - Lil Double 0",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+195"
-    },
-    {
-      "rank": 5,
-      "name": "007 - Lil Double 0",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+248"
-    },
-    {
-      "rank": 6,
       "name": "Open Air - Pusha T",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 4,
       "name": "Eternal Light - Free Nationals",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+108"
+      "change": "+118"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "name": "Spit Propane (feat. Gunna) - Offset",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "name": "Flashing Lights - Kanye West",
       "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 8,
+      "name": "Home Soon - J. Cole",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "Walk It Off - Freddie Gibbs",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "MJ (feat. Quezz Ruthless) - Big Scarr",
+      "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     }
@@ -229,10 +229,6 @@
         "plays": 2
       },
       {
-        "name": "Mina Wavii",
-        "plays": 1
-      },
-      {
         "name": "Jay Rock",
         "plays": 1
       },
@@ -251,6 +247,10 @@
       {
         "name": "Gloria Carter",
         "plays": 1
+      },
+      {
+        "name": "Ab Liva",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 34,
@@ -259,23 +259,11 @@
   "on_repeat": [
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 5
+      "plays": 4
     },
     {
       "track": "No Rapper - Lil Double 0",
       "plays": 4
-    },
-    {
-      "track": "Raindrops (Insane) [with Travis Scott] - Metro Boomin",
-      "plays": 3
-    },
-    {
-      "track": "U Sellin Dope (with Future) - Lil Double 0",
-      "plays": 3
-    },
-    {
-      "track": "007 - Lil Double 0",
-      "plays": 3
     },
     {
       "track": "Open Air - Pusha T",
@@ -296,21 +284,29 @@
     {
       "track": "Flashing Lights - Kanye West",
       "plays": 3
+    },
+    {
+      "track": "Home Soon - J. Cole",
+      "plays": 3
+    },
+    {
+      "track": "Walk It Off - Freddie Gibbs",
+      "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 126,
+    "Late night (12am-5am)": 119,
     "Morning (5am-12pm)": 173,
-    "Afternoon (12pm-5pm)": 171,
-    "Evening (5pm-9pm)": 83,
-    "Night (9pm-12am)": 53
+    "Afternoon (12pm-5pm)": 172,
+    "Evening (5pm-9pm)": 111,
+    "Night (9pm-12am)": 35
   },
   "day_of_week": {
     "Mon": 131,
     "Tue": 55,
     "Wed": 133,
-    "Thu": 50,
-    "Fri": 129,
+    "Thu": 61,
+    "Fri": 122,
     "Sat": 19,
     "Sun": 89
   },
@@ -318,7 +314,7 @@
   "streaks": [
     {
       "artist": "Veeze",
-      "days": 19
+      "days": 20
     },
     {
       "artist": "Lil Durk",
@@ -339,14 +335,14 @@
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 20,
-    "2000s": 34,
-    "2010s": 192,
-    "2020s": 359
+    "1990s": 18,
+    "2000s": 32,
+    "2010s": 206,
+    "2020s": 353
   },
   "listening_style": {
     "played_from": {
-      "other": 604,
+      "other": 608,
       "playlist": 2
     },
     "full_album_sessions": 0
@@ -356,12 +352,12 @@
       "artists": [
         "Drake",
         "J. Cole",
+        "Freddie Gibbs",
         "Future",
         "Westside Gunn",
         "Lil Double 0",
-        "Curren$y",
-        "Freddie Gibbs",
         "Kanye West",
+        "Curren$y",
         "Lil Baby",
         "Gunna"
       ]
