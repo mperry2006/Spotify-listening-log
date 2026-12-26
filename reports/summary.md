@@ -1,7 +1,7 @@
 # Listening Report
-**2026-12-19 to 2026-12-26** · updated 2026-12-26 01:01 ET
+**2026-12-19 to 2026-12-26** · updated 2026-12-26 08:16 ET
 
-**570 plays** (+145 vs last week) · **1952 minutes** · 250 artists · 513 songs
+**571 plays** (+146 vs last week) · **1955 minutes** · 250 artists · 514 songs
 
 _Counting real listens only. 8 skips left out (1% skip rate)._
 
@@ -55,7 +55,7 @@ New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Olivia Dean (1), Luck
 ```
 Late night (12am-5am)  ████████████ 119
 Morning (5am-12pm)     ████████████████████ 192
-Afternoon (12pm-5pm)   ██████████████████ 177
+Afternoon (12pm-5pm)   ███████████████████ 178
 Evening (5pm-9pm)      ████████ 72
 Night (9pm-12am)       █ 10
 
@@ -63,7 +63,7 @@ Mon                    ███████████████████
 Tue                    ████████ 55
 Wed                    ████████████████████ 133
 Thu                    █████████ 61
-Fri                    ████████████ 82
+Fri                    ████████████ 83
 Sat                    ███ 19
 Sun                    █████████████ 89
 ```
@@ -76,10 +76,10 @@ Sun                    █████████████ 89
 - Freddie Gibbs: 8 days in a row
 
 ## Eras
-1970s: 1, 1990s: 16, 2000s: 24, 2010s: 207, 2020s: 322
+1970s: 1, 1990s: 16, 2000s: 24, 2010s: 208, 2020s: 322
 
 ## How you listen
-Played from: other 549, playlist 21
+Played from: other 549, playlist 22
 Full-album sessions (4+ tracks in a row): 0
 
-_Log started 2026-10-26 · 4112 plays recorded total._
+_Log started 2026-10-26 · 4113 plays recorded total._

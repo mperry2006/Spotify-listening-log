@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T01:01-05:00",
+  "generated_at": "2026-12-26T08:16-05:00",
   "window": {
     "start": "2026-12-19",
     "end": "2026-12-26"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4112,
+  "total_plays_logged": 4113,
   "this_week": {
-    "plays": 570,
-    "minutes": 1952,
-    "unique_tracks": 513,
+    "plays": 571,
+    "minutes": 1955,
+    "unique_tracks": 514,
     "unique_artists": 250
   },
   "last_week": {
@@ -281,7 +281,7 @@
   "time_of_day": {
     "Late night (12am-5am)": 119,
     "Morning (5am-12pm)": 192,
-    "Afternoon (12pm-5pm)": 177,
+    "Afternoon (12pm-5pm)": 178,
     "Evening (5pm-9pm)": 72,
     "Night (9pm-12am)": 10
   },
@@ -290,7 +290,7 @@
     "Tue": 55,
     "Wed": 133,
     "Thu": 61,
-    "Fri": 82,
+    "Fri": 83,
     "Sat": 19,
     "Sun": 89
   },
@@ -321,13 +321,13 @@
     "1970s": 1,
     "1990s": 16,
     "2000s": 24,
-    "2010s": 207,
+    "2010s": 208,
     "2020s": 322
   },
   "listening_style": {
     "played_from": {
       "other": 549,
-      "playlist": 21
+      "playlist": 22
     },
     "full_album_sessions": 0
   },
