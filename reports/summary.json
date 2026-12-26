@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:54-05:00",
+  "generated_at": "2026-12-25T19:08-05:00",
   "window": {
     "start": "2026-12-18",
     "end": "2026-12-25"
@@ -7,14 +7,14 @@
   "log_since": "2026-10-26",
   "total_plays_logged": 4112,
   "this_week": {
-    "plays": 640,
-    "minutes": 2191,
-    "unique_tracks": 563,
-    "unique_artists": 260
+    "plays": 615,
+    "minutes": 2114,
+    "unique_tracks": 547,
+    "unique_artists": 259
   },
   "last_week": {
-    "plays": 373,
-    "minutes": 1184
+    "plays": 397,
+    "minutes": 1259
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 39,
-      "last_week_plays": 33,
+      "plays": 37,
+      "last_week_plays": 35,
       "change": "="
     },
     {
       "rank": 2,
       "name": "J. Cole",
-      "plays": 33,
-      "last_week_plays": 15,
-      "change": "+5"
+      "plays": 32,
+      "last_week_plays": 16,
+      "change": "+4"
     },
     {
       "rank": 3,
-      "name": "Freddie Gibbs",
-      "plays": 29,
-      "last_week_plays": 11,
-      "change": "+7"
-    },
-    {
-      "rank": 4,
       "name": "Future",
       "plays": 27,
       "last_week_plays": 21,
-      "change": "-2"
+      "change": "="
+    },
+    {
+      "rank": 4,
+      "name": "Freddie Gibbs",
+      "plays": 27,
+      "last_week_plays": 13,
+      "change": "+5"
     },
     {
       "rank": 5,
       "name": "The Alchemist",
-      "plays": 26,
-      "last_week_plays": 9,
-      "change": "+10"
+      "plays": 24,
+      "last_week_plays": 11,
+      "change": "+7"
     },
     {
       "rank": 6,
       "name": "Gunna",
-      "plays": 25,
-      "last_week_plays": 20,
-      "change": "-2"
+      "plays": 22,
+      "last_week_plays": 23,
+      "change": "-4"
     },
     {
       "rank": 7,
       "name": "Travis Scott",
       "plays": 22,
       "last_week_plays": 10,
-      "change": "+7"
+      "change": "+9"
     },
     {
       "rank": 8,
       "name": "Kanye West",
-      "plays": 19,
-      "last_week_plays": 10,
-      "change": "+4"
+      "plays": 17,
+      "last_week_plays": 12,
+      "change": "+3"
     },
     {
       "rank": 9,
-      "name": "Lil Baby",
+      "name": "Kendrick Lamar",
       "plays": 15,
-      "last_week_plays": 9,
-      "change": "+9"
+      "last_week_plays": 6,
+      "change": "+17"
     },
     {
       "rank": 10,
-      "name": "Curren$y",
+      "name": "Young Thug",
       "plays": 15,
-      "last_week_plays": 7,
-      "change": "+13"
+      "last_week_plays": 19,
+      "change": "-5"
     }
   ],
   "top_tracks": [
@@ -150,7 +150,7 @@
       "name": "Eternal Light - Free Nationals",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+107"
+      "change": "+108"
     },
     {
       "rank": 3,
@@ -199,11 +199,11 @@
       "name": "G.I.H.F. - Rylo Rodriguez",
       "plays": 3,
       "last_week_plays": 3,
-      "change": "-2"
+      "change": "-3"
     },
     {
       "rank": 10,
-      "name": "Not A Rapper - 42 Dugg",
+      "name": "Body - Don Toliver",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -253,7 +253,7 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 37,
+    "plays_of_new_tracks_pct": 38,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -297,8 +297,8 @@
   "time_of_day": {
     "Late night (12am-5am)": 119,
     "Morning (5am-12pm)": 192,
-    "Afternoon (12pm-5pm)": 183,
-    "Evening (5pm-9pm)": 111,
+    "Afternoon (12pm-5pm)": 177,
+    "Evening (5pm-9pm)": 92,
     "Night (9pm-12am)": 35
   },
   "day_of_week": {
@@ -306,11 +306,11 @@
     "Tue": 55,
     "Wed": 133,
     "Thu": 61,
-    "Fri": 152,
+    "Fri": 127,
     "Sat": 19,
     "Sun": 89
   },
-  "busiest_day": "Fri",
+  "busiest_day": "Wed",
   "streaks": [
     {
       "artist": "Veeze",
@@ -335,14 +335,14 @@
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 18,
-    "2000s": 31,
-    "2010s": 226,
-    "2020s": 364
+    "1990s": 17,
+    "2000s": 29,
+    "2010s": 221,
+    "2020s": 347
   },
   "listening_style": {
     "played_from": {
-      "other": 619,
+      "other": 594,
       "playlist": 21
     },
     "full_album_sessions": 0
@@ -352,11 +352,11 @@
       "artists": [
         "Drake",
         "J. Cole",
-        "Freddie Gibbs",
         "Future",
-        "Westside Gunn",
-        "Lil Double 0",
+        "Freddie Gibbs",
         "Kanye West",
+        "Lil Double 0",
+        "Westside Gunn",
         "Curren$y",
         "Lil Baby",
         "Gunna"
