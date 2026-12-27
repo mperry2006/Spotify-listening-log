@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-26T16:57-05:00",
+  "generated_at": "2026-12-26T20:36-05:00",
   "window": {
     "start": "2026-12-19",
     "end": "2026-12-26"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4144,
+  "total_plays_logged": 4153,
   "this_week": {
-    "plays": 582,
-    "minutes": 1996,
-    "unique_tracks": 523,
-    "unique_artists": 252
+    "plays": 591,
+    "minutes": 2025,
+    "unique_tracks": 530,
+    "unique_artists": 253
   },
   "last_week": {
-    "plays": 428,
-    "minutes": 1378
+    "plays": 425,
+    "minutes": 1366
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,7 +69,7 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 37,
+      "plays": 38,
       "last_week_plays": 37,
       "change": "="
     },
@@ -82,31 +82,31 @@
     },
     {
       "rank": 3,
-      "name": "Freddie Gibbs",
-      "plays": 24,
-      "last_week_plays": 12,
-      "change": "+10"
+      "name": "Gunna",
+      "plays": 25,
+      "last_week_plays": 25,
+      "change": "="
     },
     {
       "rank": 4,
-      "name": "Future",
-      "plays": 23,
-      "last_week_plays": 25,
-      "change": "-2"
+      "name": "Freddie Gibbs",
+      "plays": 24,
+      "last_week_plays": 12,
+      "change": "+8"
     },
     {
       "rank": 5,
-      "name": "Gunna",
+      "name": "Future",
       "plays": 23,
       "last_week_plays": 25,
-      "change": "-2"
+      "change": "-3"
     },
     {
       "rank": 6,
       "name": "The Alchemist",
       "plays": 20,
       "last_week_plays": 13,
-      "change": "+6"
+      "change": "+5"
     },
     {
       "rank": 7,
@@ -124,17 +124,17 @@
     },
     {
       "rank": 9,
-      "name": "Kendrick Lamar",
-      "plays": 15,
-      "last_week_plays": 6,
-      "change": "+19"
+      "name": "Lil Baby",
+      "plays": 16,
+      "last_week_plays": 11,
+      "change": "+6"
     },
     {
       "rank": 10,
-      "name": "Lil Baby",
+      "name": "Kendrick Lamar",
       "plays": 15,
-      "last_week_plays": 11,
-      "change": "+6"
+      "last_week_plays": 6,
+      "change": "+18"
     }
   ],
   "top_tracks": [
@@ -171,7 +171,7 @@
       "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+323"
+      "change": "+320"
     },
     {
       "rank": 6,
@@ -285,8 +285,8 @@
   "time_of_day": {
     "Late night (12am-5am)": 119,
     "Morning (5am-12pm)": 192,
-    "Afternoon (12pm-5pm)": 189,
-    "Evening (5pm-9pm)": 72,
+    "Afternoon (12pm-5pm)": 190,
+    "Evening (5pm-9pm)": 80,
     "Night (9pm-12am)": 10
   },
   "day_of_week": {
@@ -295,7 +295,7 @@
     "Wed": 133,
     "Thu": 61,
     "Fri": 83,
-    "Sat": 30,
+    "Sat": 39,
     "Sun": 89
   },
   "busiest_day": "Wed",
@@ -325,12 +325,12 @@
     "1970s": 1,
     "1990s": 17,
     "2000s": 25,
-    "2010s": 211,
-    "2020s": 328
+    "2010s": 215,
+    "2020s": 333
   },
   "listening_style": {
     "played_from": {
-      "other": 560,
+      "other": 569,
       "playlist": 22
     },
     "full_album_sessions": 0

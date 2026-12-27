@@ -1,23 +1,23 @@
 # Listening Report
-**2026-12-19 to 2026-12-26** · updated 2026-12-26 16:57 ET
+**2026-12-19 to 2026-12-26** · updated 2026-12-26 20:36 ET
 
-**582 plays** (+154 vs last week) · **1996 minutes** · 252 artists · 523 songs
+**591 plays** (+166 vs last week) · **2025 minutes** · 253 artists · 530 songs
 
 _Counting real listens only. 9 skips left out (2% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 37 | = |
+| 1 | Drake | 38 | = |
 | 2 | J. Cole | 29 | +4 |
-| 3 | Freddie Gibbs | 24 | +10 |
-| 4 | Future | 23 | -2 |
-| 5 | Gunna | 23 | -2 |
-| 6 | The Alchemist | 20 | +6 |
+| 3 | Gunna | 25 | = |
+| 4 | Freddie Gibbs | 24 | +8 |
+| 5 | Future | 23 | -3 |
+| 6 | The Alchemist | 20 | +5 |
 | 7 | Young Thug | 19 | -2 |
 | 8 | Travis Scott | 18 | +2 |
-| 9 | Kendrick Lamar | 15 | +19 |
-| 10 | Lil Baby | 15 | +6 |
+| 9 | Lil Baby | 16 | +6 |
+| 10 | Kendrick Lamar | 15 | +18 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
@@ -26,7 +26,7 @@ _Counting real listens only. 9 skips left out (2% skip rate)._
 | 2 | Home Soon - J. Cole | 3 | NEW |
 | 3 | Lately - Gucci Mane | 3 | NEW |
 | 4 | Walk It Off - Freddie Gibbs | 3 | NEW |
-| 5 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +323 |
+| 5 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +320 |
 | 6 | No Rapper - Lil Double 0 | 3 | +36 |
 | 7 | Jet Black (feat. Brandy) - Anderson .Paak | 2 | NEW |
 | 8 | Do Not Disturb - Drake | 2 | NEW |
@@ -56,8 +56,8 @@ New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Olivia Dean (1), Luck
 ```
 Late night (12am-5am)  ████████████ 119
 Morning (5am-12pm)     ████████████████████ 192
-Afternoon (12pm-5pm)   ████████████████████ 189
-Evening (5pm-9pm)      ████████ 72
+Afternoon (12pm-5pm)   ████████████████████ 190
+Evening (5pm-9pm)      ████████ 80
 Night (9pm-12am)       █ 10
 
 Mon                    ████████████████████ 131
@@ -65,7 +65,7 @@ Tue                    ████████ 55
 Wed                    ████████████████████ 133
 Thu                    █████████ 61
 Fri                    ████████████ 83
-Sat                    █████ 30
+Sat                    ██████ 39
 Sun                    █████████████ 89
 ```
 
@@ -77,10 +77,10 @@ Sun                    █████████████ 89
 - Freddie Gibbs: 8 days in a row
 
 ## Eras
-1970s: 1, 1990s: 17, 2000s: 25, 2010s: 211, 2020s: 328
+1970s: 1, 1990s: 17, 2000s: 25, 2010s: 215, 2020s: 333
 
 ## How you listen
-Played from: other 560, playlist 22
+Played from: other 569, playlist 22
 Full-album sessions (4+ tracks in a row): 0
 
-_Log started 2026-10-26 · 4144 plays recorded total._
+_Log started 2026-10-26 · 4153 plays recorded total._
