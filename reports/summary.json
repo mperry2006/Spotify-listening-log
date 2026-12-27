@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T20:36-05:00",
+  "generated_at": "2026-12-27T03:55-05:00",
   "window": {
-    "start": "2026-12-19",
-    "end": "2026-12-26"
+    "start": "2026-12-20",
+    "end": "2026-12-27"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4153,
+  "total_plays_logged": 4175,
   "this_week": {
-    "plays": 591,
-    "minutes": 2025,
-    "unique_tracks": 530,
-    "unique_artists": 253
+    "plays": 610,
+    "minutes": 2090,
+    "unique_tracks": 546,
+    "unique_artists": 260
   },
   "last_week": {
     "plays": 425,
@@ -19,7 +19,7 @@
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 2,
-    "skipped_plays": 9,
+    "skipped_plays": 11,
     "most_skipped_tracks": [
       {
         "track": "Lights Off (feat. Gunna & Lil Durk) - Tay Keith",
@@ -82,66 +82,66 @@
     },
     {
       "rank": 3,
-      "name": "Gunna",
-      "plays": 25,
+      "name": "Future",
+      "plays": 26,
       "last_week_plays": 25,
-      "change": "="
+      "change": "-1"
     },
     {
       "rank": 4,
-      "name": "Freddie Gibbs",
-      "plays": 24,
-      "last_week_plays": 12,
-      "change": "+8"
+      "name": "Gunna",
+      "plays": 26,
+      "last_week_plays": 25,
+      "change": "-1"
     },
     {
       "rank": 5,
-      "name": "Future",
-      "plays": 23,
-      "last_week_plays": 25,
-      "change": "-3"
+      "name": "Freddie Gibbs",
+      "plays": 24,
+      "last_week_plays": 12,
+      "change": "+7"
     },
     {
       "rank": 6,
-      "name": "The Alchemist",
+      "name": "Young Thug",
       "plays": 20,
-      "last_week_plays": 13,
-      "change": "+5"
+      "last_week_plays": 18,
+      "change": "-1"
     },
     {
       "rank": 7,
-      "name": "Young Thug",
+      "name": "The Alchemist",
       "plays": 19,
-      "last_week_plays": 18,
-      "change": "-2"
+      "last_week_plays": 14,
+      "change": "+4"
     },
     {
       "rank": 8,
       "name": "Travis Scott",
-      "plays": 18,
+      "plays": 19,
       "last_week_plays": 15,
       "change": "+2"
     },
     {
       "rank": 9,
       "name": "Lil Baby",
-      "plays": 16,
+      "plays": 17,
       "last_week_plays": 11,
-      "change": "+6"
+      "change": "+5"
     },
     {
       "rank": 10,
-      "name": "Kendrick Lamar",
-      "plays": 15,
-      "last_week_plays": 6,
-      "change": "+18"
+      "name": "The Weeknd",
+      "plays": 17,
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 4,
+      "plays": 5,
       "last_week_plays": 3,
       "change": "+8"
     },
@@ -154,56 +154,56 @@
     },
     {
       "rank": 3,
-      "name": "Lately - Gucci Mane",
+      "name": "On Me - Lil Baby",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 4,
-      "name": "Walk It Off - Freddie Gibbs",
+      "name": "Lately - Gucci Mane",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 5,
-      "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
+      "name": "Walk It Off - Freddie Gibbs",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+320"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 6,
-      "name": "No Rapper - Lil Double 0",
+      "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+36"
+      "last_week_plays": 1,
+      "change": "+319"
     },
     {
       "rank": 7,
+      "name": "No Rapper - Lil Double 0",
+      "plays": 3,
+      "last_week_plays": 2,
+      "change": "+34"
+    },
+    {
+      "rank": 8,
       "name": "Jet Black (feat. Brandy) - Anderson .Paak",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Do Not Disturb - Drake",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
-      "name": "Richer (feat. Polo G) - Rod Wave",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
       "rank": 10,
-      "name": "Do You Like Me? - Daniel Caesar",
+      "name": "Richer (feat. Polo G) - Rod Wave",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -259,10 +259,14 @@
   "on_repeat": [
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 4
+      "plays": 5
     },
     {
       "track": "Home Soon - J. Cole",
+      "plays": 3
+    },
+    {
+      "track": "On Me - Lil Baby",
       "plays": 3
     },
     {
@@ -283,11 +287,11 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 119,
+    "Late night (12am-5am)": 118,
     "Morning (5am-12pm)": 192,
     "Afternoon (12pm-5pm)": 190,
-    "Evening (5pm-9pm)": 80,
-    "Night (9pm-12am)": 10
+    "Evening (5pm-9pm)": 85,
+    "Night (9pm-12am)": 25
   },
   "day_of_week": {
     "Mon": 131,
@@ -295,15 +299,11 @@
     "Wed": 133,
     "Thu": 61,
     "Fri": 83,
-    "Sat": 39,
-    "Sun": 89
+    "Sat": 59,
+    "Sun": 88
   },
   "busiest_day": "Wed",
   "streaks": [
-    {
-      "artist": "Veeze",
-      "days": 21
-    },
     {
       "artist": "Gunna",
       "days": 15
@@ -313,25 +313,29 @@
       "days": 15
     },
     {
-      "artist": "The Alchemist",
-      "days": 8
+      "artist": "Young Thug",
+      "days": 7
     },
     {
-      "artist": "Freddie Gibbs",
-      "days": 8
+      "artist": "Kanye West",
+      "days": 7
+    },
+    {
+      "artist": "Migos",
+      "days": 7
     }
   ],
   "release_eras": {
     "1970s": 1,
     "1990s": 17,
-    "2000s": 25,
-    "2010s": 215,
-    "2020s": 333
+    "2000s": 26,
+    "2010s": 219,
+    "2020s": 347
   },
   "listening_style": {
     "played_from": {
-      "other": 569,
-      "playlist": 22
+      "other": 583,
+      "playlist": 27
     },
     "full_album_sessions": 0
   },
