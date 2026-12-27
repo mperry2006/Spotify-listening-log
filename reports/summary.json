@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-27T11:17-05:00",
+  "generated_at": "2026-12-27T16:27-05:00",
   "window": {
     "start": "2026-12-20",
     "end": "2026-12-27"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4175,
+  "total_plays_logged": 4197,
   "this_week": {
-    "plays": 541,
-    "minutes": 1833,
-    "unique_tracks": 487,
-    "unique_artists": 244
+    "plays": 544,
+    "minutes": 1844,
+    "unique_tracks": 491,
+    "unique_artists": 240
   },
   "last_week": {
-    "plays": 494,
-    "minutes": 1623
+    "plays": 504,
+    "minutes": 1658
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 33,
-      "last_week_plays": 42,
+      "plays": 34,
+      "last_week_plays": 43,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 25,
+      "plays": 27,
       "last_week_plays": 26,
       "change": "+1"
     },
     {
       "rank": 3,
-      "name": "Future",
-      "plays": 24,
-      "last_week_plays": 27,
-      "change": "-1"
+      "name": "J. Cole",
+      "plays": 25,
+      "last_week_plays": 24,
+      "change": "+1"
     },
     {
       "rank": 4,
-      "name": "J. Cole",
+      "name": "Future",
       "plays": 23,
-      "last_week_plays": 24,
-      "change": "="
+      "last_week_plays": 28,
+      "change": "-2"
     },
     {
       "rank": 5,
       "name": "Young Thug",
       "plays": 19,
       "last_week_plays": 19,
-      "change": "+2"
+      "change": "+3"
     },
     {
       "rank": 6,
-      "name": "Travis Scott",
-      "plays": 17,
-      "last_week_plays": 17,
-      "change": "+4"
-    },
-    {
-      "rank": 7,
-      "name": "Lil Baby",
-      "plays": 17,
-      "last_week_plays": 11,
-      "change": "+7"
-    },
-    {
-      "rank": 8,
-      "name": "Freddie Gibbs",
-      "plays": 17,
-      "last_week_plays": 19,
-      "change": "="
-    },
-    {
-      "rank": 9,
       "name": "The Weeknd",
-      "plays": 17,
+      "plays": 18,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "name": "Metro Boomin",
-      "plays": 16,
+      "plays": 17,
       "last_week_plays": 15,
-      "change": "+2"
+      "change": "+4"
+    },
+    {
+      "rank": 8,
+      "name": "Lil Baby",
+      "plays": 17,
+      "last_week_plays": 12,
+      "change": "+5"
+    },
+    {
+      "rank": 9,
+      "name": "Travis Scott",
+      "plays": 16,
+      "last_week_plays": 18,
+      "change": "="
+    },
+    {
+      "rank": 10,
+      "name": "Freddie Gibbs",
+      "plays": 16,
+      "last_week_plays": 20,
+      "change": "-3"
     }
   ],
   "top_tracks": [
@@ -143,70 +143,70 @@
       "name": "G.I.H.F. - Rylo Rodriguez",
       "plays": 5,
       "last_week_plays": 3,
-      "change": "+8"
+      "change": "+9"
     },
     {
       "rank": 2,
-      "name": "On Me - Lil Baby",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 3,
-      "name": "Lately - Gucci Mane",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 4,
       "name": "Walk It Off - Freddie Gibbs",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+320"
+      "change": "+316"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "name": "No Rapper - Lil Double 0",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+40"
+      "change": "+43"
+    },
+    {
+      "rank": 5,
+      "name": "on one tonight - Gunna",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+61"
+    },
+    {
+      "rank": 6,
+      "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+101"
     },
     {
       "rank": 7,
-      "name": "Shot Callin - YoungBoy Never Broke Again",
+      "name": "Why He Told - King Von",
       "plays": 2,
-      "last_week_plays": 2,
-      "change": "+26"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Highway 95 pt.2 - Baby Keem",
+      "name": "The Autograph - J. Cole",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "KAPITOL DENIM - LUCKI",
+      "name": "Last One Left (feat. Missy Elliott & Lil Gray) - Brent Faiyaz",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Pallbearers - Rylo Rodriguez",
+      "name": "Lift Me Up - Vince Staples",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+160"
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
@@ -223,10 +223,6 @@
       {
         "name": "Yungeen Ace",
         "plays": 2
-      },
-      {
-        "name": "Gloria Carter",
-        "plays": 1
       },
       {
         "name": "Ab Liva",
@@ -251,6 +247,10 @@
       {
         "name": "Blue Ivy",
         "plays": 1
+      },
+      {
+        "name": "SAINt JHN",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 37,
@@ -260,14 +260,6 @@
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
       "plays": 5
-    },
-    {
-      "track": "On Me - Lil Baby",
-      "plays": 3
-    },
-    {
-      "track": "Lately - Gucci Mane",
-      "plays": 3
     },
     {
       "track": "Walk It Off - Freddie Gibbs",
@@ -280,12 +272,20 @@
     {
       "track": "No Rapper - Lil Double 0",
       "plays": 3
+    },
+    {
+      "track": "on one tonight - Gunna",
+      "plays": 3
+    },
+    {
+      "track": "Still on Timing (feat. BIG30) - Pooh Shiesty",
+      "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 118,
-    "Morning (5am-12pm)": 123,
-    "Afternoon (12pm-5pm)": 190,
+    "Morning (5am-12pm)": 127,
+    "Afternoon (12pm-5pm)": 189,
     "Evening (5pm-9pm)": 85,
     "Night (9pm-12am)": 25
   },
@@ -296,41 +296,41 @@
     "Thu": 61,
     "Fri": 83,
     "Sat": 59,
-    "Sun": 19
+    "Sun": 22
   },
   "busiest_day": "Wed",
   "streaks": [
     {
       "artist": "Gunna",
-      "days": 15
+      "days": 16
     },
     {
       "artist": "Future",
-      "days": 15
-    },
-    {
-      "artist": "Young Thug",
-      "days": 7
+      "days": 16
     },
     {
       "artist": "Kanye West",
-      "days": 7
+      "days": 8
     },
     {
       "artist": "Migos",
+      "days": 8
+    },
+    {
+      "artist": "Young Thug",
       "days": 7
     }
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 17,
-    "2000s": 25,
-    "2010s": 195,
+    "1990s": 16,
+    "2000s": 24,
+    "2010s": 200,
     "2020s": 303
   },
   "listening_style": {
     "played_from": {
-      "other": 514,
+      "other": 517,
       "playlist": 27
     },
     "full_album_sessions": 0
