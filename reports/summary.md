@@ -1,45 +1,44 @@
 # Listening Report
-**2026-12-20 to 2026-12-27** · updated 2026-12-27 03:55 ET
+**2026-12-20 to 2026-12-27** · updated 2026-12-27 11:17 ET
 
-**610 plays** (+185 vs last week) · **2090 minutes** · 260 artists · 546 songs
+**541 plays** (+47 vs last week) · **1833 minutes** · 244 artists · 487 songs
 
 _Counting real listens only. 11 skips left out (2% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 38 | = |
-| 2 | J. Cole | 29 | +4 |
-| 3 | Future | 26 | -1 |
-| 4 | Gunna | 26 | -1 |
-| 5 | Freddie Gibbs | 24 | +7 |
-| 6 | Young Thug | 20 | -1 |
-| 7 | The Alchemist | 19 | +4 |
-| 8 | Travis Scott | 19 | +2 |
-| 9 | Lil Baby | 17 | +5 |
-| 10 | The Weeknd | 17 | NEW |
+| 1 | Drake | 33 | = |
+| 2 | Gunna | 25 | +1 |
+| 3 | Future | 24 | -1 |
+| 4 | J. Cole | 23 | = |
+| 5 | Young Thug | 19 | +2 |
+| 6 | Travis Scott | 17 | +4 |
+| 7 | Lil Baby | 17 | +7 |
+| 8 | Freddie Gibbs | 17 | = |
+| 9 | The Weeknd | 17 | NEW |
+| 10 | Metro Boomin | 16 | +2 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | G.I.H.F. - Rylo Rodriguez | 5 | +8 |
-| 2 | Home Soon - J. Cole | 3 | NEW |
-| 3 | On Me - Lil Baby | 3 | NEW |
-| 4 | Lately - Gucci Mane | 3 | NEW |
-| 5 | Walk It Off - Freddie Gibbs | 3 | NEW |
-| 6 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +319 |
-| 7 | No Rapper - Lil Double 0 | 3 | +34 |
-| 8 | Jet Black (feat. Brandy) - Anderson .Paak | 2 | NEW |
-| 9 | Do Not Disturb - Drake | 2 | NEW |
-| 10 | Richer (feat. Polo G) - Rod Wave | 2 | NEW |
+| 2 | On Me - Lil Baby | 3 | NEW |
+| 3 | Lately - Gucci Mane | 3 | NEW |
+| 4 | Walk It Off - Freddie Gibbs | 3 | NEW |
+| 5 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +320 |
+| 6 | No Rapper - Lil Double 0 | 3 | +40 |
+| 7 | Shot Callin - YoungBoy Never Broke Again | 2 | +26 |
+| 8 | Highway 95 pt.2 - Baby Keem | 2 | NEW |
+| 9 | KAPITOL DENIM - LUCKI | 2 | NEW |
+| 10 | Pallbearers - Rylo Rodriguez | 2 | +160 |
 
 ## Discovery
-39% of plays were songs not in your log before this week.
-New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Olivia Dean (1), Lucky Daye (1), Erykah Badu (1), Gloria Carter (1), Ab Liva (1), Eazy-E (1), MC Ren (1)
+37% of plays were songs not in your log before this week.
+New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Gloria Carter (1), Ab Liva (1), Eazy-E (1), MC Ren (1), Cults (1), Amber Coffman (1), Blue Ivy (1)
 
 ## On repeat (3+ plays)
 - G.I.H.F. - Rylo Rodriguez - 5x
-- Home Soon - J. Cole - 3x
 - On Me - Lil Baby - 3x
 - Lately - Gucci Mane - 3x
 - Walk It Off - Freddie Gibbs - 3x
@@ -56,7 +55,7 @@ New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Olivia Dean (1), Luck
 ## When you listen
 ```
 Late night (12am-5am)  ████████████ 118
-Morning (5am-12pm)     ████████████████████ 192
+Morning (5am-12pm)     █████████████ 123
 Afternoon (12pm-5pm)   ████████████████████ 190
 Evening (5pm-9pm)      █████████ 85
 Night (9pm-12am)       ███ 25
@@ -67,7 +66,7 @@ Wed                    ███████████████████
 Thu                    █████████ 61
 Fri                    ████████████ 83
 Sat                    █████████ 59
-Sun                    █████████████ 88
+Sun                    ███ 19
 ```
 
 ## Streaks
@@ -78,10 +77,10 @@ Sun                    █████████████ 88
 - Migos: 7 days in a row
 
 ## Eras
-1970s: 1, 1990s: 17, 2000s: 26, 2010s: 219, 2020s: 347
+1970s: 1, 1990s: 17, 2000s: 25, 2010s: 195, 2020s: 303
 
 ## How you listen
-Played from: other 583, playlist 27
+Played from: other 514, playlist 27
 Full-album sessions (4+ tracks in a row): 0
 
 _Log started 2026-10-26 · 4175 plays recorded total._
