@@ -1,48 +1,48 @@
 # Listening Report
-**2026-12-20 to 2026-12-27** · updated 2026-12-27 21:11 ET
+**2026-12-21 to 2026-12-28** · updated 2026-12-28 04:53 ET
 
-**558 plays** (+65 vs last week) · **1888 minutes** · 244 artists · 502 songs
+**545 plays** (+1 vs last week) · **1862 minutes** · 233 artists · 490 songs
 
 _Counting real listens only. 11 skips left out (2% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Drake | 34 | = |
-| 2 | Gunna | 28 | +3 |
-| 3 | J. Cole | 25 | = |
-| 4 | Future | 23 | -2 |
-| 5 | Young Thug | 19 | +6 |
-| 6 | Lil Baby | 18 | +7 |
-| 7 | Pooh Shiesty | 18 | +8 |
-| 8 | The Weeknd | 18 | NEW |
-| 9 | Metro Boomin | 17 | +3 |
-| 10 | Travis Scott | 16 | -2 |
+| 1 | Drake | 31 | = |
+| 2 | Gunna | 30 | +4 |
+| 3 | Future | 23 | = |
+| 4 | J. Cole | 21 | -2 |
+| 5 | The Weeknd | 19 | NEW |
+| 6 | Pooh Shiesty | 18 | +13 |
+| 7 | Lil Baby | 18 | +7 |
+| 8 | Young Thug | 18 | +3 |
+| 9 | Travis Scott | 16 | -1 |
+| 10 | Freddie Gibbs | 16 | -3 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
-| 1 | G.I.H.F. - Rylo Rodriguez | 5 | +9 |
-| 2 | Walk It Off - Freddie Gibbs | 3 | NEW |
-| 3 | Shiesty Summer - Pooh Shiesty | 3 | NEW |
-| 4 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +305 |
-| 5 | No Rapper - Lil Double 0 | 3 | +41 |
+| 1 | G.I.H.F. - Rylo Rodriguez | 5 | +7 |
+| 2 | Shiesty Summer - Pooh Shiesty | 3 | NEW |
+| 3 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +299 |
+| 4 | No Rapper - Lil Double 0 | 3 | +44 |
+| 5 | We Major - Kanye West | 3 | +147 |
 | 6 | on one tonight - Gunna | 3 | NEW |
-| 7 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | +89 |
-| 8 | Why He Told - King Von | 2 | NEW |
-| 9 | The Autograph - J. Cole | 2 | NEW |
-| 10 | Last One Left (feat. Missy Elliott & Lil Gray) - Brent Faiyaz | 2 | NEW |
+| 7 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | +84 |
+| 8 | THANK GOD - Travis Scott | 2 | NEW |
+| 9 | Brace Face - Rod Wave | 2 | NEW |
+| 10 | Lately - Gucci Mane | 2 | +406 |
 
 ## Discovery
 37% of plays were songs not in your log before this week.
-New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Ab Liva (1), Eazy-E (1), MC Ren (1), Cults (1), Amber Coffman (1), Blue Ivy (1), SAINt JHN (1)
+New artists: Avenoir (7), Yungeen Ace (2), Lucky Seven (1), Mick Jenkins (1), J A Y E L E C T R O N I C A (1), Majid Jordan (1), Tia Gordon (1), Joyce Wrice (1), Dahi (1), Cory Gunz (1)
 
 ## On repeat (3+ plays)
 - G.I.H.F. - Rylo Rodriguez - 5x
-- Walk It Off - Freddie Gibbs - 3x
 - Shiesty Summer - Pooh Shiesty - 3x
 - Footsteps in the Dark Pts. 1 & 2 - SiR - 3x
 - No Rapper - Lil Double 0 - 3x
+- We Major - Kanye West - 3x
 - on one tonight - Gunna - 3x
 - Still on Timing (feat. BIG30) - Pooh Shiesty - 3x
 
@@ -55,33 +55,33 @@ New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Ab Liva (1), Eazy-E (
 
 ## When you listen
 ```
-Late night (12am-5am)  ████████████ 118
+Late night (12am-5am)  ███████████ 102
 Morning (5am-12pm)     █████████████ 127
 Afternoon (12pm-5pm)   ████████████████████ 189
 Evening (5pm-9pm)      ██████████ 99
-Night (9pm-12am)       ███ 25
+Night (9pm-12am)       ███ 28
 
-Mon                    ████████████████████ 131
+Mon                    █████████████████ 115
 Tue                    ████████ 55
 Wed                    ████████████████████ 133
 Thu                    █████████ 61
 Fri                    ████████████ 83
 Sat                    █████████ 59
-Sun                    █████ 36
+Sun                    ██████ 39
 ```
 
 ## Streaks
-- Gunna: 16 days in a row
-- Future: 16 days in a row
-- Kanye West: 8 days in a row
+- Gunna: 17 days in a row
+- Future: 17 days in a row
+- Kanye West: 9 days in a row
 - Migos: 8 days in a row
-- Young Thug: 7 days in a row
+- Pooh Shiesty: 5 days in a row
 
 ## Eras
-1970s: 1, 1990s: 16, 2000s: 25, 2010s: 202, 2020s: 314
+1970s: 2, 1990s: 14, 2000s: 23, 2010s: 199, 2020s: 307
 
 ## How you listen
-Played from: other 531, playlist 27
+Played from: other 518, playlist 27
 Full-album sessions (4+ tracks in a row): 0
 
-_Log started 2026-10-26 · 4211 plays recorded total._
+_Log started 2026-10-26 · 4261 plays recorded total._

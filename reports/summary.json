@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-27T21:11-05:00",
+  "generated_at": "2026-12-28T04:53-05:00",
   "window": {
-    "start": "2026-12-20",
-    "end": "2026-12-27"
+    "start": "2026-12-21",
+    "end": "2026-12-28"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4211,
+  "total_plays_logged": 4261,
   "this_week": {
-    "plays": 558,
-    "minutes": 1888,
-    "unique_tracks": 502,
-    "unique_artists": 244
+    "plays": 545,
+    "minutes": 1862,
+    "unique_tracks": 490,
+    "unique_artists": 233
   },
   "last_week": {
-    "plays": 493,
-    "minutes": 1625
+    "plays": 544,
+    "minutes": 1803
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Drake",
-      "plays": 34,
-      "last_week_plays": 43,
+      "plays": 31,
+      "last_week_plays": 45,
       "change": "="
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 28,
+      "plays": 30,
       "last_week_plays": 23,
-      "change": "+3"
+      "change": "+4"
     },
     {
       "rank": 3,
-      "name": "J. Cole",
-      "plays": 25,
-      "last_week_plays": 24,
+      "name": "Future",
+      "plays": 23,
+      "last_week_plays": 28,
       "change": "="
     },
     {
       "rank": 4,
-      "name": "Future",
-      "plays": 23,
-      "last_week_plays": 27,
+      "name": "J. Cole",
+      "plays": 21,
+      "last_week_plays": 30,
       "change": "-2"
     },
     {
       "rank": 5,
-      "name": "Young Thug",
-      "plays": 19,
-      "last_week_plays": 14,
-      "change": "+6"
-    },
-    {
-      "rank": 6,
-      "name": "Lil Baby",
-      "plays": 18,
-      "last_week_plays": 12,
-      "change": "+7"
-    },
-    {
-      "rank": 7,
-      "name": "Pooh Shiesty",
-      "plays": 18,
-      "last_week_plays": 11,
-      "change": "+8"
-    },
-    {
-      "rank": 8,
       "name": "The Weeknd",
-      "plays": 18,
+      "plays": 19,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
-      "name": "Metro Boomin",
-      "plays": 17,
+      "rank": 6,
+      "name": "Pooh Shiesty",
+      "plays": 18,
+      "last_week_plays": 11,
+      "change": "+13"
+    },
+    {
+      "rank": 7,
+      "name": "Lil Baby",
+      "plays": 18,
       "last_week_plays": 13,
+      "change": "+7"
+    },
+    {
+      "rank": 8,
+      "name": "Young Thug",
+      "plays": 18,
+      "last_week_plays": 15,
       "change": "+3"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Travis Scott",
       "plays": 16,
-      "last_week_plays": 18,
-      "change": "-2"
+      "last_week_plays": 21,
+      "change": "-1"
+    },
+    {
+      "rank": 10,
+      "name": "Freddie Gibbs",
+      "plays": 16,
+      "last_week_plays": 22,
+      "change": "-3"
     }
   ],
   "top_tracks": [
@@ -143,35 +143,35 @@
       "name": "G.I.H.F. - Rylo Rodriguez",
       "plays": 5,
       "last_week_plays": 3,
-      "change": "+9"
+      "change": "+7"
     },
     {
       "rank": 2,
-      "name": "Walk It Off - Freddie Gibbs",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 3,
       "name": "Shiesty Summer - Pooh Shiesty",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+305"
+      "change": "+299"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "No Rapper - Lil Double 0",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+41"
+      "change": "+44"
+    },
+    {
+      "rank": 5,
+      "name": "We Major - Kanye West",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+147"
     },
     {
       "rank": 6,
@@ -185,28 +185,28 @@
       "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+89"
+      "change": "+84"
     },
     {
       "rank": 8,
-      "name": "Why He Told - King Von",
+      "name": "THANK GOD - Travis Scott",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "The Autograph - J. Cole",
+      "name": "Brace Face - Rod Wave",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Last One Left (feat. Missy Elliott & Lil Gray) - Brent Faiyaz",
+      "name": "Lately - Gucci Mane",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+406"
     }
   ],
   "dropped_off": [],
@@ -214,42 +214,42 @@
     "new_artists": [
       {
         "name": "Avenoir",
-        "plays": 6
-      },
-      {
-        "name": "Rae Khalil",
-        "plays": 2
+        "plays": 7
       },
       {
         "name": "Yungeen Ace",
         "plays": 2
       },
       {
-        "name": "Ab Liva",
+        "name": "Lucky Seven",
         "plays": 1
       },
       {
-        "name": "Eazy-E",
+        "name": "Mick Jenkins",
         "plays": 1
       },
       {
-        "name": "MC Ren",
+        "name": "J A Y E L E C T R O N I C A",
         "plays": 1
       },
       {
-        "name": "Cults",
+        "name": "Majid Jordan",
         "plays": 1
       },
       {
-        "name": "Amber Coffman",
+        "name": "Tia Gordon",
         "plays": 1
       },
       {
-        "name": "Blue Ivy",
+        "name": "Joyce Wrice",
         "plays": 1
       },
       {
-        "name": "SAINt JHN",
+        "name": "Dahi",
+        "plays": 1
+      },
+      {
+        "name": "Cory Gunz",
         "plays": 1
       }
     ],
@@ -260,10 +260,6 @@
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
       "plays": 5
-    },
-    {
-      "track": "Walk It Off - Freddie Gibbs",
-      "plays": 3
     },
     {
       "track": "Shiesty Summer - Pooh Shiesty",
@@ -278,6 +274,10 @@
       "plays": 3
     },
     {
+      "track": "We Major - Kanye West",
+      "plays": 3
+    },
+    {
       "track": "on one tonight - Gunna",
       "plays": 3
     },
@@ -287,54 +287,54 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 118,
+    "Late night (12am-5am)": 102,
     "Morning (5am-12pm)": 127,
     "Afternoon (12pm-5pm)": 189,
     "Evening (5pm-9pm)": 99,
-    "Night (9pm-12am)": 25
+    "Night (9pm-12am)": 28
   },
   "day_of_week": {
-    "Mon": 131,
+    "Mon": 115,
     "Tue": 55,
     "Wed": 133,
     "Thu": 61,
     "Fri": 83,
     "Sat": 59,
-    "Sun": 36
+    "Sun": 39
   },
   "busiest_day": "Wed",
   "streaks": [
     {
       "artist": "Gunna",
-      "days": 16
+      "days": 17
     },
     {
       "artist": "Future",
-      "days": 16
+      "days": 17
     },
     {
       "artist": "Kanye West",
-      "days": 8
+      "days": 9
     },
     {
       "artist": "Migos",
       "days": 8
     },
     {
-      "artist": "Young Thug",
-      "days": 7
+      "artist": "Pooh Shiesty",
+      "days": 5
     }
   ],
   "release_eras": {
-    "1970s": 1,
-    "1990s": 16,
-    "2000s": 25,
-    "2010s": 202,
-    "2020s": 314
+    "1970s": 2,
+    "1990s": 14,
+    "2000s": 23,
+    "2010s": 199,
+    "2020s": 307
   },
   "listening_style": {
     "played_from": {
-      "other": 531,
+      "other": 518,
       "playlist": 27
     },
     "full_album_sessions": 0
