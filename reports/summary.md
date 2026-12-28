@@ -1,7 +1,7 @@
 # Listening Report
-**2026-12-20 to 2026-12-27** · updated 2026-12-27 16:27 ET
+**2026-12-20 to 2026-12-27** · updated 2026-12-27 21:11 ET
 
-**544 plays** (+40 vs last week) · **1844 minutes** · 240 artists · 491 songs
+**558 plays** (+65 vs last week) · **1888 minutes** · 244 artists · 502 songs
 
 _Counting real listens only. 11 skips left out (2% skip rate)._
 
@@ -9,29 +9,29 @@ _Counting real listens only. 11 skips left out (2% skip rate)._
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
 | 1 | Drake | 34 | = |
-| 2 | Gunna | 27 | +1 |
-| 3 | J. Cole | 25 | +1 |
+| 2 | Gunna | 28 | +3 |
+| 3 | J. Cole | 25 | = |
 | 4 | Future | 23 | -2 |
-| 5 | Young Thug | 19 | +3 |
-| 6 | The Weeknd | 18 | NEW |
-| 7 | Metro Boomin | 17 | +4 |
-| 8 | Lil Baby | 17 | +5 |
-| 9 | Travis Scott | 16 | = |
-| 10 | Freddie Gibbs | 16 | -3 |
+| 5 | Young Thug | 19 | +6 |
+| 6 | Lil Baby | 18 | +7 |
+| 7 | Pooh Shiesty | 18 | +8 |
+| 8 | The Weeknd | 18 | NEW |
+| 9 | Metro Boomin | 17 | +3 |
+| 10 | Travis Scott | 16 | -2 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | G.I.H.F. - Rylo Rodriguez | 5 | +9 |
 | 2 | Walk It Off - Freddie Gibbs | 3 | NEW |
-| 3 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +316 |
-| 4 | No Rapper - Lil Double 0 | 3 | +43 |
-| 5 | on one tonight - Gunna | 3 | +61 |
-| 6 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | +101 |
-| 7 | Why He Told - King Von | 2 | NEW |
-| 8 | The Autograph - J. Cole | 2 | NEW |
-| 9 | Last One Left (feat. Missy Elliott & Lil Gray) - Brent Faiyaz | 2 | NEW |
-| 10 | Lift Me Up - Vince Staples | 2 | NEW |
+| 3 | Shiesty Summer - Pooh Shiesty | 3 | NEW |
+| 4 | Footsteps in the Dark Pts. 1 & 2 - SiR | 3 | +305 |
+| 5 | No Rapper - Lil Double 0 | 3 | +41 |
+| 6 | on one tonight - Gunna | 3 | NEW |
+| 7 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | +89 |
+| 8 | Why He Told - King Von | 2 | NEW |
+| 9 | The Autograph - J. Cole | 2 | NEW |
+| 10 | Last One Left (feat. Missy Elliott & Lil Gray) - Brent Faiyaz | 2 | NEW |
 
 ## Discovery
 37% of plays were songs not in your log before this week.
@@ -40,6 +40,7 @@ New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Ab Liva (1), Eazy-E (
 ## On repeat (3+ plays)
 - G.I.H.F. - Rylo Rodriguez - 5x
 - Walk It Off - Freddie Gibbs - 3x
+- Shiesty Summer - Pooh Shiesty - 3x
 - Footsteps in the Dark Pts. 1 & 2 - SiR - 3x
 - No Rapper - Lil Double 0 - 3x
 - on one tonight - Gunna - 3x
@@ -57,7 +58,7 @@ New artists: Avenoir (6), Rae Khalil (2), Yungeen Ace (2), Ab Liva (1), Eazy-E (
 Late night (12am-5am)  ████████████ 118
 Morning (5am-12pm)     █████████████ 127
 Afternoon (12pm-5pm)   ████████████████████ 189
-Evening (5pm-9pm)      █████████ 85
+Evening (5pm-9pm)      ██████████ 99
 Night (9pm-12am)       ███ 25
 
 Mon                    ████████████████████ 131
@@ -66,7 +67,7 @@ Wed                    ███████████████████
 Thu                    █████████ 61
 Fri                    ████████████ 83
 Sat                    █████████ 59
-Sun                    ███ 22
+Sun                    █████ 36
 ```
 
 ## Streaks
@@ -77,10 +78,10 @@ Sun                    ███ 22
 - Young Thug: 7 days in a row
 
 ## Eras
-1970s: 1, 1990s: 16, 2000s: 24, 2010s: 200, 2020s: 303
+1970s: 1, 1990s: 16, 2000s: 25, 2010s: 202, 2020s: 314
 
 ## How you listen
-Played from: other 517, playlist 27
+Played from: other 531, playlist 27
 Full-album sessions (4+ tracks in a row): 0
 
-_Log started 2026-10-26 · 4197 plays recorded total._
+_Log started 2026-10-26 · 4211 plays recorded total._

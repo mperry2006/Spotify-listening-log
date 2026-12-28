@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-27T16:27-05:00",
+  "generated_at": "2026-12-27T21:11-05:00",
   "window": {
     "start": "2026-12-20",
     "end": "2026-12-27"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4197,
+  "total_plays_logged": 4211,
   "this_week": {
-    "plays": 544,
-    "minutes": 1844,
-    "unique_tracks": 491,
-    "unique_artists": 240
+    "plays": 558,
+    "minutes": 1888,
+    "unique_tracks": 502,
+    "unique_artists": 244
   },
   "last_week": {
-    "plays": 504,
-    "minutes": 1658
+    "plays": 493,
+    "minutes": 1625
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -76,65 +76,65 @@
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 27,
-      "last_week_plays": 26,
-      "change": "+1"
+      "plays": 28,
+      "last_week_plays": 23,
+      "change": "+3"
     },
     {
       "rank": 3,
       "name": "J. Cole",
       "plays": 25,
       "last_week_plays": 24,
-      "change": "+1"
+      "change": "="
     },
     {
       "rank": 4,
       "name": "Future",
       "plays": 23,
-      "last_week_plays": 28,
+      "last_week_plays": 27,
       "change": "-2"
     },
     {
       "rank": 5,
       "name": "Young Thug",
       "plays": 19,
-      "last_week_plays": 19,
-      "change": "+3"
+      "last_week_plays": 14,
+      "change": "+6"
     },
     {
       "rank": 6,
+      "name": "Lil Baby",
+      "plays": 18,
+      "last_week_plays": 12,
+      "change": "+7"
+    },
+    {
+      "rank": 7,
+      "name": "Pooh Shiesty",
+      "plays": 18,
+      "last_week_plays": 11,
+      "change": "+8"
+    },
+    {
+      "rank": 8,
       "name": "The Weeknd",
       "plays": 18,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "name": "Metro Boomin",
       "plays": 17,
-      "last_week_plays": 15,
-      "change": "+4"
-    },
-    {
-      "rank": 8,
-      "name": "Lil Baby",
-      "plays": 17,
-      "last_week_plays": 12,
-      "change": "+5"
-    },
-    {
-      "rank": 9,
-      "name": "Travis Scott",
-      "plays": 16,
-      "last_week_plays": 18,
-      "change": "="
+      "last_week_plays": 13,
+      "change": "+3"
     },
     {
       "rank": 10,
-      "name": "Freddie Gibbs",
+      "name": "Travis Scott",
       "plays": 16,
-      "last_week_plays": 20,
-      "change": "-3"
+      "last_week_plays": 18,
+      "change": "-2"
     }
   ],
   "top_tracks": [
@@ -154,56 +154,56 @@
     },
     {
       "rank": 3,
-      "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
+      "name": "Shiesty Summer - Pooh Shiesty",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+316"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 4,
-      "name": "No Rapper - Lil Double 0",
+      "name": "Footsteps in the Dark Pts. 1 & 2 - SiR",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+43"
+      "last_week_plays": 1,
+      "change": "+305"
     },
     {
       "rank": 5,
-      "name": "on one tonight - Gunna",
+      "name": "No Rapper - Lil Double 0",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+61"
+      "last_week_plays": 2,
+      "change": "+41"
     },
     {
       "rank": 6,
-      "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
+      "name": "on one tonight - Gunna",
       "plays": 3,
-      "last_week_plays": 1,
-      "change": "+101"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 7,
+      "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+89"
+    },
+    {
+      "rank": 8,
       "name": "Why He Told - King Von",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "The Autograph - J. Cole",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
-      "name": "Last One Left (feat. Missy Elliott & Lil Gray) - Brent Faiyaz",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
       "rank": 10,
-      "name": "Lift Me Up - Vince Staples",
+      "name": "Last One Left (feat. Missy Elliott & Lil Gray) - Brent Faiyaz",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -266,6 +266,10 @@
       "plays": 3
     },
     {
+      "track": "Shiesty Summer - Pooh Shiesty",
+      "plays": 3
+    },
+    {
       "track": "Footsteps in the Dark Pts. 1 & 2 - SiR",
       "plays": 3
     },
@@ -286,7 +290,7 @@
     "Late night (12am-5am)": 118,
     "Morning (5am-12pm)": 127,
     "Afternoon (12pm-5pm)": 189,
-    "Evening (5pm-9pm)": 85,
+    "Evening (5pm-9pm)": 99,
     "Night (9pm-12am)": 25
   },
   "day_of_week": {
@@ -296,7 +300,7 @@
     "Thu": 61,
     "Fri": 83,
     "Sat": 59,
-    "Sun": 22
+    "Sun": 36
   },
   "busiest_day": "Wed",
   "streaks": [
@@ -324,13 +328,13 @@
   "release_eras": {
     "1970s": 1,
     "1990s": 16,
-    "2000s": 24,
-    "2010s": 200,
-    "2020s": 303
+    "2000s": 25,
+    "2010s": 202,
+    "2020s": 314
   },
   "listening_style": {
     "played_from": {
-      "other": 517,
+      "other": 531,
       "playlist": 27
     },
     "full_album_sessions": 0
@@ -339,15 +343,15 @@
     "short_term": {
       "artists": [
         "Drake",
-        "J. Cole",
         "Future",
-        "Freddie Gibbs",
+        "J. Cole",
+        "Gunna",
         "Kanye West",
+        "Freddie Gibbs",
         "Lil Double 0",
-        "Westside Gunn",
-        "Curren$y",
         "Lil Baby",
-        "Gunna"
+        "Westside Gunn",
+        "Curren$y"
       ]
     },
     "medium_term": {
@@ -361,7 +365,7 @@
         "LUCKI",
         "Gunna",
         "Freddie Gibbs",
-        "Young Thug"
+        "Kendrick Lamar"
       ]
     },
     "long_term": {
