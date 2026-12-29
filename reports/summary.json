@@ -1,30 +1,26 @@
 {
-  "generated_at": "2026-12-28T15:51-05:00",
+  "generated_at": "2026-12-28T22:43-05:00",
   "window": {
     "start": "2026-12-21",
     "end": "2026-12-28"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4292,
+  "total_plays_logged": 4310,
   "this_week": {
-    "plays": 513,
-    "minutes": 1752,
-    "unique_tracks": 461,
+    "plays": 525,
+    "minutes": 1795,
+    "unique_tracks": 475,
     "unique_artists": 230
   },
   "last_week": {
-    "plays": 582,
-    "minutes": 1930
+    "plays": 574,
+    "minutes": 1909
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 2,
     "skipped_plays": 10,
     "most_skipped_tracks": [
-      {
-        "track": "Really Like That - G Herbo",
-        "skips": 1
-      },
       {
         "track": "5AM IN PHILLY - Meek Mill",
         "skips": 1
@@ -40,15 +36,19 @@
       {
         "track": "Homesick - Freddie Gibbs",
         "skips": 1
+      },
+      {
+        "track": "Moselle - Griselda",
+        "skips": 1
       }
     ],
     "most_skipped_artists": [
       {
-        "artist": "G Herbo",
-        "skips": 2
+        "artist": "Meek Mill",
+        "skips": 1
       },
       {
-        "artist": "Meek Mill",
+        "artist": "G Herbo",
         "skips": 1
       },
       {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 32,
-      "last_week_plays": 24,
-      "change": "+4"
+      "plays": 36,
+      "last_week_plays": 20,
+      "change": "+7"
     },
     {
       "rank": 2,
       "name": "Drake",
-      "plays": 30,
-      "last_week_plays": 44,
+      "plays": 32,
+      "last_week_plays": 43,
       "change": "-1"
     },
     {
       "rank": 3,
       "name": "Future",
-      "plays": 25,
-      "last_week_plays": 27,
+      "plays": 32,
+      "last_week_plays": 26,
       "change": "="
     },
     {
       "rank": 4,
-      "name": "J. Cole",
-      "plays": 20,
-      "last_week_plays": 33,
-      "change": "-2"
-    },
-    {
-      "rank": 5,
-      "name": "Young Thug",
-      "plays": 20,
-      "last_week_plays": 13,
-      "change": "+11"
-    },
-    {
-      "rank": 6,
       "name": "The Weeknd",
-      "plays": 19,
+      "plays": 22,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 5,
+      "name": "J. Cole",
+      "plays": 21,
+      "last_week_plays": 33,
+      "change": "-3"
+    },
+    {
+      "rank": 6,
+      "name": "Young Thug",
+      "plays": 20,
+      "last_week_plays": 12,
+      "change": "+11"
+    },
+    {
       "rank": 7,
       "name": "Lil Baby",
-      "plays": 18,
-      "last_week_plays": 15,
-      "change": "+5"
+      "plays": 19,
+      "last_week_plays": 14,
+      "change": "+6"
     },
     {
       "rank": 8,
-      "name": "Pooh Shiesty",
-      "plays": 16,
-      "last_week_plays": 14,
-      "change": "+5"
+      "name": "Freddie Gibbs",
+      "plays": 15,
+      "last_week_plays": 23,
+      "change": "-2"
     },
     {
       "rank": 9,
-      "name": "Kanye West",
+      "name": "Metro Boomin",
       "plays": 15,
-      "last_week_plays": 18,
-      "change": "="
+      "last_week_plays": 17,
+      "change": "+1"
     },
     {
       "rank": 10,
-      "name": "Freddie Gibbs",
-      "plays": 14,
-      "last_week_plays": 23,
-      "change": "-3"
+      "name": "Kanye West",
+      "plays": 15,
+      "last_week_plays": 18,
+      "change": "-1"
     }
   ],
   "top_tracks": [
@@ -150,14 +150,14 @@
       "name": "No Rapper - Lil Double 0",
       "plays": 3,
       "last_week_plays": 2,
-      "change": "+45"
+      "change": "+40"
     },
     {
       "rank": 3,
       "name": "We Major - Kanye West",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+137"
+      "change": "+128"
     },
     {
       "rank": 4,
@@ -171,42 +171,42 @@
       "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+72"
+      "change": "+63"
     },
     {
       "rank": 6,
-      "name": "U Sellin Dope (with Future) - Lil Double 0",
-      "plays": 2,
-      "last_week_plays": 2,
-      "change": "+25"
+      "name": "In Vein - Rick Ross",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 7,
-      "name": "Trust Issues (feat. Yungeen Ace) - King Von",
+      "name": "Eternal Light - Free Nationals",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+266"
+    },
+    {
+      "rank": 8,
+      "name": "Bathing Ape - Lelo",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+349"
+    },
+    {
+      "rank": 9,
+      "name": "Okok (Hibachi) - Jordan Ward",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
-      "name": "No Clues (feat. Big Scarr) - Pooh Shiesty",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+73"
-    },
-    {
-      "rank": 9,
-      "name": "Eternal Light - Free Nationals",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+272"
-    },
-    {
       "rank": 10,
-      "name": "Bathing Ape - Lelo",
+      "name": "MUD - GIVĒON",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+355"
+      "last_week_plays": 0,
+      "change": "NEW"
     }
   ],
   "dropped_off": [],
@@ -217,12 +217,8 @@
         "plays": 7
       },
       {
-        "name": "Yungeen Ace",
-        "plays": 2
-      },
-      {
         "name": "Mick Jenkins",
-        "plays": 1
+        "plays": 2
       },
       {
         "name": "J A Y E L E C T R O N I C A",
@@ -251,9 +247,13 @@
       {
         "name": "Kelly Rowland",
         "plays": 1
+      },
+      {
+        "name": "Mr Hudson",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 36,
+    "plays_of_new_tracks_pct": 37,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -276,17 +276,21 @@
     {
       "track": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 3
+    },
+    {
+      "track": "In Vein - Rick Ross",
+      "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 99,
     "Morning (5am-12pm)": 121,
-    "Afternoon (12pm-5pm)": 166,
-    "Evening (5pm-9pm)": 99,
+    "Afternoon (12pm-5pm)": 165,
+    "Evening (5pm-9pm)": 112,
     "Night (9pm-12am)": 28
   },
   "day_of_week": {
-    "Mon": 83,
+    "Mon": 95,
     "Tue": 55,
     "Wed": 133,
     "Thu": 61,
@@ -320,13 +324,13 @@
   "release_eras": {
     "1970s": 1,
     "1990s": 9,
-    "2000s": 20,
-    "2010s": 185,
-    "2020s": 298
+    "2000s": 19,
+    "2010s": 189,
+    "2020s": 307
   },
   "listening_style": {
     "played_from": {
-      "other": 488,
+      "other": 500,
       "playlist": 25
     },
     "full_album_sessions": 0
@@ -335,11 +339,11 @@
     "short_term": {
       "artists": [
         "Drake",
-        "Future",
         "J. Cole",
-        "Gunna",
-        "Kanye West",
+        "Future",
         "Freddie Gibbs",
+        "Kanye West",
+        "Gunna",
         "Lil Double 0",
         "Lil Baby",
         "Westside Gunn",
