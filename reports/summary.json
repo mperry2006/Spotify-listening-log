@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T07:40-05:00",
+  "generated_at": "2026-12-29T15:49-05:00",
   "window": {
     "start": "2026-12-22",
     "end": "2026-12-29"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4310,
+  "total_plays_logged": 4357,
   "this_week": {
-    "plays": 506,
-    "minutes": 1737,
-    "unique_tracks": 464,
-    "unique_artists": 227
+    "plays": 548,
+    "minutes": 1889,
+    "unique_tracks": 497,
+    "unique_artists": 234
   },
   "last_week": {
-    "plays": 593,
-    "minutes": 1967
+    "plays": 598,
+    "minutes": 1983
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 36,
+      "plays": 37,
       "last_week_plays": 20,
       "change": "+7"
     },
     {
       "rank": 2,
       "name": "Future",
-      "plays": 32,
+      "plays": 33,
       "last_week_plays": 26,
       "change": "+1"
     },
     {
       "rank": 3,
       "name": "Drake",
-      "plays": 30,
+      "plays": 31,
       "last_week_plays": 45,
       "change": "-2"
     },
     {
       "rank": 4,
+      "name": "J. Cole",
+      "plays": 25,
+      "last_week_plays": 33,
+      "change": "-2"
+    },
+    {
+      "rank": 5,
+      "name": "Young Thug",
+      "plays": 22,
+      "last_week_plays": 12,
+      "change": "+12"
+    },
+    {
+      "rank": 6,
       "name": "The Weeknd",
       "plays": 22,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
-      "name": "J. Cole",
-      "plays": 21,
-      "last_week_plays": 33,
-      "change": "-3"
-    },
-    {
-      "rank": 6,
-      "name": "Young Thug",
-      "plays": 20,
-      "last_week_plays": 12,
-      "change": "+11"
-    },
-    {
       "rank": 7,
       "name": "Lil Baby",
-      "plays": 18,
+      "plays": 20,
       "last_week_plays": 15,
       "change": "+6"
     },
     {
       "rank": 8,
       "name": "Kanye West",
-      "plays": 15,
+      "plays": 18,
       "last_week_plays": 18,
       "change": "+2"
     },
     {
       "rank": 9,
       "name": "Pooh Shiesty",
-      "plays": 15,
+      "plays": 17,
       "last_week_plays": 15,
       "change": "+3"
     },
     {
       "rank": 10,
-      "name": "Metro Boomin",
-      "plays": 14,
-      "last_week_plays": 18,
-      "change": "-1"
+      "name": "Freddie Gibbs",
+      "plays": 16,
+      "last_week_plays": 24,
+      "change": "-4"
     }
   ],
   "top_tracks": [
@@ -149,8 +149,8 @@
       "rank": 2,
       "name": "No Rapper - Lil Double 0",
       "plays": 3,
-      "last_week_plays": 2,
-      "change": "+40"
+      "last_week_plays": 3,
+      "change": "+7"
     },
     {
       "rank": 3,
@@ -168,42 +168,42 @@
     },
     {
       "rank": 5,
-      "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
+      "name": "BAD LUCK - Brent Faiyaz",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+71"
+      "change": "+155"
     },
     {
       "rank": 6,
+      "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
+      "plays": 3,
+      "last_week_plays": 1,
+      "change": "+70"
+    },
+    {
+      "rank": 7,
       "name": "In Vein - Rick Ross",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Steppin On Niggas - 21 Savage",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
-      "name": "Young Drug Dealers 2 (feat. Babyface Ray) - EST Gee",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
       "rank": 9,
-      "name": "Backdoor - Lil Durk",
+      "name": "I Wonder - Kanye West",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+267"
     },
     {
       "rank": 10,
-      "name": "Indonesian Fantasies - Sonder",
+      "name": "Young Drug Dealers 2 (feat. Babyface Ray) - EST Gee",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -212,10 +212,6 @@
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "J A Y E L E C T R O N I C A",
-        "plays": 1
-      },
       {
         "name": "Majid Jordan",
         "plays": 1
@@ -251,9 +247,13 @@
       {
         "name": "Justice",
         "plays": 1
+      },
+      {
+        "name": "Knobit",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 37,
+    "plays_of_new_tracks_pct": 36,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -274,6 +274,10 @@
       "plays": 3
     },
     {
+      "track": "BAD LUCK - Brent Faiyaz",
+      "plays": 3
+    },
+    {
       "track": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 3
     },
@@ -284,14 +288,14 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 99,
-    "Morning (5am-12pm)": 102,
-    "Afternoon (12pm-5pm)": 165,
-    "Evening (5pm-9pm)": 112,
+    "Morning (5am-12pm)": 103,
+    "Afternoon (12pm-5pm)": 205,
+    "Evening (5pm-9pm)": 113,
     "Night (9pm-12am)": 28
   },
   "day_of_week": {
-    "Mon": 95,
-    "Tue": 36,
+    "Mon": 96,
+    "Tue": 77,
     "Wed": 133,
     "Thu": 61,
     "Fri": 83,
@@ -302,7 +306,7 @@
   "streaks": [
     {
       "artist": "Gunna",
-      "days": 17
+      "days": 18
     },
     {
       "artist": "Future",
@@ -310,7 +314,7 @@
     },
     {
       "artist": "Kanye West",
-      "days": 9
+      "days": 10
     },
     {
       "artist": "Migos",
@@ -318,19 +322,20 @@
     },
     {
       "artist": "Pooh Shiesty",
-      "days": 6
+      "days": 7
     }
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 8,
-    "2000s": 18,
-    "2010s": 183,
-    "2020s": 296
+    "1980s": 2,
+    "1990s": 11,
+    "2000s": 24,
+    "2010s": 192,
+    "2020s": 318
   },
   "listening_style": {
     "played_from": {
-      "other": 481,
+      "other": 523,
       "playlist": 25
     },
     "full_album_sessions": 0
