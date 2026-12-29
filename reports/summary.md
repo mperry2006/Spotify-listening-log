@@ -1,7 +1,7 @@
 # Listening Report
-**2026-12-21 to 2026-12-28** · updated 2026-12-28 22:43 ET
+**2026-12-22 to 2026-12-29** · updated 2026-12-29 07:40 ET
 
-**525 plays** (-49 vs last week) · **1795 minutes** · 230 artists · 475 songs
+**506 plays** (-87 vs last week) · **1737 minutes** · 227 artists · 464 songs
 
 _Counting real listens only. 10 skips left out (2% skip rate)._
 
@@ -9,33 +9,33 @@ _Counting real listens only. 10 skips left out (2% skip rate)._
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
 | 1 | Gunna | 36 | +7 |
-| 2 | Drake | 32 | -1 |
-| 3 | Future | 32 | = |
+| 2 | Future | 32 | +1 |
+| 3 | Drake | 30 | -2 |
 | 4 | The Weeknd | 22 | NEW |
 | 5 | J. Cole | 21 | -3 |
 | 6 | Young Thug | 20 | +11 |
-| 7 | Lil Baby | 19 | +6 |
-| 8 | Freddie Gibbs | 15 | -2 |
-| 9 | Metro Boomin | 15 | +1 |
-| 10 | Kanye West | 15 | -1 |
+| 7 | Lil Baby | 18 | +6 |
+| 8 | Kanye West | 15 | +2 |
+| 9 | Pooh Shiesty | 15 | +3 |
+| 10 | Metro Boomin | 14 | -1 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | G.I.H.F. - Rylo Rodriguez | 5 | +3 |
 | 2 | No Rapper - Lil Double 0 | 3 | +40 |
-| 3 | We Major - Kanye West | 3 | +128 |
+| 3 | We Major - Kanye West | 3 | +136 |
 | 4 | on one tonight - Gunna | 3 | NEW |
-| 5 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | +63 |
+| 5 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | +71 |
 | 6 | In Vein - Rick Ross | 3 | NEW |
-| 7 | Eternal Light - Free Nationals | 2 | +266 |
-| 8 | Bathing Ape - Lelo | 2 | +349 |
-| 9 | Okok (Hibachi) - Jordan Ward | 2 | NEW |
-| 10 | MUD - GIVĒON | 2 | NEW |
+| 7 | Steppin On Niggas - 21 Savage | 2 | NEW |
+| 8 | Young Drug Dealers 2 (feat. Babyface Ray) - EST Gee | 2 | NEW |
+| 9 | Backdoor - Lil Durk | 2 | NEW |
+| 10 | Indonesian Fantasies - Sonder | 2 | NEW |
 
 ## Discovery
 37% of plays were songs not in your log before this week.
-New artists: Avenoir (7), Mick Jenkins (2), J A Y E L E C T R O N I C A (1), Majid Jordan (1), Tia Gordon (1), Joyce Wrice (1), Dahi (1), Cory Gunz (1), Kelly Rowland (1), Mr Hudson (1)
+New artists: J A Y E L E C T R O N I C A (1), Majid Jordan (1), Tia Gordon (1), Joyce Wrice (1), Dahi (1), Cory Gunz (1), Kelly Rowland (1), Mr Hudson (1), French Montana (1), Justice (1)
 
 ## On repeat (3+ plays)
 - G.I.H.F. - Rylo Rodriguez - 5x
@@ -55,13 +55,13 @@ New artists: Avenoir (7), Mick Jenkins (2), J A Y E L E C T R O N I C A (1), Maj
 ## When you listen
 ```
 Late night (12am-5am)  ████████████ 99
-Morning (5am-12pm)     ███████████████ 121
+Morning (5am-12pm)     ████████████ 102
 Afternoon (12pm-5pm)   ████████████████████ 165
 Evening (5pm-9pm)      ██████████████ 112
 Night (9pm-12am)       ███ 28
 
 Mon                    ██████████████ 95
-Tue                    ████████ 55
+Tue                    █████ 36
 Wed                    ████████████████████ 133
 Thu                    █████████ 61
 Fri                    ████████████ 83
@@ -77,10 +77,10 @@ Sun                    ██████ 39
 - Pooh Shiesty: 6 days in a row
 
 ## Eras
-1970s: 1, 1990s: 9, 2000s: 19, 2010s: 189, 2020s: 307
+1970s: 1, 1990s: 8, 2000s: 18, 2010s: 183, 2020s: 296
 
 ## How you listen
-Played from: other 500, playlist 25
+Played from: other 481, playlist 25
 Full-album sessions (4+ tracks in a row): 0
 
 _Log started 2026-10-26 · 4310 plays recorded total._

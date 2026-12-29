@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T22:43-05:00",
+  "generated_at": "2026-12-29T07:40-05:00",
   "window": {
-    "start": "2026-12-21",
-    "end": "2026-12-28"
+    "start": "2026-12-22",
+    "end": "2026-12-29"
   },
   "log_since": "2026-10-26",
   "total_plays_logged": 4310,
   "this_week": {
-    "plays": 525,
-    "minutes": 1795,
-    "unique_tracks": 475,
-    "unique_artists": 230
+    "plays": 506,
+    "minutes": 1737,
+    "unique_tracks": 464,
+    "unique_artists": 227
   },
   "last_week": {
-    "plays": 574,
-    "minutes": 1909
+    "plays": 593,
+    "minutes": 1967
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -75,17 +75,17 @@
     },
     {
       "rank": 2,
-      "name": "Drake",
-      "plays": 32,
-      "last_week_plays": 43,
-      "change": "-1"
-    },
-    {
-      "rank": 3,
       "name": "Future",
       "plays": 32,
       "last_week_plays": 26,
-      "change": "="
+      "change": "+1"
+    },
+    {
+      "rank": 3,
+      "name": "Drake",
+      "plays": 30,
+      "last_week_plays": 45,
+      "change": "-2"
     },
     {
       "rank": 4,
@@ -111,28 +111,28 @@
     {
       "rank": 7,
       "name": "Lil Baby",
-      "plays": 19,
-      "last_week_plays": 14,
+      "plays": 18,
+      "last_week_plays": 15,
       "change": "+6"
     },
     {
       "rank": 8,
-      "name": "Freddie Gibbs",
+      "name": "Kanye West",
       "plays": 15,
-      "last_week_plays": 23,
-      "change": "-2"
+      "last_week_plays": 18,
+      "change": "+2"
     },
     {
       "rank": 9,
-      "name": "Metro Boomin",
+      "name": "Pooh Shiesty",
       "plays": 15,
-      "last_week_plays": 17,
-      "change": "+1"
+      "last_week_plays": 15,
+      "change": "+3"
     },
     {
       "rank": 10,
-      "name": "Kanye West",
-      "plays": 15,
+      "name": "Metro Boomin",
+      "plays": 14,
       "last_week_plays": 18,
       "change": "-1"
     }
@@ -157,7 +157,7 @@
       "name": "We Major - Kanye West",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+128"
+      "change": "+136"
     },
     {
       "rank": 4,
@@ -171,7 +171,7 @@
       "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+63"
+      "change": "+71"
     },
     {
       "rank": 6,
@@ -182,28 +182,28 @@
     },
     {
       "rank": 7,
-      "name": "Eternal Light - Free Nationals",
+      "name": "Steppin On Niggas - 21 Savage",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+266"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Bathing Ape - Lelo",
+      "name": "Young Drug Dealers 2 (feat. Babyface Ray) - EST Gee",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+349"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "Okok (Hibachi) - Jordan Ward",
+      "name": "Backdoor - Lil Durk",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "MUD - GIVĒON",
+      "name": "Indonesian Fantasies - Sonder",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -212,14 +212,6 @@
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "Avenoir",
-        "plays": 7
-      },
-      {
-        "name": "Mick Jenkins",
-        "plays": 2
-      },
       {
         "name": "J A Y E L E C T R O N I C A",
         "plays": 1
@@ -250,6 +242,14 @@
       },
       {
         "name": "Mr Hudson",
+        "plays": 1
+      },
+      {
+        "name": "French Montana",
+        "plays": 1
+      },
+      {
+        "name": "Justice",
         "plays": 1
       }
     ],
@@ -284,14 +284,14 @@
   ],
   "time_of_day": {
     "Late night (12am-5am)": 99,
-    "Morning (5am-12pm)": 121,
+    "Morning (5am-12pm)": 102,
     "Afternoon (12pm-5pm)": 165,
     "Evening (5pm-9pm)": 112,
     "Night (9pm-12am)": 28
   },
   "day_of_week": {
     "Mon": 95,
-    "Tue": 55,
+    "Tue": 36,
     "Wed": 133,
     "Thu": 61,
     "Fri": 83,
@@ -323,14 +323,14 @@
   ],
   "release_eras": {
     "1970s": 1,
-    "1990s": 9,
-    "2000s": 19,
-    "2010s": 189,
-    "2020s": 307
+    "1990s": 8,
+    "2000s": 18,
+    "2010s": 183,
+    "2020s": 296
   },
   "listening_style": {
     "played_from": {
-      "other": 500,
+      "other": 481,
       "playlist": 25
     },
     "full_album_sessions": 0
