@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T15:49-05:00",
+  "generated_at": "2026-12-29T20:53-05:00",
   "window": {
     "start": "2026-12-22",
     "end": "2026-12-29"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4357,
+  "total_plays_logged": 4377,
   "this_week": {
-    "plays": 548,
-    "minutes": 1889,
-    "unique_tracks": 497,
-    "unique_artists": 234
+    "plays": 537,
+    "minutes": 1858,
+    "unique_tracks": 489,
+    "unique_artists": 238
   },
   "last_week": {
-    "plays": 598,
-    "minutes": 1983
+    "plays": 613,
+    "minutes": 2032
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,141 +69,141 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 37,
-      "last_week_plays": 20,
+      "plays": 35,
+      "last_week_plays": 21,
       "change": "+7"
     },
     {
       "rank": 2,
       "name": "Future",
       "plays": 33,
-      "last_week_plays": 26,
-      "change": "+1"
+      "last_week_plays": 27,
+      "change": "+2"
     },
     {
       "rank": 3,
       "name": "Drake",
       "plays": 31,
-      "last_week_plays": 45,
+      "last_week_plays": 46,
       "change": "-2"
     },
     {
       "rank": 4,
       "name": "J. Cole",
-      "plays": 25,
-      "last_week_plays": 33,
+      "plays": 24,
+      "last_week_plays": 34,
       "change": "-2"
     },
     {
       "rank": 5,
-      "name": "Young Thug",
-      "plays": 22,
-      "last_week_plays": 12,
-      "change": "+12"
-    },
-    {
-      "rank": 6,
       "name": "The Weeknd",
       "plays": 22,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 6,
+      "name": "Young Thug",
+      "plays": 21,
+      "last_week_plays": 12,
+      "change": "+11"
+    },
+    {
       "rank": 7,
       "name": "Lil Baby",
       "plays": 20,
-      "last_week_plays": 15,
-      "change": "+6"
+      "last_week_plays": 14,
+      "change": "+7"
     },
     {
       "rank": 8,
       "name": "Kanye West",
-      "plays": 18,
-      "last_week_plays": 18,
-      "change": "+2"
+      "plays": 17,
+      "last_week_plays": 20,
+      "change": "+1"
     },
     {
       "rank": 9,
       "name": "Pooh Shiesty",
       "plays": 17,
-      "last_week_plays": 15,
-      "change": "+3"
+      "last_week_plays": 13,
+      "change": "+7"
     },
     {
       "rank": 10,
-      "name": "Freddie Gibbs",
-      "plays": 16,
-      "last_week_plays": 24,
-      "change": "-4"
+      "name": "Brent Faiyaz",
+      "plays": 15,
+      "last_week_plays": 7,
+      "change": "+24"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 5,
-      "last_week_plays": 4,
-      "change": "+3"
+      "plays": 4,
+      "last_week_plays": 5,
+      "change": "="
     },
     {
       "rank": 2,
-      "name": "No Rapper - Lil Double 0",
-      "plays": 3,
-      "last_week_plays": 3,
-      "change": "+7"
-    },
-    {
-      "rank": 3,
       "name": "We Major - Kanye West",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+136"
+      "change": "+129"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "on one tonight - Gunna",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "BAD LUCK - Brent Faiyaz",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+155"
+      "change": "+147"
+    },
+    {
+      "rank": 5,
+      "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 6,
-      "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
-      "plays": 3,
-      "last_week_plays": 1,
-      "change": "+70"
-    },
-    {
-      "rank": 7,
       "name": "In Vein - Rick Ross",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 7,
+      "name": "Backdoor - Lil Durk",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
       "rank": 8,
-      "name": "Steppin On Niggas - 21 Savage",
+      "name": "Indonesian Fantasies - Sonder",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "I Wonder - Kanye West",
+      "name": "Spit Propane (feat. Gunna) - Offset",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+267"
+      "change": "+263"
     },
     {
       "rank": 10,
-      "name": "Young Drug Dealers 2 (feat. Babyface Ray) - EST Gee",
+      "name": "Runaway - J. Cole",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -253,17 +253,13 @@
         "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 36,
+    "plays_of_new_tracks_pct": 37,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 5
-    },
-    {
-      "track": "No Rapper - Lil Double 0",
-      "plays": 3
+      "plays": 4
     },
     {
       "track": "We Major - Kanye West",
@@ -289,13 +285,13 @@
   "time_of_day": {
     "Late night (12am-5am)": 99,
     "Morning (5am-12pm)": 103,
-    "Afternoon (12pm-5pm)": 205,
-    "Evening (5pm-9pm)": 113,
+    "Afternoon (12pm-5pm)": 203,
+    "Evening (5pm-9pm)": 104,
     "Night (9pm-12am)": 28
   },
   "day_of_week": {
     "Mon": 96,
-    "Tue": 77,
+    "Tue": 66,
     "Wed": 133,
     "Thu": 61,
     "Fri": 83,
@@ -310,7 +306,7 @@
     },
     {
       "artist": "Future",
-      "days": 17
+      "days": 18
     },
     {
       "artist": "Kanye West",
@@ -318,7 +314,7 @@
     },
     {
       "artist": "Migos",
-      "days": 9
+      "days": 10
     },
     {
       "artist": "Pooh Shiesty",
@@ -328,14 +324,14 @@
   "release_eras": {
     "1970s": 1,
     "1980s": 2,
-    "1990s": 11,
+    "1990s": 10,
     "2000s": 24,
-    "2010s": 192,
-    "2020s": 318
+    "2010s": 190,
+    "2020s": 310
   },
   "listening_style": {
     "played_from": {
-      "other": 523,
+      "other": 512,
       "playlist": 25
     },
     "full_album_sessions": 0
@@ -346,11 +342,11 @@
         "Drake",
         "J. Cole",
         "Future",
-        "Freddie Gibbs",
         "Kanye West",
         "Gunna",
         "Lil Double 0",
         "Lil Baby",
+        "Freddie Gibbs",
         "Westside Gunn",
         "Curren$y"
       ]
