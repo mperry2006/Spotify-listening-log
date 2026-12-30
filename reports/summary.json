@@ -1,34 +1,26 @@
 {
-  "generated_at": "2026-12-30T04:25-05:00",
+  "generated_at": "2026-12-30T12:41-05:00",
   "window": {
     "start": "2026-12-23",
     "end": "2026-12-30"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4392,
+  "total_plays_logged": 4393,
   "this_week": {
-    "plays": 516,
-    "minutes": 1771,
-    "unique_tracks": 468,
-    "unique_artists": 232
+    "plays": 468,
+    "minutes": 1612,
+    "unique_tracks": 426,
+    "unique_artists": 211
   },
   "last_week": {
-    "plays": 615,
-    "minutes": 2054
+    "plays": 655,
+    "minutes": 2189
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 2,
-    "skipped_plays": 10,
+    "skipped_plays": 8,
     "most_skipped_tracks": [
-      {
-        "track": "5AM IN PHILLY - Meek Mill",
-        "skips": 1
-      },
-      {
-        "track": "Demands - G Herbo",
-        "skips": 1
-      },
       {
         "track": "Workin Out - JID",
         "skips": 1
@@ -40,17 +32,17 @@
       {
         "track": "Moselle - Griselda",
         "skips": 1
+      },
+      {
+        "track": "LVL - A$AP Rocky",
+        "skips": 1
+      },
+      {
+        "track": "Spending Addiction - Gunna",
+        "skips": 1
       }
     ],
     "most_skipped_artists": [
-      {
-        "artist": "Meek Mill",
-        "skips": 1
-      },
-      {
-        "artist": "G Herbo",
-        "skips": 1
-      },
       {
         "artist": "JID",
         "skips": 1
@@ -62,79 +54,87 @@
       {
         "artist": "Griselda",
         "skips": 1
+      },
+      {
+        "artist": "A$AP Rocky",
+        "skips": 1
+      },
+      {
+        "artist": "Gunna",
+        "skips": 1
       }
     ]
   },
   "top_artists": [
     {
       "rank": 1,
-      "name": "Gunna",
-      "plays": 36,
-      "last_week_plays": 18,
-      "change": "+8"
-    },
-    {
-      "rank": 2,
       "name": "Future",
       "plays": 34,
       "last_week_plays": 24,
-      "change": "+4"
+      "change": "+6"
+    },
+    {
+      "rank": 2,
+      "name": "Gunna",
+      "plays": 34,
+      "last_week_plays": 19,
+      "change": "+7"
     },
     {
       "rank": 3,
-      "name": "Drake",
-      "plays": 26,
-      "last_week_plays": 46,
-      "change": "-2"
-    },
-    {
-      "rank": 4,
       "name": "The Weeknd",
       "plays": 22,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
-      "name": "Young Thug",
-      "plays": 21,
-      "last_week_plays": 9,
-      "change": "+21"
-    },
-    {
-      "rank": 6,
-      "name": "J. Cole",
+      "rank": 4,
+      "name": "Drake",
       "plays": 20,
-      "last_week_plays": 35,
-      "change": "-4"
+      "last_week_plays": 53,
+      "change": "-3"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "name": "Lil Baby",
       "plays": 20,
       "last_week_plays": 13,
-      "change": "+10"
+      "change": "+11"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "name": "Young Thug",
+      "plays": 20,
+      "last_week_plays": 10,
+      "change": "+18"
+    },
+    {
+      "rank": 7,
       "name": "Pooh Shiesty",
       "plays": 17,
       "last_week_plays": 11,
-      "change": "+14"
+      "change": "+15"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Kanye West",
       "plays": 16,
       "last_week_plays": 20,
-      "change": "-1"
+      "change": "="
+    },
+    {
+      "rank": 9,
+      "name": "Metro Boomin",
+      "plays": 15,
+      "last_week_plays": 16,
+      "change": "+3"
     },
     {
       "rank": 10,
-      "name": "Freddie Gibbs",
+      "name": "J. Cole",
       "plays": 15,
-      "last_week_plays": 25,
-      "change": "-5"
+      "last_week_plays": 40,
+      "change": "-8"
     }
   ],
   "top_tracks": [
@@ -182,28 +182,28 @@
     },
     {
       "rank": 7,
-      "name": "Garden Kisses - GIVĒON",
+      "name": "Million Dollar Play - Future",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Sacrifices (with EARTHGANG & J. Cole feat. Smino & Saba) - Dreamville",
+      "name": "Everyday Struggle - 2005 Remaster - The Notorious B.I.G.",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "Do You Like Me? - Daniel Caesar",
+      "name": "I'm Back - Pooh Shiesty",
       "plays": 2,
-      "last_week_plays": 1,
-      "change": "+302"
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 10,
-      "name": "Pipe Down - Drake",
+      "name": "Recognize Real (with Gunna) - Young Thug",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -212,14 +212,6 @@
   "dropped_off": [],
   "discovery": {
     "new_artists": [
-      {
-        "name": "Majid Jordan",
-        "plays": 1
-      },
-      {
-        "name": "Tia Gordon",
-        "plays": 1
-      },
       {
         "name": "Joyce Wrice",
         "plays": 1
@@ -251,9 +243,17 @@
       {
         "name": "Knobit",
         "plays": 1
+      },
+      {
+        "name": "Imogen Heap",
+        "plays": 1
+      },
+      {
+        "name": "Clams Casino",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 37,
+    "plays_of_new_tracks_pct": 39,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -283,22 +283,22 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 66,
-    "Morning (5am-12pm)": 103,
-    "Afternoon (12pm-5pm)": 203,
+    "Late night (12am-5am)": 58,
+    "Morning (5am-12pm)": 67,
+    "Afternoon (12pm-5pm)": 199,
     "Evening (5pm-9pm)": 105,
     "Night (9pm-12am)": 39
   },
   "day_of_week": {
     "Mon": 96,
     "Tue": 78,
-    "Wed": 100,
+    "Wed": 52,
     "Thu": 61,
     "Fri": 83,
     "Sat": 59,
     "Sun": 39
   },
-  "busiest_day": "Wed",
+  "busiest_day": "Mon",
   "streaks": [
     {
       "artist": "Gunna",
@@ -325,13 +325,13 @@
     "1970s": 1,
     "1980s": 2,
     "1990s": 10,
-    "2000s": 23,
-    "2010s": 179,
-    "2020s": 301
+    "2000s": 20,
+    "2010s": 166,
+    "2020s": 269
   },
   "listening_style": {
     "played_from": {
-      "other": 491,
+      "other": 443,
       "playlist": 25
     },
     "full_album_sessions": 0
