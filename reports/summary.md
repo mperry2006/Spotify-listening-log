@@ -1,37 +1,37 @@
 # Listening Report
-**2026-12-22 to 2026-12-29** · updated 2026-12-29 20:53 ET
+**2026-12-23 to 2026-12-30** · updated 2026-12-30 04:25 ET
 
-**537 plays** (-76 vs last week) · **1858 minutes** · 238 artists · 489 songs
+**516 plays** (-99 vs last week) · **1771 minutes** · 232 artists · 468 songs
 
 _Counting real listens only. 10 skips left out (2% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Gunna | 35 | +7 |
-| 2 | Future | 33 | +2 |
-| 3 | Drake | 31 | -2 |
-| 4 | J. Cole | 24 | -2 |
-| 5 | The Weeknd | 22 | NEW |
-| 6 | Young Thug | 21 | +11 |
-| 7 | Lil Baby | 20 | +7 |
-| 8 | Kanye West | 17 | +1 |
-| 9 | Pooh Shiesty | 17 | +7 |
-| 10 | Brent Faiyaz | 15 | +24 |
+| 1 | Gunna | 36 | +8 |
+| 2 | Future | 34 | +4 |
+| 3 | Drake | 26 | -2 |
+| 4 | The Weeknd | 22 | NEW |
+| 5 | Young Thug | 21 | +21 |
+| 6 | J. Cole | 20 | -4 |
+| 7 | Lil Baby | 20 | +10 |
+| 8 | Pooh Shiesty | 17 | +14 |
+| 9 | Kanye West | 16 | -1 |
+| 10 | Freddie Gibbs | 15 | -5 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | G.I.H.F. - Rylo Rodriguez | 4 | = |
-| 2 | We Major - Kanye West | 3 | +129 |
+| 2 | We Major - Kanye West | 3 | +102 |
 | 3 | on one tonight - Gunna | 3 | NEW |
-| 4 | BAD LUCK - Brent Faiyaz | 3 | +147 |
+| 4 | BAD LUCK - Brent Faiyaz | 3 | +120 |
 | 5 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | NEW |
 | 6 | In Vein - Rick Ross | 3 | NEW |
-| 7 | Backdoor - Lil Durk | 2 | NEW |
-| 8 | Indonesian Fantasies - Sonder | 2 | NEW |
-| 9 | Spit Propane (feat. Gunna) - Offset | 2 | +263 |
-| 10 | Runaway - J. Cole | 2 | NEW |
+| 7 | Garden Kisses - GIVĒON | 2 | NEW |
+| 8 | Sacrifices (with EARTHGANG & J. Cole feat. Smino & Saba) - Dreamville | 2 | NEW |
+| 9 | Do You Like Me? - Daniel Caesar | 2 | +302 |
+| 10 | Pipe Down - Drake | 2 | NEW |
 
 ## Discovery
 37% of plays were songs not in your log before this week.
@@ -54,33 +54,33 @@ New artists: Majid Jordan (1), Tia Gordon (1), Joyce Wrice (1), Dahi (1), Cory G
 
 ## When you listen
 ```
-Late night (12am-5am)  ██████████ 99
+Late night (12am-5am)  ███████ 66
 Morning (5am-12pm)     ██████████ 103
 Afternoon (12pm-5pm)   ████████████████████ 203
-Evening (5pm-9pm)      ██████████ 104
-Night (9pm-12am)       ███ 28
+Evening (5pm-9pm)      ██████████ 105
+Night (9pm-12am)       ████ 39
 
-Mon                    ██████████████ 96
-Tue                    ██████████ 66
-Wed                    ████████████████████ 133
-Thu                    █████████ 61
-Fri                    ████████████ 83
-Sat                    █████████ 59
-Sun                    ██████ 39
+Mon                    ███████████████████ 96
+Tue                    ████████████████ 78
+Wed                    ████████████████████ 100
+Thu                    ████████████ 61
+Fri                    █████████████████ 83
+Sat                    ████████████ 59
+Sun                    ████████ 39
 ```
 
 ## Streaks
-- Gunna: 18 days in a row
+- Gunna: 19 days in a row
 - Future: 18 days in a row
 - Kanye West: 10 days in a row
 - Migos: 10 days in a row
 - Pooh Shiesty: 7 days in a row
 
 ## Eras
-1970s: 1, 1980s: 2, 1990s: 10, 2000s: 24, 2010s: 190, 2020s: 310
+1970s: 1, 1980s: 2, 1990s: 10, 2000s: 23, 2010s: 179, 2020s: 301
 
 ## How you listen
-Played from: other 512, playlist 25
+Played from: other 491, playlist 25
 Full-album sessions (4+ tracks in a row): 0
 
-_Log started 2026-10-26 · 4377 plays recorded total._
+_Log started 2026-10-26 · 4392 plays recorded total._

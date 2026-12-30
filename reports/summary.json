@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T20:53-05:00",
+  "generated_at": "2026-12-30T04:25-05:00",
   "window": {
-    "start": "2026-12-22",
-    "end": "2026-12-29"
+    "start": "2026-12-23",
+    "end": "2026-12-30"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4377,
+  "total_plays_logged": 4392,
   "this_week": {
-    "plays": 537,
-    "minutes": 1858,
-    "unique_tracks": 489,
-    "unique_artists": 238
+    "plays": 516,
+    "minutes": 1771,
+    "unique_tracks": 468,
+    "unique_artists": 232
   },
   "last_week": {
-    "plays": 613,
-    "minutes": 2032
+    "plays": 615,
+    "minutes": 2054
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Gunna",
-      "plays": 35,
-      "last_week_plays": 21,
-      "change": "+7"
+      "plays": 36,
+      "last_week_plays": 18,
+      "change": "+8"
     },
     {
       "rank": 2,
       "name": "Future",
-      "plays": 33,
-      "last_week_plays": 27,
-      "change": "+2"
+      "plays": 34,
+      "last_week_plays": 24,
+      "change": "+4"
     },
     {
       "rank": 3,
       "name": "Drake",
-      "plays": 31,
+      "plays": 26,
       "last_week_plays": 46,
       "change": "-2"
     },
     {
       "rank": 4,
-      "name": "J. Cole",
-      "plays": 24,
-      "last_week_plays": 34,
-      "change": "-2"
-    },
-    {
-      "rank": 5,
       "name": "The Weeknd",
       "plays": 22,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Young Thug",
       "plays": 21,
-      "last_week_plays": 12,
-      "change": "+11"
+      "last_week_plays": 9,
+      "change": "+21"
+    },
+    {
+      "rank": 6,
+      "name": "J. Cole",
+      "plays": 20,
+      "last_week_plays": 35,
+      "change": "-4"
     },
     {
       "rank": 7,
       "name": "Lil Baby",
       "plays": 20,
-      "last_week_plays": 14,
-      "change": "+7"
+      "last_week_plays": 13,
+      "change": "+10"
     },
     {
       "rank": 8,
-      "name": "Kanye West",
+      "name": "Pooh Shiesty",
       "plays": 17,
-      "last_week_plays": 20,
-      "change": "+1"
+      "last_week_plays": 11,
+      "change": "+14"
     },
     {
       "rank": 9,
-      "name": "Pooh Shiesty",
-      "plays": 17,
-      "last_week_plays": 13,
-      "change": "+7"
+      "name": "Kanye West",
+      "plays": 16,
+      "last_week_plays": 20,
+      "change": "-1"
     },
     {
       "rank": 10,
-      "name": "Brent Faiyaz",
+      "name": "Freddie Gibbs",
       "plays": 15,
-      "last_week_plays": 7,
-      "change": "+24"
+      "last_week_plays": 25,
+      "change": "-5"
     }
   ],
   "top_tracks": [
@@ -150,7 +150,7 @@
       "name": "We Major - Kanye West",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+129"
+      "change": "+102"
     },
     {
       "rank": 3,
@@ -164,7 +164,7 @@
       "name": "BAD LUCK - Brent Faiyaz",
       "plays": 3,
       "last_week_plays": 1,
-      "change": "+147"
+      "change": "+120"
     },
     {
       "rank": 5,
@@ -182,28 +182,28 @@
     },
     {
       "rank": 7,
-      "name": "Backdoor - Lil Durk",
+      "name": "Garden Kisses - GIVĒON",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "Indonesian Fantasies - Sonder",
+      "name": "Sacrifices (with EARTHGANG & J. Cole feat. Smino & Saba) - Dreamville",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 9,
-      "name": "Spit Propane (feat. Gunna) - Offset",
+      "name": "Do You Like Me? - Daniel Caesar",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+263"
+      "change": "+302"
     },
     {
       "rank": 10,
-      "name": "Runaway - J. Cole",
+      "name": "Pipe Down - Drake",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -283,16 +283,16 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 99,
+    "Late night (12am-5am)": 66,
     "Morning (5am-12pm)": 103,
     "Afternoon (12pm-5pm)": 203,
-    "Evening (5pm-9pm)": 104,
-    "Night (9pm-12am)": 28
+    "Evening (5pm-9pm)": 105,
+    "Night (9pm-12am)": 39
   },
   "day_of_week": {
     "Mon": 96,
-    "Tue": 66,
-    "Wed": 133,
+    "Tue": 78,
+    "Wed": 100,
     "Thu": 61,
     "Fri": 83,
     "Sat": 59,
@@ -302,7 +302,7 @@
   "streaks": [
     {
       "artist": "Gunna",
-      "days": 18
+      "days": 19
     },
     {
       "artist": "Future",
@@ -325,13 +325,13 @@
     "1970s": 1,
     "1980s": 2,
     "1990s": 10,
-    "2000s": 24,
-    "2010s": 190,
-    "2020s": 310
+    "2000s": 23,
+    "2010s": 179,
+    "2020s": 301
   },
   "listening_style": {
     "played_from": {
-      "other": 512,
+      "other": 491,
       "playlist": 25
     },
     "full_album_sessions": 0
