@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:35-05:00",
+  "generated_at": "2026-12-31T10:21-05:00",
   "window": {
     "start": "2026-12-24",
     "end": "2026-12-31"
@@ -13,8 +13,8 @@
     "unique_artists": 224
   },
   "last_week": {
-    "plays": 645,
-    "minutes": 2161
+    "plays": 625,
+    "minutes": 2095
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -70,7 +70,7 @@
       "rank": 1,
       "name": "Future",
       "plays": 35,
-      "last_week_plays": 25,
+      "last_week_plays": 24,
       "change": "+5"
     },
     {
@@ -91,7 +91,7 @@
       "rank": 4,
       "name": "Drake",
       "plays": 23,
-      "last_week_plays": 50,
+      "last_week_plays": 49,
       "change": "-3"
     },
     {
@@ -106,27 +106,27 @@
       "name": "Young Thug",
       "plays": 20,
       "last_week_plays": 11,
-      "change": "+15"
+      "change": "+13"
     },
     {
       "rank": 7,
       "name": "Pooh Shiesty",
       "plays": 19,
       "last_week_plays": 8,
-      "change": "+27"
+      "change": "+26"
     },
     {
       "rank": 8,
       "name": "Kanye West",
       "plays": 18,
-      "last_week_plays": 19,
+      "last_week_plays": 18,
       "change": "+1"
     },
     {
       "rank": 9,
       "name": "J. Cole",
       "plays": 18,
-      "last_week_plays": 39,
+      "last_week_plays": 35,
       "change": "-7"
     },
     {
@@ -134,7 +134,7 @@
       "name": "21 Savage",
       "plays": 15,
       "last_week_plays": 12,
-      "change": "+9"
+      "change": "+8"
     }
   ],
   "top_tracks": [
@@ -157,7 +157,7 @@
       "name": "No Rapper - Lil Double 0",
       "plays": 3,
       "last_week_plays": 4,
-      "change": "="
+      "change": "-1"
     },
     {
       "rank": 4,
@@ -192,7 +192,7 @@
       "name": "We Major - Kanye West",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+522"
+      "change": "+512"
     },
     {
       "rank": 9,

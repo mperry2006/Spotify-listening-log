@@ -1,7 +1,7 @@
 # Listening Report
-**2026-12-24 to 2026-12-31** · updated 2026-12-31 01:35 ET
+**2026-12-24 to 2026-12-31** · updated 2026-12-31 10:21 ET
 
-**510 plays** (-135 vs last week) · **1744 minutes** · 224 artists · 467 songs
+**510 plays** (-115 vs last week) · **1744 minutes** · 224 artists · 467 songs
 
 _Counting real listens only. 8 skips left out (2% skip rate)._
 
@@ -13,23 +13,23 @@ _Counting real listens only. 8 skips left out (2% skip rate)._
 | 3 | Lil Baby | 24 | +10 |
 | 4 | Drake | 23 | -3 |
 | 5 | The Weeknd | 23 | NEW |
-| 6 | Young Thug | 20 | +15 |
-| 7 | Pooh Shiesty | 19 | +27 |
+| 6 | Young Thug | 20 | +13 |
+| 7 | Pooh Shiesty | 19 | +26 |
 | 8 | Kanye West | 18 | +1 |
 | 9 | J. Cole | 18 | -7 |
-| 10 | 21 Savage | 15 | +9 |
+| 10 | 21 Savage | 15 | +8 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
 | 1 | G.I.H.F. - Rylo Rodriguez | 4 | = |
 | 2 | In Vein - Rick Ross | 4 | NEW |
-| 3 | No Rapper - Lil Double 0 | 3 | = |
+| 3 | No Rapper - Lil Double 0 | 3 | -1 |
 | 4 | Ryder Music - 50 Cent | 3 | NEW |
 | 5 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | NEW |
 | 6 | Vogue cover (feat. Stove God Cooks) - Westside Gunn | 2 | NEW |
 | 7 | On A Mountain - Gunna | 2 | NEW |
-| 8 | We Major - Kanye West | 2 | +522 |
+| 8 | We Major - Kanye West | 2 | +512 |
 | 9 | Thug Life - Rod Wave | 2 | NEW |
 | 10 | poochie gown - Gunna | 2 | NEW |
 

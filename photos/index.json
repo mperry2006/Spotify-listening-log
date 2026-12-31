@@ -1,29 +1,31 @@
 {
-  "generated_at": "2026-12-14T15:46+00:00",
+  "generated_at": "2026-12-31T15:22+00:00",
   "week": {
-    "start": "2026-12-07",
-    "end": "2026-12-14"
+    "start": "2026-12-24",
+    "end": "2026-12-31"
   },
   "note": "Credit each photo as: Photo: <credit>, <license>.",
   "photos": [
     {
-      "artist": "Young Thug",
+      "artist": "Future",
       "why": [
-        "#1 artist this week (14 plays)"
+        "#1 artist this week (35 plays)",
+        "20-day listening streak"
       ],
-      "file": "photos/young-thug.jpg",
+      "file": "photos/future.jpg",
       "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Young_Thug",
-      "about": "American rapper (born 1991)",
-      "credit": "Marcus Rasmussen",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Young_Thug_at_FIU_(cropped).jpg"
+      "wikipedia": "https://en.wikipedia.org/wiki/Future_(rapper)",
+      "about": "American rapper (born 1983)",
+      "credit": "FreeTrash",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Future_in_2026.jpg"
     },
     {
       "artist": "Gunna",
       "why": [
-        "#2 artist this week (14 plays)"
+        "#2 artist this week (33 plays)",
+        "20-day listening streak"
       ],
       "file": "photos/gunna.png",
       "found_via": "Wikipedia",
@@ -35,67 +37,23 @@
       "source": "https://commons.wikimedia.org/wiki/File:Gunna_June_2025.png"
     },
     {
-      "artist": "Veeze",
+      "artist": "Lil Baby",
       "why": [
-        "#3 artist this week (14 plays)",
-        "10-day listening streak"
+        "#3 artist this week (24 plays)"
       ],
-      "file": "photos/veeze.jpg",
+      "file": "photos/lil-baby.png",
       "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Veeze",
-      "about": "American rapper (born 1995)",
-      "credit": "Abcicero",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Veeze_Detroit_(2023).jpg"
-    },
-    {
-      "artist": "Metro Boomin",
-      "why": [
-        "#4 artist this week (13 plays)"
-      ],
-      "file": "photos/metro-boomin.jpg",
-      "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Metro_Boomin",
-      "about": "American record producer (born 1993)",
-      "credit": "HOTSPOTATL",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Metro_Boomin_November_2025.jpg"
-    },
-    {
-      "artist": "Future",
-      "why": [
-        "#5 artist this week (13 plays)",
-        "3-day listening streak"
-      ],
-      "file": "photos/future.jpg",
-      "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Future_(rapper)",
-      "about": "American rapper (born 1983)",
-      "credit": "Frank Schwichtenberg",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Future_-_Openair_Frauenfeld_2019_01_(rectangular_crop).jpg"
-    },
-    {
-      "artist": "J. Cole",
-      "why": [
-        "#6 artist this week (11 plays)"
-      ],
-      "file": "photos/j-cole.jpg",
-      "found_via": "Openverse (flickr)",
-      "wikipedia": "",
-      "about": "SC 170040 - Capt. F. J. Cole, Group Weather Officer, is testing the anemometer. 16 February, 1943.",
-      "credit": "Signal Corps Archive",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://www.flickr.com/photos/186360156@N02/52233485089"
+      "wikipedia": "https://en.wikipedia.org/wiki/Lil_Baby",
+      "about": "American rapper (born 1994)",
+      "credit": "MILLION DOLLAZ WORTH OF GAME",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lil_Baby_2023.png"
     },
     {
       "artist": "Drake",
       "why": [
-        "#8 artist this week (10 plays)"
+        "#4 artist this week (23 plays)"
       ],
       "file": "photos/drake.jpg",
       "found_via": "Wikipedia",
@@ -107,39 +65,95 @@
       "source": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg"
     },
     {
-      "artist": "Justin Bieber",
+      "artist": "The Weeknd",
       "why": [
-        "new discovery (2 plays)"
+        "#5 artist this week (23 plays), new to the chart"
       ],
-      "file": "photos/justin-bieber.jpg",
+      "file": "photos/the-weeknd.jpg",
       "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Justin_Bieber",
-      "about": "Canadian singer (born 1994)",
-      "credit": "Daniel Torok",
-      "license": "Public domain",
-      "license_url": "",
-      "source": "https://commons.wikimedia.org/wiki/File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg"
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Weeknd",
+      "about": "Canadian singer and songwriter (born 1990)",
+      "credit": "Brian Ziff",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg"
     },
     {
-      "artist": "Baby Smoove",
+      "artist": "Kanye West",
+      "why": [
+        "#8 artist this week (18 plays)",
+        "11-day listening streak"
+      ],
+      "file": "photos/kanye-west.jpg",
+      "found_via": "Openverse (flickr)",
+      "wikipedia": "",
+      "about": "Kanye West's 808s & Heartbreak @ The Hollywood Bowl - Night 1 (09/25/15)",
+      "credit": "bored4music",
+      "license": "BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/54651331@N02/21746232781"
+    },
+    {
+      "artist": "Dahi",
       "why": [
         "new discovery (1 plays)"
       ],
-      "file": "photos/baby-smoove.png",
+      "file": "photos/dahi.jpg",
+      "found_via": "Openverse (flickr)",
+      "wikipedia": "",
+      "about": "Dj Big Setup for Dahihandi Celebration in Gurgaon",
+      "credit": "videek",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://www.flickr.com/photos/193845755@N03/52231274914"
+    },
+    {
+      "artist": "Cory Gunz",
+      "why": [
+        "new discovery (1 plays)"
+      ],
+      "file": "photos/cory-gunz.jpg",
       "found_via": "Wikipedia",
-      "wikipedia": "https://en.wikipedia.org/wiki/Baby_Smoove",
-      "about": "American rapper (born 1996)",
-      "credit": "Corey Watts",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cory_Gunz",
+      "about": "American rapper (born 1987)",
+      "credit": "sierraimagefilms",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Baby_Smoove.png"
+      "source": "https://commons.wikimedia.org/wiki/File:Cory_Gunz.jpg"
+    },
+    {
+      "artist": "Kelly Rowland",
+      "why": [
+        "new discovery (1 plays)"
+      ],
+      "file": "photos/kelly-rowland.jpg",
+      "found_via": "Wikipedia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kelly_Rowland",
+      "about": "American singer, songwriter and actress (born 1981)",
+      "credit": "Eva Rinaldi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kelly_Rowland_11,_2012.jpg"
+    },
+    {
+      "artist": "Migos",
+      "why": [
+        "11-day listening streak"
+      ],
+      "file": "photos/migos.jpg",
+      "found_via": "Wikipedia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Migos",
+      "about": "American hip-hop group",
+      "credit": "The Come Up Show",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Migos_Veld_festival_2017.jpg"
     }
   ],
   "no_photo_found": [
-    "Westside Gunn",
-    "Talibando",
-    "kiLL edward",
-    "Your Boy Posca",
-    "Lil Durk"
+    "Young Thug",
+    "Pooh Shiesty",
+    "TK Kravitz",
+    "Joyce Wrice"
   ]
 }
