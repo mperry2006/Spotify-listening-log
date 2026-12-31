@@ -1,34 +1,26 @@
 {
-  "generated_at": "2026-12-31T10:21-05:00",
+  "generated_at": "2026-12-31T16:53-05:00",
   "window": {
     "start": "2026-12-24",
     "end": "2026-12-31"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4484,
+  "total_plays_logged": 4534,
   "this_week": {
-    "plays": 510,
-    "minutes": 1744,
-    "unique_tracks": 467,
-    "unique_artists": 224
+    "plays": 536,
+    "minutes": 1819,
+    "unique_tracks": 488,
+    "unique_artists": 231
   },
   "last_week": {
-    "plays": 625,
-    "minutes": 2095
+    "plays": 623,
+    "minutes": 2100
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 2,
-    "skipped_plays": 8,
+    "skip_rate_pct": 1,
+    "skipped_plays": 6,
     "most_skipped_tracks": [
-      {
-        "track": "Homesick - Freddie Gibbs",
-        "skips": 1
-      },
-      {
-        "track": "Moselle - Griselda",
-        "skips": 1
-      },
       {
         "track": "LVL - A$AP Rocky",
         "skips": 1
@@ -40,17 +32,17 @@
       {
         "track": "Hotel Bel-Air - Jay Worthy",
         "skips": 1
+      },
+      {
+        "track": "Hurry Up Tomorrow - The Weeknd",
+        "skips": 1
+      },
+      {
+        "track": "Me or Sum (feat. Future & Lil Baby) - Nardo Wick",
+        "skips": 1
       }
     ],
     "most_skipped_artists": [
-      {
-        "artist": "Freddie Gibbs",
-        "skips": 1
-      },
-      {
-        "artist": "Griselda",
-        "skips": 1
-      },
       {
         "artist": "A$AP Rocky",
         "skips": 1
@@ -62,6 +54,14 @@
       {
         "artist": "Jay Worthy",
         "skips": 1
+      },
+      {
+        "artist": "The Weeknd",
+        "skips": 1
+      },
+      {
+        "artist": "Nardo Wick",
+        "skips": 1
       }
     ]
   },
@@ -69,28 +69,28 @@
     {
       "rank": 1,
       "name": "Future",
-      "plays": 35,
+      "plays": 38,
       "last_week_plays": 24,
       "change": "+5"
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 33,
-      "last_week_plays": 21,
-      "change": "+6"
+      "plays": 35,
+      "last_week_plays": 23,
+      "change": "+5"
     },
     {
       "rank": 3,
       "name": "Lil Baby",
-      "plays": 24,
-      "last_week_plays": 14,
-      "change": "+10"
+      "plays": 28,
+      "last_week_plays": 15,
+      "change": "+9"
     },
     {
       "rank": 4,
       "name": "Drake",
-      "plays": 23,
+      "plays": 25,
       "last_week_plays": 49,
       "change": "-3"
     },
@@ -104,37 +104,37 @@
     {
       "rank": 6,
       "name": "Young Thug",
-      "plays": 20,
-      "last_week_plays": 11,
-      "change": "+13"
+      "plays": 21,
+      "last_week_plays": 10,
+      "change": "+16"
     },
     {
       "rank": 7,
-      "name": "Pooh Shiesty",
-      "plays": 19,
-      "last_week_plays": 8,
-      "change": "+26"
+      "name": "J. Cole",
+      "plays": 21,
+      "last_week_plays": 35,
+      "change": "-5"
     },
     {
       "rank": 8,
       "name": "Kanye West",
-      "plays": 18,
-      "last_week_plays": 18,
-      "change": "+1"
+      "plays": 20,
+      "last_week_plays": 19,
+      "change": "="
     },
     {
       "rank": 9,
-      "name": "J. Cole",
-      "plays": 18,
-      "last_week_plays": 35,
-      "change": "-7"
+      "name": "Pooh Shiesty",
+      "plays": 19,
+      "last_week_plays": 8,
+      "change": "+21"
     },
     {
       "rank": 10,
       "name": "21 Savage",
-      "plays": 15,
-      "last_week_plays": 12,
-      "change": "+8"
+      "plays": 17,
+      "last_week_plays": 13,
+      "change": "+7"
     }
   ],
   "top_tracks": [
@@ -154,59 +154,59 @@
     },
     {
       "rank": 3,
-      "name": "No Rapper - Lil Double 0",
-      "plays": 3,
-      "last_week_plays": 4,
-      "change": "-1"
-    },
-    {
-      "rank": 4,
-      "name": "Ryder Music - 50 Cent",
-      "plays": 3,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 5,
       "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 3,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 4,
+      "name": "poochie gown - Gunna",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 5,
+      "name": "3 Headed Snake (feat. Young Thug) - Gunna",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
       "rank": 6,
-      "name": "Vogue cover (feat. Stove God Cooks) - Westside Gunn",
+      "name": "Lil Baby - Young Thug",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 7,
-      "name": "On A Mountain - Gunna",
+      "name": "ALL MINE - Brent Faiyaz",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
       "rank": 8,
-      "name": "We Major - Kanye West",
+      "name": "Saturday Night Special - Curren$y",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+512"
+      "change": "+294"
     },
     {
       "rank": 9,
-      "name": "Thug Life - Rod Wave",
+      "name": "COUNT UP - Gunna",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+154"
     },
     {
       "rank": 10,
-      "name": "poochie gown - Gunna",
+      "name": "KAPITOL DENIM - LUCKI",
       "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "last_week_plays": 1,
+      "change": "+269"
     }
   ],
   "dropped_off": [],
@@ -215,14 +215,6 @@
       {
         "name": "TK Kravitz",
         "plays": 2
-      },
-      {
-        "name": "Joyce Wrice",
-        "plays": 1
-      },
-      {
-        "name": "Dahi",
-        "plays": 1
       },
       {
         "name": "Cory Gunz",
@@ -251,6 +243,14 @@
       {
         "name": "Imogen Heap",
         "plays": 1
+      },
+      {
+        "name": "Clams Casino",
+        "plays": 1
+      },
+      {
+        "name": "Post Malone",
+        "plays": 1
       }
     ],
     "plays_of_new_tracks_pct": 38,
@@ -266,22 +266,14 @@
       "plays": 4
     },
     {
-      "track": "No Rapper - Lil Double 0",
-      "plays": 3
-    },
-    {
-      "track": "Ryder Music - 50 Cent",
-      "plays": 3
-    },
-    {
       "track": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 71,
-    "Morning (5am-12pm)": 67,
-    "Afternoon (12pm-5pm)": 204,
+    "Late night (12am-5am)": 72,
+    "Morning (5am-12pm)": 70,
+    "Afternoon (12pm-5pm)": 226,
     "Evening (5pm-9pm)": 99,
     "Night (9pm-12am)": 69
   },
@@ -289,12 +281,12 @@
     "Mon": 96,
     "Tue": 78,
     "Wed": 81,
-    "Thu": 74,
+    "Thu": 100,
     "Fri": 83,
     "Sat": 59,
     "Sun": 39
   },
-  "busiest_day": "Mon",
+  "busiest_day": "Thu",
   "streaks": [
     {
       "artist": "Gunna",
@@ -306,11 +298,11 @@
     },
     {
       "artist": "Kanye West",
-      "days": 11
+      "days": 12
     },
     {
       "artist": "Migos",
-      "days": 11
+      "days": 12
     },
     {
       "artist": "Pooh Shiesty",
@@ -320,14 +312,14 @@
   "release_eras": {
     "1970s": 2,
     "1980s": 2,
-    "1990s": 8,
-    "2000s": 29,
-    "2010s": 175,
-    "2020s": 294
+    "1990s": 9,
+    "2000s": 31,
+    "2010s": 183,
+    "2020s": 309
   },
   "listening_style": {
     "played_from": {
-      "other": 485,
+      "other": 511,
       "playlist": 25
     },
     "full_album_sessions": 1
