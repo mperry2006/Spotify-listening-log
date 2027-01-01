@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:53-05:00",
+  "generated_at": "2026-12-31T21:46-05:00",
   "window": {
     "start": "2026-12-24",
     "end": "2026-12-31"
@@ -7,14 +7,14 @@
   "log_since": "2026-10-26",
   "total_plays_logged": 4534,
   "this_week": {
-    "plays": 536,
-    "minutes": 1819,
-    "unique_tracks": 488,
-    "unique_artists": 231
+    "plays": 499,
+    "minutes": 1694,
+    "unique_tracks": 454,
+    "unique_artists": 225
   },
   "last_week": {
-    "plays": 623,
-    "minutes": 2100
+    "plays": 639,
+    "minutes": 2155
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
@@ -69,72 +69,72 @@
     {
       "rank": 1,
       "name": "Future",
-      "plays": 38,
-      "last_week_plays": 24,
-      "change": "+5"
+      "plays": 36,
+      "last_week_plays": 26,
+      "change": "+4"
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 35,
-      "last_week_plays": 23,
-      "change": "+5"
+      "plays": 31,
+      "last_week_plays": 27,
+      "change": "+2"
     },
     {
       "rank": 3,
       "name": "Lil Baby",
-      "plays": 28,
-      "last_week_plays": 15,
-      "change": "+9"
+      "plays": 25,
+      "last_week_plays": 17,
+      "change": "+8"
     },
     {
       "rank": 4,
-      "name": "Drake",
-      "plays": 25,
-      "last_week_plays": 49,
-      "change": "-3"
-    },
-    {
-      "rank": 5,
       "name": "The Weeknd",
       "plays": 23,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
+      "rank": 5,
+      "name": "Drake",
+      "plays": 23,
+      "last_week_plays": 46,
+      "change": "-4"
+    },
+    {
       "rank": 6,
-      "name": "Young Thug",
-      "plays": 21,
-      "last_week_plays": 10,
-      "change": "+16"
+      "name": "Kanye West",
+      "plays": 20,
+      "last_week_plays": 18,
+      "change": "+3"
     },
     {
       "rank": 7,
-      "name": "J. Cole",
-      "plays": 21,
-      "last_week_plays": 35,
-      "change": "-5"
+      "name": "Pooh Shiesty",
+      "plays": 18,
+      "last_week_plays": 9,
+      "change": "+23"
     },
     {
       "rank": 8,
-      "name": "Kanye West",
-      "plays": 20,
-      "last_week_plays": 19,
-      "change": "="
+      "name": "J. Cole",
+      "plays": 18,
+      "last_week_plays": 38,
+      "change": "-6"
     },
     {
       "rank": 9,
-      "name": "Pooh Shiesty",
-      "plays": 19,
-      "last_week_plays": 8,
-      "change": "+21"
+      "name": "21 Savage",
+      "plays": 16,
+      "last_week_plays": 14,
+      "change": "+5"
     },
     {
       "rank": 10,
-      "name": "21 Savage",
-      "plays": 17,
-      "last_week_plays": 13,
-      "change": "+7"
+      "name": "Young Thug",
+      "plays": 15,
+      "last_week_plays": 16,
+      "change": "+3"
     }
   ],
   "top_tracks": [
@@ -161,52 +161,52 @@
     },
     {
       "rank": 4,
-      "name": "poochie gown - Gunna",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 5,
-      "name": "3 Headed Snake (feat. Young Thug) - Gunna",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 6,
-      "name": "Lil Baby - Young Thug",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
-      "rank": 7,
       "name": "ALL MINE - Brent Faiyaz",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "name": "Saturday Night Special - Curren$y",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+294"
+      "change": "+281"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "name": "COUNT UP - Gunna",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+154"
+      "change": "+143"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "name": "KAPITOL DENIM - LUCKI",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+269"
+      "change": "+257"
+    },
+    {
+      "rank": 8,
+      "name": "Free Shiest Life (feat. Pooh Shiesty) - BIG30",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 9,
+      "name": "Bigger Than the Program - Pooh Shiesty",
+      "plays": 2,
+      "last_week_plays": 0,
+      "change": "NEW"
+    },
+    {
+      "rank": 10,
+      "name": "Shiesty Summer - Pooh Shiesty",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+324"
     }
   ],
   "dropped_off": [],
@@ -215,10 +215,6 @@
       {
         "name": "TK Kravitz",
         "plays": 2
-      },
-      {
-        "name": "Cory Gunz",
-        "plays": 1
       },
       {
         "name": "Kelly Rowland",
@@ -251,9 +247,13 @@
       {
         "name": "Post Malone",
         "plays": 1
+      },
+      {
+        "name": "Billie Eilish",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 38,
+    "plays_of_new_tracks_pct": 37,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -274,19 +274,19 @@
     "Late night (12am-5am)": 72,
     "Morning (5am-12pm)": 70,
     "Afternoon (12pm-5pm)": 226,
-    "Evening (5pm-9pm)": 99,
-    "Night (9pm-12am)": 69
+    "Evening (5pm-9pm)": 66,
+    "Night (9pm-12am)": 65
   },
   "day_of_week": {
     "Mon": 96,
     "Tue": 78,
     "Wed": 81,
-    "Thu": 100,
+    "Thu": 63,
     "Fri": 83,
     "Sat": 59,
     "Sun": 39
   },
-  "busiest_day": "Thu",
+  "busiest_day": "Mon",
   "streaks": [
     {
       "artist": "Gunna",
@@ -313,13 +313,13 @@
     "1970s": 2,
     "1980s": 2,
     "1990s": 9,
-    "2000s": 31,
-    "2010s": 183,
-    "2020s": 309
+    "2000s": 30,
+    "2010s": 164,
+    "2020s": 292
   },
   "listening_style": {
     "played_from": {
-      "other": 511,
+      "other": 474,
       "playlist": 25
     },
     "full_album_sessions": 1
@@ -331,8 +331,8 @@
         "J. Cole",
         "Future",
         "Lil Baby",
-        "Kanye West",
         "Lil Double 0",
+        "Kanye West",
         "Gunna",
         "Freddie Gibbs",
         "Westside Gunn",
@@ -350,7 +350,7 @@
         "LUCKI",
         "Gunna",
         "Freddie Gibbs",
-        "Brent Faiyaz"
+        "Kendrick Lamar"
       ]
     },
     "long_term": {
