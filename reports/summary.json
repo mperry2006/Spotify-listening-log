@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-31T21:46-05:00",
+  "generated_at": "2027-01-01T06:14-05:00",
   "window": {
-    "start": "2026-12-24",
-    "end": "2026-12-31"
+    "start": "2026-12-25",
+    "end": "2027-01-01"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4534,
+  "total_plays_logged": 4543,
   "this_week": {
-    "plays": 499,
-    "minutes": 1694,
-    "unique_tracks": 454,
-    "unique_artists": 225
+    "plays": 489,
+    "minutes": 1663,
+    "unique_tracks": 443,
+    "unique_artists": 220
   },
   "last_week": {
-    "plays": 639,
-    "minutes": 2155
+    "plays": 621,
+    "minutes": 2100
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
     "skip_rate_pct": 1,
-    "skipped_plays": 6,
+    "skipped_plays": 7,
     "most_skipped_tracks": [
       {
         "track": "LVL - A$AP Rocky",
@@ -70,56 +70,56 @@
       "rank": 1,
       "name": "Future",
       "plays": 36,
-      "last_week_plays": 26,
-      "change": "+4"
+      "last_week_plays": 24,
+      "change": "+5"
     },
     {
       "rank": 2,
       "name": "Gunna",
       "plays": 31,
-      "last_week_plays": 27,
+      "last_week_plays": 25,
       "change": "+2"
     },
     {
       "rank": 3,
-      "name": "Lil Baby",
-      "plays": 25,
-      "last_week_plays": 17,
-      "change": "+8"
+      "name": "Drake",
+      "plays": 26,
+      "last_week_plays": 42,
+      "change": "-2"
     },
     {
       "rank": 4,
-      "name": "The Weeknd",
-      "plays": 23,
-      "last_week_plays": 0,
-      "change": "NEW"
+      "name": "Lil Baby",
+      "plays": 25,
+      "last_week_plays": 16,
+      "change": "+7"
     },
     {
       "rank": 5,
-      "name": "Drake",
-      "plays": 23,
-      "last_week_plays": 46,
-      "change": "-4"
+      "name": "The Weeknd",
+      "plays": 21,
+      "last_week_plays": 2,
+      "change": "+124"
     },
     {
       "rank": 6,
       "name": "Kanye West",
-      "plays": 20,
-      "last_week_plays": 18,
-      "change": "+3"
+      "plays": 19,
+      "last_week_plays": 20,
+      "change": "+2"
     },
     {
       "rank": 7,
       "name": "Pooh Shiesty",
       "plays": 18,
-      "last_week_plays": 9,
-      "change": "+23"
+      "last_week_plays": 8,
+      "change": "+24"
     },
     {
       "rank": 8,
       "name": "J. Cole",
       "plays": 18,
-      "last_week_plays": 38,
+      "last_week_plays": 36,
       "change": "-6"
     },
     {
@@ -127,14 +127,14 @@
       "name": "21 Savage",
       "plays": 16,
       "last_week_plays": 14,
-      "change": "+5"
+      "change": "+4"
     },
     {
       "rank": 10,
       "name": "Young Thug",
       "plays": 15,
-      "last_week_plays": 16,
-      "change": "+3"
+      "last_week_plays": 15,
+      "change": "+2"
     }
   ],
   "top_tracks": [
@@ -142,7 +142,7 @@
       "rank": 1,
       "name": "G.I.H.F. - Rylo Rodriguez",
       "plays": 4,
-      "last_week_plays": 5,
+      "last_week_plays": 4,
       "change": "="
     },
     {
@@ -161,7 +161,7 @@
     },
     {
       "rank": 4,
-      "name": "ALL MINE - Brent Faiyaz",
+      "name": "Devil In A New Dress - Kanye West",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -171,21 +171,21 @@
       "name": "Saturday Night Special - Curren$y",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+281"
+      "change": "+249"
     },
     {
       "rank": 6,
       "name": "COUNT UP - Gunna",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+143"
+      "change": "+110"
     },
     {
       "rank": 7,
       "name": "KAPITOL DENIM - LUCKI",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+257"
+      "change": "+225"
     },
     {
       "rank": 8,
@@ -206,7 +206,7 @@
       "name": "Shiesty Summer - Pooh Shiesty",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+324"
+      "change": "+293"
     }
   ],
   "dropped_off": [],
@@ -215,14 +215,6 @@
       {
         "name": "TK Kravitz",
         "plays": 2
-      },
-      {
-        "name": "Kelly Rowland",
-        "plays": 1
-      },
-      {
-        "name": "Mr Hudson",
-        "plays": 1
       },
       {
         "name": "French Montana",
@@ -251,9 +243,17 @@
       {
         "name": "Billie Eilish",
         "plays": 1
+      },
+      {
+        "name": "Notorious Nick",
+        "plays": 1
+      },
+      {
+        "name": "LNDN DRGS",
+        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 37,
+    "plays_of_new_tracks_pct": 36,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
@@ -271,8 +271,8 @@
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 72,
-    "Morning (5am-12pm)": 70,
+    "Late night (12am-5am)": 73,
+    "Morning (5am-12pm)": 59,
     "Afternoon (12pm-5pm)": 226,
     "Evening (5pm-9pm)": 66,
     "Night (9pm-12am)": 65
@@ -282,7 +282,7 @@
     "Tue": 78,
     "Wed": 81,
     "Thu": 63,
-    "Fri": 83,
+    "Fri": 73,
     "Sat": 59,
     "Sun": 39
   },
@@ -298,28 +298,28 @@
     },
     {
       "artist": "Kanye West",
-      "days": 12
+      "days": 13
     },
     {
       "artist": "Migos",
       "days": 12
     },
     {
-      "artist": "Pooh Shiesty",
-      "days": 8
+      "artist": "Drake",
+      "days": 7
     }
   ],
   "release_eras": {
     "1970s": 2,
     "1980s": 2,
     "1990s": 9,
-    "2000s": 30,
-    "2010s": 164,
-    "2020s": 292
+    "2000s": 29,
+    "2010s": 158,
+    "2020s": 289
   },
   "listening_style": {
     "played_from": {
-      "other": 474,
+      "other": 464,
       "playlist": 25
     },
     "full_album_sessions": 1
