@@ -1,59 +1,58 @@
 # Listening Report
-**2026-12-25 to 2027-01-01** · updated 2027-01-01 06:14 ET
+**2026-12-25 to 2027-01-01** · updated 2027-01-01 13:54 ET
 
-**489 plays** (-132 vs last week) · **1663 minutes** · 220 artists · 443 songs
+**429 plays** (-214 vs last week) · **1442 minutes** · 199 artists · 388 songs
 
-_Counting real listens only. 7 skips left out (1% skip rate)._
+_Counting real listens only. 6 skips left out (1% skip rate)._
 
 ## Top artists
 | # | Artist | Plays | vs last week |
 |---|---|---|---|
-| 1 | Future | 36 | +5 |
-| 2 | Gunna | 31 | +2 |
+| 1 | Future | 32 | +3 |
+| 2 | Gunna | 31 | +4 |
 | 3 | Drake | 26 | -2 |
-| 4 | Lil Baby | 25 | +7 |
-| 5 | The Weeknd | 21 | +124 |
-| 6 | Kanye West | 19 | +2 |
-| 7 | Pooh Shiesty | 18 | +24 |
-| 8 | J. Cole | 18 | -6 |
-| 9 | 21 Savage | 16 | +4 |
-| 10 | Young Thug | 15 | +2 |
+| 4 | Lil Baby | 25 | +5 |
+| 5 | J. Cole | 18 | -3 |
+| 6 | 21 Savage | 17 | +18 |
+| 7 | Kanye West | 17 | +1 |
+| 8 | Metro Boomin | 16 | +3 |
+| 9 | Young Thug | 13 | +4 |
+| 10 | Lil Durk | 13 | +8 |
 
 ## Top songs
 | # | Song | Plays | vs last week |
 |---|---|---|---|
-| 1 | G.I.H.F. - Rylo Rodriguez | 4 | = |
-| 2 | In Vein - Rick Ross | 4 | NEW |
-| 3 | Still on Timing (feat. BIG30) - Pooh Shiesty | 3 | NEW |
-| 4 | Devil In A New Dress - Kanye West | 2 | NEW |
-| 5 | Saturday Night Special - Curren$y | 2 | +249 |
-| 6 | COUNT UP - Gunna | 2 | +110 |
-| 7 | KAPITOL DENIM - LUCKI | 2 | +225 |
-| 8 | Free Shiest Life (feat. Pooh Shiesty) - BIG30 | 2 | NEW |
-| 9 | Bigger Than the Program - Pooh Shiesty | 2 | NEW |
-| 10 | Shiesty Summer - Pooh Shiesty | 2 | +293 |
+| 1 | In Vein - Rick Ross | 5 | NEW |
+| 2 | G.I.H.F. - Rylo Rodriguez | 3 | -1 |
+| 3 | On Me - Lil Baby | 2 | +193 |
+| 4 | Ski - Young Stoner Life | 2 | NEW |
+| 5 | E.I.F. - Conway the Machine | 2 | NEW |
+| 6 | Still on Timing (feat. BIG30) - Pooh Shiesty | 2 | +548 |
+| 7 | Grace (feat. 42 Dugg) - Lil Baby | 2 | NEW |
+| 8 | 6:30 Tip Off - Conway the Machine | 2 | NEW |
+| 9 | Heatin Up (feat. Gunna) - Lil Baby | 2 | NEW |
+| 10 | GTA - Future | 2 | NEW |
 
 ## Discovery
-36% of plays were songs not in your log before this week.
-New artists: TK Kravitz (2), French Montana (1), Justice (1), Knobit (1), Imogen Heap (1), Clams Casino (1), Post Malone (1), Billie Eilish (1), Notorious Nick (1), LNDN DRGS (1)
+33% of plays were songs not in your log before this week.
+New artists: TK Kravitz (2), LNDN DRGS (1), Daft Punk (1), Ra Moody (1), JENNIE (1), Lily-Rose Depp (1), Rapsody (1), Lalah Hathaway (1), Marco Bernardis (1), Caleb Femi (1)
 
 ## On repeat (3+ plays)
-- G.I.H.F. - Rylo Rodriguez - 4x
-- In Vein - Rick Ross - 4x
-- Still on Timing (feat. BIG30) - Pooh Shiesty - 3x
+- In Vein - Rick Ross - 5x
+- G.I.H.F. - Rylo Rodriguez - 3x
 
 ## Most skipped
-- LVL - A$AP Rocky - skipped 1x
 - Spending Addiction - Gunna - skipped 1x
 - Hotel Bel-Air - Jay Worthy - skipped 1x
 - Hurry Up Tomorrow - The Weeknd - skipped 1x
 - Me or Sum (feat. Future & Lil Baby) - Nardo Wick - skipped 1x
+- You Better Move - Lil Uzi Vert - skipped 1x
 
 ## When you listen
 ```
-Late night (12am-5am)  ██████ 73
-Morning (5am-12pm)     █████ 59
-Afternoon (12pm-5pm)   ████████████████████ 226
+Late night (12am-5am)  ███████ 73
+Morning (5am-12pm)     █ 14
+Afternoon (12pm-5pm)   ████████████████████ 211
 Evening (5pm-9pm)      ██████ 66
 Night (9pm-12am)       ██████ 65
 
@@ -61,23 +60,23 @@ Mon                    ███████████████████
 Tue                    ████████████████ 78
 Wed                    █████████████████ 81
 Thu                    █████████████ 63
-Fri                    ███████████████ 73
+Fri                    ███ 13
 Sat                    ████████████ 59
 Sun                    ████████ 39
 ```
 
 ## Streaks
-- Gunna: 20 days in a row
+- Gunna: 21 days in a row
 - Future: 20 days in a row
 - Kanye West: 13 days in a row
 - Migos: 12 days in a row
 - Drake: 7 days in a row
 
 ## Eras
-1970s: 2, 1980s: 2, 1990s: 9, 2000s: 29, 2010s: 158, 2020s: 289
+1970s: 2, 1980s: 2, 1990s: 9, 2000s: 28, 2010s: 132, 2020s: 256
 
 ## How you listen
-Played from: other 464, playlist 25
+Played from: other 424, playlist 5
 Full-album sessions (4+ tracks in a row): 1
 
-_Log started 2026-10-26 · 4543 plays recorded total._
+_Log started 2026-10-26 · 4548 plays recorded total._
