@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T19:45-05:00",
+  "generated_at": "2027-01-02T02:47-05:00",
   "window": {
-    "start": "2026-12-25",
-    "end": "2027-01-01"
+    "start": "2026-12-26",
+    "end": "2027-01-02"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4557,
+  "total_plays_logged": 4582,
   "this_week": {
-    "plays": 437,
-    "minutes": 1465,
-    "unique_tracks": 392,
-    "unique_artists": 200
+    "plays": 462,
+    "minutes": 1548,
+    "unique_tracks": 413,
+    "unique_artists": 211
   },
   "last_week": {
-    "plays": 606,
-    "minutes": 2085
+    "plays": 571,
+    "minutes": 1955
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 2,
+    "skip_rate_pct": 1,
     "skipped_plays": 7,
     "most_skipped_tracks": [
       {
@@ -68,23 +68,23 @@
   "top_artists": [
     {
       "rank": 1,
-      "name": "Future",
-      "plays": 32,
-      "last_week_plays": 27,
-      "change": "+2"
-    },
-    {
-      "rank": 2,
       "name": "Gunna",
-      "plays": 32,
+      "plays": 34,
       "last_week_plays": 20,
       "change": "+5"
     },
     {
+      "rank": 2,
+      "name": "Future",
+      "plays": 32,
+      "last_week_plays": 26,
+      "change": "+1"
+    },
+    {
       "rank": 3,
       "name": "Drake",
-      "plays": 27,
-      "last_week_plays": 37,
+      "plays": 30,
+      "last_week_plays": 35,
       "change": "-2"
     },
     {
@@ -92,56 +92,56 @@
       "name": "Lil Baby",
       "plays": 25,
       "last_week_plays": 13,
-      "change": "+11"
+      "change": "+6"
     },
     {
       "rank": 5,
-      "name": "J. Cole",
-      "plays": 18,
-      "last_week_plays": 32,
-      "change": "-3"
+      "name": "21 Savage",
+      "plays": 19,
+      "last_week_plays": 10,
+      "change": "+24"
     },
     {
       "rank": 6,
-      "name": "21 Savage",
-      "plays": 17,
-      "last_week_plays": 10,
-      "change": "+23"
+      "name": "J. Cole",
+      "plays": 18,
+      "last_week_plays": 29,
+      "change": "-4"
     },
     {
       "rank": 7,
       "name": "Metro Boomin",
       "plays": 17,
-      "last_week_plays": 14,
-      "change": "+5"
+      "last_week_plays": 13,
+      "change": "+4"
     },
     {
       "rank": 8,
       "name": "Kanye West",
       "plays": 17,
-      "last_week_plays": 17,
-      "change": "="
+      "last_week_plays": 13,
+      "change": "+4"
     },
     {
       "rank": 9,
-      "name": "Young Thug",
-      "plays": 13,
-      "last_week_plays": 15,
-      "change": "+1"
+      "name": "Pooh Shiesty",
+      "plays": 14,
+      "last_week_plays": 13,
+      "change": "+4"
     },
     {
       "rank": 10,
-      "name": "Lil Durk",
+      "name": "Young Thug",
       "plays": 13,
-      "last_week_plays": 12,
-      "change": "+8"
+      "last_week_plays": 15,
+      "change": "-2"
     }
   ],
   "top_tracks": [
     {
       "rank": 1,
       "name": "In Vein - Rick Ross",
-      "plays": 5,
+      "plays": 6,
       "last_week_plays": 0,
       "change": "NEW"
     },
@@ -150,7 +150,7 @@
       "name": "G.I.H.F. - Rylo Rodriguez",
       "plays": 4,
       "last_week_plays": 3,
-      "change": "+4"
+      "change": "+3"
     },
     {
       "rank": 3,
@@ -161,49 +161,49 @@
     },
     {
       "rank": 4,
-      "name": "On Me - Lil Baby",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+160"
+      "name": "back in the a - Gunna",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 5,
+      "name": "On Me - Lil Baby",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+126"
+    },
+    {
+      "rank": 6,
       "name": "Ski - Young Stoner Life",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "E.I.F. - Conway the Machine",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+526"
+      "change": "+496"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Grace (feat. 42 Dugg) - Lil Baby",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
-      "name": "6:30 Tip Off - Conway the Machine",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
       "rank": 10,
-      "name": "Heatin Up (feat. Gunna) - Lil Baby",
+      "name": "6:30 Tip Off - Conway the Machine",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -214,6 +214,14 @@
     "new_artists": [
       {
         "name": "TK Kravitz",
+        "plays": 2
+      },
+      {
+        "name": "West Coast 4 Life",
+        "plays": 2
+      },
+      {
+        "name": "KnotMe",
         "plays": 2
       },
       {
@@ -243,23 +251,15 @@
       {
         "name": "Lalah Hathaway",
         "plays": 1
-      },
-      {
-        "name": "Marco Bernardis",
-        "plays": 1
-      },
-      {
-        "name": "Caleb Femi",
-        "plays": 1
       }
     ],
-    "plays_of_new_tracks_pct": 33,
+    "plays_of_new_tracks_pct": 35,
     "note": "New = first time in the log (only meaningful once the log has some history)."
   },
   "on_repeat": [
     {
       "track": "In Vein - Rick Ross",
-      "plays": 5
+      "plays": 6
     },
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
@@ -268,12 +268,16 @@
     {
       "track": "Visions - Wiz Khalifa",
       "plays": 3
+    },
+    {
+      "track": "back in the a - Gunna",
+      "plays": 3
     }
   ],
   "time_of_day": {
-    "Late night (12am-5am)": 73,
+    "Late night (12am-5am)": 97,
     "Morning (5am-12pm)": 14,
-    "Afternoon (12pm-5pm)": 219,
+    "Afternoon (12pm-5pm)": 220,
     "Evening (5pm-9pm)": 66,
     "Night (9pm-12am)": 65
   },
@@ -282,44 +286,44 @@
     "Tue": 78,
     "Wed": 81,
     "Thu": 63,
-    "Fri": 21,
-    "Sat": 59,
+    "Fri": 22,
+    "Sat": 83,
     "Sun": 39
   },
   "busiest_day": "Mon",
   "streaks": [
     {
       "artist": "Gunna",
-      "days": 21
-    },
-    {
-      "artist": "Future",
-      "days": 20
+      "days": 22
     },
     {
       "artist": "Kanye West",
       "days": 13
     },
     {
-      "artist": "Migos",
-      "days": 12
+      "artist": "Drake",
+      "days": 8
     },
     {
-      "artist": "Drake",
-      "days": 7
+      "artist": "21 Savage",
+      "days": 8
+    },
+    {
+      "artist": "JAŸ-Z",
+      "days": 4
     }
   ],
   "release_eras": {
     "1970s": 2,
     "1980s": 2,
     "1990s": 9,
-    "2000s": 28,
-    "2010s": 134,
-    "2020s": 262
+    "2000s": 29,
+    "2010s": 138,
+    "2020s": 282
   },
   "listening_style": {
     "played_from": {
-      "other": 431,
+      "other": 456,
       "playlist": 5,
       "artist": 1
     },
