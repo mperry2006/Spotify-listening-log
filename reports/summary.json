@@ -1,25 +1,25 @@
 {
-  "generated_at": "2027-01-01T13:54-05:00",
+  "generated_at": "2027-01-01T19:45-05:00",
   "window": {
     "start": "2026-12-25",
     "end": "2027-01-01"
   },
   "log_since": "2026-10-26",
-  "total_plays_logged": 4548,
+  "total_plays_logged": 4557,
   "this_week": {
-    "plays": 429,
-    "minutes": 1442,
-    "unique_tracks": 388,
-    "unique_artists": 199
+    "plays": 437,
+    "minutes": 1465,
+    "unique_tracks": 392,
+    "unique_artists": 200
   },
   "last_week": {
-    "plays": 643,
-    "minutes": 2199
+    "plays": 606,
+    "minutes": 2085
   },
   "counting_rule": "Only plays where more than 50% of the song was heard (estimated).",
   "skips": {
-    "skip_rate_pct": 1,
-    "skipped_plays": 6,
+    "skip_rate_pct": 2,
+    "skipped_plays": 7,
     "most_skipped_tracks": [
       {
         "track": "Spending Addiction - Gunna",
@@ -71,63 +71,63 @@
       "name": "Future",
       "plays": 32,
       "last_week_plays": 27,
-      "change": "+3"
+      "change": "+2"
     },
     {
       "rank": 2,
       "name": "Gunna",
-      "plays": 31,
-      "last_week_plays": 25,
-      "change": "+4"
+      "plays": 32,
+      "last_week_plays": 20,
+      "change": "+5"
     },
     {
       "rank": 3,
       "name": "Drake",
-      "plays": 26,
-      "last_week_plays": 39,
+      "plays": 27,
+      "last_week_plays": 37,
       "change": "-2"
     },
     {
       "rank": 4,
       "name": "Lil Baby",
       "plays": 25,
-      "last_week_plays": 15,
-      "change": "+5"
+      "last_week_plays": 13,
+      "change": "+11"
     },
     {
       "rank": 5,
       "name": "J. Cole",
       "plays": 18,
-      "last_week_plays": 33,
+      "last_week_plays": 32,
       "change": "-3"
     },
     {
       "rank": 6,
       "name": "21 Savage",
       "plays": 17,
-      "last_week_plays": 11,
-      "change": "+18"
+      "last_week_plays": 10,
+      "change": "+23"
     },
     {
       "rank": 7,
-      "name": "Kanye West",
+      "name": "Metro Boomin",
       "plays": 17,
-      "last_week_plays": 19,
-      "change": "+1"
+      "last_week_plays": 14,
+      "change": "+5"
     },
     {
       "rank": 8,
-      "name": "Metro Boomin",
-      "plays": 16,
-      "last_week_plays": 15,
-      "change": "+3"
+      "name": "Kanye West",
+      "plays": 17,
+      "last_week_plays": 17,
+      "change": "="
     },
     {
       "rank": 9,
       "name": "Young Thug",
       "plays": 13,
       "last_week_plays": 15,
-      "change": "+4"
+      "change": "+1"
     },
     {
       "rank": 10,
@@ -148,62 +148,62 @@
     {
       "rank": 2,
       "name": "G.I.H.F. - Rylo Rodriguez",
-      "plays": 3,
-      "last_week_plays": 5,
-      "change": "-1"
+      "plays": 4,
+      "last_week_plays": 3,
+      "change": "+4"
     },
     {
       "rank": 3,
-      "name": "On Me - Lil Baby",
-      "plays": 2,
-      "last_week_plays": 1,
-      "change": "+193"
+      "name": "Visions - Wiz Khalifa",
+      "plays": 3,
+      "last_week_plays": 0,
+      "change": "NEW"
     },
     {
       "rank": 4,
+      "name": "On Me - Lil Baby",
+      "plays": 2,
+      "last_week_plays": 1,
+      "change": "+160"
+    },
+    {
+      "rank": 5,
       "name": "Ski - Young Stoner Life",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "E.I.F. - Conway the Machine",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Still on Timing (feat. BIG30) - Pooh Shiesty",
       "plays": 2,
       "last_week_plays": 1,
-      "change": "+548"
+      "change": "+526"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Grace (feat. 42 Dugg) - Lil Baby",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "6:30 Tip Off - Conway the Machine",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
     },
     {
-      "rank": 9,
-      "name": "Heatin Up (feat. Gunna) - Lil Baby",
-      "plays": 2,
-      "last_week_plays": 0,
-      "change": "NEW"
-    },
-    {
       "rank": 10,
-      "name": "GTA - Future",
+      "name": "Heatin Up (feat. Gunna) - Lil Baby",
       "plays": 2,
       "last_week_plays": 0,
       "change": "NEW"
@@ -263,13 +263,17 @@
     },
     {
       "track": "G.I.H.F. - Rylo Rodriguez",
+      "plays": 4
+    },
+    {
+      "track": "Visions - Wiz Khalifa",
       "plays": 3
     }
   ],
   "time_of_day": {
     "Late night (12am-5am)": 73,
     "Morning (5am-12pm)": 14,
-    "Afternoon (12pm-5pm)": 211,
+    "Afternoon (12pm-5pm)": 219,
     "Evening (5pm-9pm)": 66,
     "Night (9pm-12am)": 65
   },
@@ -278,7 +282,7 @@
     "Tue": 78,
     "Wed": 81,
     "Thu": 63,
-    "Fri": 13,
+    "Fri": 21,
     "Sat": 59,
     "Sun": 39
   },
@@ -310,13 +314,14 @@
     "1980s": 2,
     "1990s": 9,
     "2000s": 28,
-    "2010s": 132,
-    "2020s": 256
+    "2010s": 134,
+    "2020s": 262
   },
   "listening_style": {
     "played_from": {
-      "other": 424,
-      "playlist": 5
+      "other": 431,
+      "playlist": 5,
+      "artist": 1
     },
     "full_album_sessions": 1
   },
@@ -327,11 +332,11 @@
         "J. Cole",
         "Future",
         "Lil Baby",
-        "Lil Double 0",
         "Kanye West",
+        "Lil Double 0",
         "Gunna",
-        "Freddie Gibbs",
         "Westside Gunn",
+        "Freddie Gibbs",
         "Curren$y"
       ]
     },
